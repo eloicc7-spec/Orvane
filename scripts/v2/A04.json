@@ -1,0 +1,231 @@
+{
+ "title": "Summer freedom",
+ "look": "ibiza",
+ "music": "/home/user/Vicecrypta-/projects/p02/v2/music/A04.wav",
+ "music_args": [
+  "afro",
+  25,
+  4,
+  "6.0",
+  "3"
+ ],
+ "sections": [
+  {
+   "name": "hook",
+   "cut": 2,
+   "shots": 2,
+   "slots": [
+    "boat_hero",
+    "beach"
+   ],
+   "flash": false
+  },
+  {
+   "name": "build",
+   "cut": 2,
+   "shots": 4,
+   "slots": [
+    "sea",
+    "town",
+    "beach",
+    "boat"
+   ],
+   "flash": false
+  },
+  {
+   "name": "flow",
+   "cut": 2,
+   "shots": 10,
+   "slots": [
+    "boat",
+    "beach",
+    "sea",
+    "people",
+    "boat",
+    "sunset",
+    "beach",
+    "sea",
+    "people",
+    "boat"
+   ],
+   "flash": false
+  },
+  {
+   "name": "peak",
+   "cut": 1,
+   "shots": 8,
+   "slots": [
+    "party",
+    "fireworks",
+    "people",
+    "party",
+    "boat",
+    "party",
+    "sea",
+    "fireworks"
+   ],
+   "flash": true
+  },
+  {
+   "name": "end",
+   "cut": 4,
+   "shots": 2,
+   "slots": [
+    "sunset",
+    "sunset"
+   ],
+   "flash": false
+  }
+ ],
+ "slots": {
+  "boat_hero": {
+   "role": "hero",
+   "clips": [
+    "v2_5375",
+    "v2_5007",
+    "v2_4995"
+   ],
+   "motion": 0.7,
+   "scale": "wide",
+   "sat_w": 4
+  },
+  "beach": {
+   "role": "beach",
+   "clips": [
+    "v2_1214",
+    "v2_1224",
+    "v2_44528",
+    "v2_44535",
+    "v2_44536",
+    "v2_44498",
+    "v2_44474",
+    "v2_44495"
+   ],
+   "scale": "medium",
+   "alt": [
+    "people"
+   ]
+  },
+  "sea": {
+   "role": "sea",
+   "clips": [
+    "v2_5363",
+    "v2_4997",
+    "v2_40099",
+    "v2_40098",
+    "v2_40080",
+    "v2_101190",
+    "A01_yacht",
+    "v2_40102",
+    "v2_40101"
+   ],
+   "scale": "wide",
+   "alt": [
+    "boat"
+   ]
+  },
+  "town": {
+   "role": "town",
+   "clips": [
+    "v2_4206",
+    "A01_town"
+   ],
+   "scale": "wide"
+  },
+  "boat": {
+   "role": "boat",
+   "clips": [
+    "v2_5375",
+    "v2_5007",
+    "v2_4995",
+    "v2_4997",
+    "v2_5363",
+    "v2_4680",
+    "v2_2049"
+   ],
+   "motion": 0.7,
+   "scale": "wide",
+   "alt": [
+    "sea",
+    "boat_hero"
+   ]
+  },
+  "people": {
+   "role": "people",
+   "clips": [
+    "v2_44536",
+    "v2_44528",
+    "v2_44535",
+    "v2_1224",
+    "v2_42299",
+    "v2_46893"
+   ],
+   "scale": "medium",
+   "alt": [
+    "beach",
+    "party"
+   ]
+  },
+  "sunset": {
+   "role": "sunset",
+   "clips": [
+    "v2_36676",
+    "v2_38794",
+    "v2_2169",
+    "v2_44499",
+    "v2_44500",
+    "v2_2164",
+    "v2_101190",
+    "A01_sunset"
+   ],
+   "scale": "wide",
+   "speed": 0.85,
+   "alt": [
+    "sea"
+   ]
+  },
+  "party": {
+   "role": "party",
+   "clips": [
+    "v2_4344",
+    "v2_4188",
+    "v2_4640",
+    "v2_341",
+    "v2_46893",
+    "v2_46896",
+    "v2_348"
+   ],
+   "motion": 0.9,
+   "scale": "medium",
+   "alt": [
+    "people"
+   ]
+  },
+  "fireworks": {
+   "role": "fireworks",
+   "clips": [
+    "v2_4151",
+    "v2_4064"
+   ],
+   "scale": "wide"
+  }
+ },
+ "texts": [
+  {
+   "t": "SUMMER, UNSCHEDULED",
+   "t0": 0.15,
+   "t1": 2.1,
+   "size": 62,
+   "y": 1400
+  },
+  {
+   "t": "No alarms. Just tides.",
+   "t0": 22.0,
+   "t1": 23.95,
+   "size": 74,
+   "y": 1390,
+   "spacing": false
+  }
+ ],
+ "id": "A04"
+}

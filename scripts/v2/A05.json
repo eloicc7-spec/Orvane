@@ -1,0 +1,195 @@
+{
+ "title": "High-end living",
+ "look": "residence",
+ "music": "/home/user/Vicecrypta-/projects/p02/v2/music/A05.wav",
+ "music_args": [
+  "deep",
+  25,
+  2,
+  "0",
+  "2"
+ ],
+ "flash_on_sections": false,
+ "sections": [
+  {
+   "name": "hook",
+   "cut": 4,
+   "shots": 1,
+   "slots": [
+    "watch"
+   ],
+   "flash": false
+  },
+  {
+   "name": "slow",
+   "cut": 4,
+   "shots": 6,
+   "slots": [
+    "arch",
+    "interior",
+    "pool",
+    "arch",
+    "dinner",
+    "interior"
+   ],
+   "flash": false
+  },
+  {
+   "name": "detail",
+   "cut": 2,
+   "shots": 8,
+   "slots": [
+    "watch",
+    "craft",
+    "glass",
+    "arch",
+    "watch",
+    "pool",
+    "craft",
+    "glass"
+   ],
+   "flash": false
+  },
+  {
+   "name": "end",
+   "cut": 4,
+   "shots": 1,
+   "slots": [
+    "view"
+   ],
+   "flash": false
+  }
+ ],
+ "slots": {
+  "watch": {
+   "role": "watch",
+   "clips": [
+    "v2_3673",
+    "v2_3672",
+    "v2_3653",
+    "v2_3649",
+    "v2_3650",
+    "v2_3652",
+    "v2_3674"
+   ],
+   "scale": "close",
+   "motion": 0.3,
+   "sat_w": 4,
+   "alt": [
+    "craft"
+   ]
+  },
+  "arch": {
+   "role": "architecture",
+   "clips": [
+    "B01_up",
+    "B01_floors",
+    "B01_rooftop",
+    "B01_avenue",
+    "v2_40653",
+    "v2_49871"
+   ],
+   "scale": "wide",
+   "motion": 0.4,
+   "alt": [
+    "interior",
+    "view"
+   ]
+  },
+  "interior": {
+   "role": "interior",
+   "clips": [
+    "v2_4046",
+    "v2_4196",
+    "v2_4198",
+    "v2_4030",
+    "v2_4029",
+    "v2_4047",
+    "v2_4488",
+    "B01_revolve"
+   ],
+   "scale": "wide"
+  },
+  "pool": {
+   "role": "pool",
+   "clips": [
+    "v2_4045",
+    "v2_4641",
+    "v2_2676",
+    "A01_pool",
+    "A01_poolview"
+   ],
+   "scale": "wide",
+   "alt": [
+    "view"
+   ]
+  },
+  "dinner": {
+   "role": "dinner",
+   "clips": [
+    "v2_41258",
+    "v2_4019",
+    "v2_5133",
+    "v2_4416",
+    "v2_22738"
+   ],
+   "scale": "medium"
+  },
+  "craft": {
+   "role": "craft",
+   "clips": [
+    "B02_leather",
+    "B02_leatherv",
+    "B02_craft"
+   ],
+   "scale": "close",
+   "alt": [
+    "watch"
+   ]
+  },
+  "glass": {
+   "role": "glass",
+   "clips": [
+    "v2_51631",
+    "v2_51571",
+    "v2_51549",
+    "v2_51562"
+   ],
+   "scale": "close",
+   "alt": [
+    "dinner"
+   ]
+  },
+  "view": {
+   "role": "view",
+   "clips": [
+    "v2_2676",
+    "v2_4692",
+    "B01_rooftop",
+    "A01_poolview",
+    "B01_cityv"
+   ],
+   "scale": "wide",
+   "speed": 0.85
+  }
+ },
+ "texts": [
+  {
+   "t": "Quiet is the new loud.",
+   "t0": 0.2,
+   "t1": 2.0,
+   "size": 74,
+   "y": 1390,
+   "spacing": false
+  },
+  {
+   "t": "TIME, WELL SPENT",
+   "t0": 22.4,
+   "t1": 24.35,
+   "size": 50,
+   "y": 1430,
+   "font": "Montserrat.ttf"
+  }
+ ],
+ "id": "A05"
+}

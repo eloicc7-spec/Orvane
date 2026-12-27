@@ -1,0 +1,256 @@
+{
+ "title": "Après-ski",
+ "look": "alpine",
+ "music": "/home/user/Vicecrypta-/projects/p02/v2/music/A02.wav",
+ "music_args": [
+  "apres",
+  24,
+  5,
+  "7.619",
+  "4"
+ ],
+ "sections": [
+  {
+   "name": "hook",
+   "cut": 2,
+   "shots": 2,
+   "slots": [
+    "ski_hero",
+    "peak"
+   ],
+   "flash": false
+  },
+  {
+   "name": "build",
+   "cut": 2,
+   "shots": 6,
+   "slots": [
+    "slope",
+    "lift",
+    "peak",
+    "slope",
+    "cabin",
+    "snowfx"
+   ],
+   "flash": false
+  },
+  {
+   "name": "drop",
+   "cut": 1,
+   "shots": 8,
+   "slots": [
+    "slope",
+    "party",
+    "ski_hero",
+    "party",
+    "toast",
+    "slope",
+    "dj",
+    "party"
+   ],
+   "flash": true
+  },
+  {
+   "name": "party",
+   "cut": 2,
+   "shots": 6,
+   "slots": [
+    "toast",
+    "party",
+    "fire",
+    "dj",
+    "toast",
+    "party"
+   ],
+   "flash": false
+  },
+  {
+   "name": "ride",
+   "cut": 2,
+   "shots": 3,
+   "slots": [
+    "drive",
+    "peak",
+    "fire"
+   ],
+   "flash": false
+  },
+  {
+   "name": "end",
+   "cut": 4,
+   "shots": 1,
+   "slots": [
+    "sunset"
+   ],
+   "flash": false
+  }
+ ],
+ "slots": {
+  "ski_hero": {
+   "role": "hero",
+   "clips": [
+    "v2_3338",
+    "v2_3373",
+    "v2_3346",
+    "v2_3380",
+    "A02_ski"
+   ],
+   "motion": 0.8,
+   "scale": "medium",
+   "sat_w": 4
+  },
+  "peak": {
+   "role": "peak",
+   "clips": [
+    "v2_3362",
+    "v2_3389",
+    "v2_3384",
+    "v2_4283",
+    "v2_3370",
+    "A02_aerial"
+   ],
+   "scale": "wide",
+   "motion": 0.3,
+   "alt": [
+    "slope"
+   ]
+  },
+  "slope": {
+   "role": "slope",
+   "clips": [
+    "v2_3346",
+    "v2_3338",
+    "v2_3351",
+    "v2_3314",
+    "v2_3378",
+    "v2_3373",
+    "v2_3380",
+    "A02_ski",
+    "A02_skisun"
+   ],
+   "motion": 0.8,
+   "scale": "medium",
+   "alt": [
+    "ski_hero",
+    "peak"
+   ]
+  },
+  "lift": {
+   "role": "lift",
+   "clips": [
+    "v2_3363",
+    "v2_4018",
+    "A02_cable",
+    "A02_cabins"
+   ],
+   "scale": "wide"
+  },
+  "cabin": {
+   "role": "cabin",
+   "clips": [
+    "A02_cabins",
+    "A02_fog",
+    "A02_fire"
+   ],
+   "scale": "wide"
+  },
+  "snowfx": {
+   "role": "snow",
+   "clips": [
+    "v2_3354",
+    "v2_3384",
+    "A02_fog"
+   ],
+   "scale": "close"
+  },
+  "party": {
+   "role": "party",
+   "clips": [
+    "v2_4640",
+    "v2_341",
+    "v2_51540",
+    "v2_51539",
+    "v2_51541",
+    "v2_302",
+    "v2_350",
+    "v2_332"
+   ],
+   "scale": "medium",
+   "motion": 0.8,
+   "look": "alpine",
+   "alt": [
+    "toast",
+    "dj"
+   ]
+  },
+  "toast": {
+   "role": "toast",
+   "clips": [
+    "v2_51529",
+    "v2_51541",
+    "v2_51631",
+    "v2_22738",
+    "v2_51571"
+   ],
+   "scale": "close",
+   "alt": [
+    "party"
+   ]
+  },
+  "dj": {
+   "role": "dj",
+   "clips": [
+    "v2_833",
+    "v2_4127",
+    "v2_341"
+   ],
+   "scale": "medium"
+  },
+  "fire": {
+   "role": "fire",
+   "clips": [
+    "A02_fire",
+    "A02_firehand"
+   ],
+   "scale": "close",
+   "speed": 0.9
+  },
+  "drive": {
+   "role": "drive",
+   "clips": [
+    "A02_drive",
+    "v2_3317"
+   ],
+   "scale": "wide"
+  },
+  "sunset": {
+   "role": "sunset",
+   "clips": [
+    "A02_skisun",
+    "v2_3347",
+    "v2_4283",
+    "v2_3389"
+   ],
+   "scale": "wide",
+   "speed": 0.85
+  }
+ },
+ "texts": [
+  {
+   "t": "APRÈS",
+   "t0": 0.15,
+   "t1": 2.0,
+   "size": 96,
+   "y": 1380
+  },
+  {
+   "t": "Last run. First toast.",
+   "t0": 20.0,
+   "t1": 21.85,
+   "size": 74,
+   "y": 1390,
+   "spacing": false
+  }
+ ],
+ "id": "A02"
+}

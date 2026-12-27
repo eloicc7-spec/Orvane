@@ -1,0 +1,236 @@
+{
+ "title": "Monaco lifestyle",
+ "look": "riviera",
+ "music": "/home/user/Vicecrypta-/projects/p02/v2/music/A01.wav",
+ "music_args": [
+  "melodic",
+  17,
+  11,
+  "5.902",
+  "3"
+ ],
+ "sections": [
+  {
+   "name": "hook",
+   "cut": 2,
+   "shots": 2,
+   "slots": [
+    "hero_car",
+    "yacht"
+   ],
+   "flash": false
+  },
+  {
+   "name": "build",
+   "cut": 2,
+   "shots": 4,
+   "slots": [
+    "place",
+    "detail",
+    "people",
+    "sea"
+   ],
+   "flash": false
+  },
+  {
+   "name": "drop",
+   "cut": 1,
+   "shots": 8,
+   "slots": [
+    "car",
+    "sea",
+    "people",
+    "car",
+    "detail",
+    "yacht",
+    "car",
+    "place"
+   ],
+   "flash": true
+  },
+  {
+   "name": "ride",
+   "cut": 2,
+   "shots": 4,
+   "slots": [
+    "road",
+    "yacht",
+    "sea",
+    "people"
+   ],
+   "flash": false
+  },
+  {
+   "name": "end",
+   "cut": 4,
+   "shots": 1,
+   "slots": [
+    "sunset"
+   ],
+   "flash": false
+  }
+ ],
+ "slots": {
+  "hero_car": {
+   "role": "hero",
+   "clips": [
+    "v2_74",
+    "v2_63",
+    "v2_49",
+    "A01_carclose"
+   ],
+   "scale": "close",
+   "motion": 0.6,
+   "sat_w": 4
+  },
+  "yacht": {
+   "role": "yacht",
+   "clips": [
+    "v2_4446",
+    "v2_4301",
+    "v2_40097",
+    "A01_yacht"
+   ],
+   "scale": "wide",
+   "alt": [
+    "sea"
+   ]
+  },
+  "place": {
+   "role": "place",
+   "clips": [
+    "v2_4300",
+    "v2_40080",
+    "v2_4045",
+    "v2_2676",
+    "A01_town"
+   ],
+   "scale": "wide",
+   "motion": 0.3,
+   "alt": [
+    "sea"
+   ]
+  },
+  "detail": {
+   "role": "detail",
+   "clips": [
+    "v2_22738",
+    "v2_51631",
+    "v2_51571",
+    "v2_65",
+    "v2_5133"
+   ],
+   "scale": "close",
+   "alt": [
+    "people"
+   ]
+  },
+  "people": {
+   "role": "people",
+   "clips": [
+    "v2_43180",
+    "v2_44542",
+    "v2_44559",
+    "v2_22738",
+    "v2_71",
+    "v2_44541",
+    "v2_44555",
+    "v2_44557",
+    "v2_43178"
+   ],
+   "scale": "medium",
+   "alt": [
+    "detail"
+   ]
+  },
+  "sea": {
+   "role": "sea",
+   "clips": [
+    "v2_5375",
+    "v2_5363",
+    "v2_40097",
+    "v2_40080",
+    "A01_yacht"
+   ],
+   "scale": "wide",
+   "motion": 0.6,
+   "alt": [
+    "yacht"
+   ]
+  },
+  "car": {
+   "role": "car",
+   "clips": [
+    "v2_74",
+    "v2_63",
+    "v2_49",
+    "v2_75",
+    "v2_52427",
+    "v2_66",
+    "v2_53",
+    "A01_car",
+    "A01_carclose",
+    "A01_road"
+   ],
+   "scale": "close",
+   "motion": 0.8,
+   "alt": [
+    "road",
+    "hero_car"
+   ]
+  },
+  "road": {
+   "role": "road",
+   "clips": [
+    "v2_52427",
+    "v2_4633",
+    "v2_100342",
+    "v2_506",
+    "A01_road"
+   ],
+   "scale": "wide",
+   "motion": 0.8,
+   "alt": [
+    "car"
+   ]
+  },
+  "sunset": {
+   "role": "sunset",
+   "clips": [
+    "A01_sunset",
+    "v2_40098",
+    "v2_4317",
+    "v2_40099"
+   ],
+   "scale": "wide",
+   "motion": 0.2,
+   "speed": 0.85
+  }
+ },
+ "texts": [
+  {
+   "t": "MONACO",
+   "t0": 0.15,
+   "t1": 2.0,
+   "size": 92,
+   "y": 1360
+  },
+  {
+   "t": "STATE OF MIND",
+   "t0": 0.45,
+   "t1": 2.0,
+   "size": 34,
+   "y": 1475,
+   "font": "Montserrat.ttf"
+  },
+  {
+   "t": "Some summers stay with you.",
+   "t0": 13.9,
+   "t1": 15.74,
+   "size": 74,
+   "y": 1390,
+   "spacing": false
+  }
+ ],
+ "id": "A01"
+}

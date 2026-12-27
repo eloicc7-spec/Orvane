@@ -1,0 +1,286 @@
+{
+ "title": "Earn your freedom",
+ "look": "riviera",
+ "music": "/home/user/Vicecrypta-/projects/p02/v2/music/A06.wav",
+ "music_args": [
+  "cinematic",
+  28,
+  6,
+  "7.869",
+  "0"
+ ],
+ "sections": [
+  {
+   "name": "effort",
+   "cut": 2,
+   "shots": 8,
+   "slots": [
+    "early",
+    "work",
+    "work_detail",
+    "rain",
+    "work",
+    "walk",
+    "clock",
+    "work_detail"
+   ],
+   "flash": false
+  },
+  {
+   "name": "freedom",
+   "cut": 1,
+   "shots": 10,
+   "slots": [
+    "moto",
+    "sea",
+    "car",
+    "ski",
+    "boat",
+    "toast",
+    "moto",
+    "beach",
+    "car",
+    "sea"
+   ],
+   "flash": true
+  },
+  {
+   "name": "arrive",
+   "cut": 2,
+   "shots": 6,
+   "slots": [
+    "road",
+    "yacht",
+    "beach",
+    "peak",
+    "car",
+    "sunset"
+   ],
+   "flash": false
+  },
+  {
+   "name": "end",
+   "cut": 4,
+   "shots": 1,
+   "slots": [
+    "sunset"
+   ],
+   "flash": false
+  }
+ ],
+ "slots": {
+  "early": {
+   "role": "early",
+   "clips": [
+    "C01_clock",
+    "v2_608",
+    "v2_3651"
+   ],
+   "look": "effort",
+   "scale": "close",
+   "flash": false,
+   "sat_w": 4
+  },
+  "work": {
+   "role": "work",
+   "clips": [
+    "v2_100543",
+    "v2_40788",
+    "v2_52079",
+    "v2_608",
+    "C01_work",
+    "C02_mech",
+    "C02_mech2",
+    "v2_41937"
+   ],
+   "look": "effort",
+   "scale": "medium",
+   "alt": [
+    "work_detail",
+    "walk"
+   ]
+  },
+  "work_detail": {
+   "role": "detail",
+   "clips": [
+    "C01_hands",
+    "C02_oil",
+    "C02_mech2",
+    "C01_mech"
+   ],
+   "look": "effort",
+   "scale": "close",
+   "alt": [
+    "work"
+   ]
+  },
+  "rain": {
+   "role": "rain",
+   "clips": [
+    "C01_rain",
+    "C02_bus"
+   ],
+   "look": "effort",
+   "scale": "wide"
+  },
+  "walk": {
+   "role": "walk",
+   "clips": [
+    "v2_608",
+    "v2_609",
+    "v2_597",
+    "C02_walk",
+    "C02_bus"
+   ],
+   "look": "effort",
+   "scale": "wide"
+  },
+  "clock": {
+   "role": "clock",
+   "clips": [
+    "C01_clock",
+    "v2_3651",
+    "v2_3650"
+   ],
+   "look": "effort",
+   "scale": "close"
+  },
+  "moto": {
+   "role": "moto",
+   "clips": [
+    "v2_39930",
+    "v2_39934",
+    "v2_39929",
+    "v2_99875"
+   ],
+   "motion": 0.9,
+   "alt": [
+    "car",
+    "road"
+   ]
+  },
+  "car": {
+   "role": "car",
+   "clips": [
+    "v2_74",
+    "v2_52427",
+    "v2_75",
+    "v2_49",
+    "A01_car"
+   ],
+   "motion": 0.8,
+   "alt": [
+    "moto",
+    "road"
+   ]
+  },
+  "sea": {
+   "role": "sea",
+   "clips": [
+    "v2_5363",
+    "v2_40097",
+    "A01_yacht"
+   ],
+   "scale": "wide",
+   "alt": [
+    "yacht",
+    "boat"
+   ]
+  },
+  "ski": {
+   "role": "ski",
+   "clips": [
+    "v2_3338",
+    "v2_3373",
+    "v2_3346"
+   ]
+  },
+  "boat": {
+   "role": "boat",
+   "clips": [
+    "v2_5375",
+    "v2_5007"
+   ]
+  },
+  "toast": {
+   "role": "toast",
+   "clips": [
+    "v2_51529",
+    "v2_22738",
+    "v2_51631"
+   ]
+  },
+  "beach": {
+   "role": "beach",
+   "clips": [
+    "v2_1224",
+    "v2_1214",
+    "v2_44528"
+   ],
+   "alt": [
+    "sea"
+   ]
+  },
+  "road": {
+   "role": "road",
+   "clips": [
+    "v2_4633",
+    "v2_100342",
+    "A01_road"
+   ],
+   "scale": "wide"
+  },
+  "yacht": {
+   "role": "yacht",
+   "clips": [
+    "v2_4446",
+    "v2_4301",
+    "A01_yacht"
+   ]
+  },
+  "peak": {
+   "role": "peak",
+   "clips": [
+    "v2_3362",
+    "v2_3389"
+   ]
+  },
+  "sunset": {
+   "role": "sunset",
+   "clips": [
+    "v2_36676",
+    "v2_38794",
+    "v2_2169",
+    "A01_sunset"
+   ],
+   "speed": 0.85
+  }
+ },
+ "texts": [
+  {
+   "t": "5:47 AM",
+   "t0": 0.1,
+   "t1": 1.8,
+   "size": 70,
+   "y": 1400,
+   "font": "Montserrat.ttf"
+  },
+  {
+   "t": "Nobody films this part.",
+   "t0": 3.3,
+   "t1": 6.6,
+   "size": 74,
+   "y": 1390,
+   "spacing": false
+  },
+  {
+   "t": "Then, one day, it's yours.",
+   "t0": 18.9,
+   "t1": 20.6,
+   "size": 74,
+   "y": 1390,
+   "spacing": false
+  }
+ ],
+ "id": "A06"
+}

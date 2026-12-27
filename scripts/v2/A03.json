@@ -1,0 +1,201 @@
+{
+ "title": "Dream garage",
+ "look": "garage",
+ "music": "/home/user/Vicecrypta-/projects/p02/v2/music/A03.wav",
+ "music_args": [
+  "garage",
+  20,
+  9,
+  "5.806",
+  "3"
+ ],
+ "sections": [
+  {
+   "name": "hook",
+   "cut": 4,
+   "shots": 1,
+   "slots": [
+    "hero"
+   ],
+   "flash": false
+  },
+  {
+   "name": "build",
+   "cut": 2,
+   "shots": 4,
+   "slots": [
+    "detail",
+    "garage",
+    "moto",
+    "detail"
+   ],
+   "flash": false
+  },
+  {
+   "name": "drop",
+   "cut": 1,
+   "shots": 12,
+   "slots": [
+    "car",
+    "moto",
+    "road",
+    "car",
+    "detail",
+    "moto",
+    "car",
+    "road",
+    "moto",
+    "car",
+    "detail",
+    "road"
+   ],
+   "flash": true
+  },
+  {
+   "name": "road",
+   "cut": 2,
+   "shots": 4,
+   "slots": [
+    "road",
+    "moto",
+    "car",
+    "road"
+   ],
+   "flash": false
+  },
+  {
+   "name": "end",
+   "cut": 4,
+   "shots": 2,
+   "slots": [
+    "moto",
+    "hero_end"
+   ],
+   "flash": false
+  }
+ ],
+ "slots": {
+  "hero": {
+   "role": "hero",
+   "clips": [
+    "v2_63",
+    "v2_74",
+    "v2_49"
+   ],
+   "scale": "close",
+   "motion": 0.3,
+   "sat_w": 4
+  },
+  "detail": {
+   "role": "detail",
+   "clips": [
+    "v2_65",
+    "v2_64",
+    "v2_41937",
+    "C02_oil",
+    "C02_mech",
+    "B02_leather",
+    "A01_carclose"
+   ],
+   "scale": "close",
+   "alt": [
+    "garage"
+   ]
+  },
+  "garage": {
+   "role": "garage",
+   "clips": [
+    "C02_garage",
+    "v2_66",
+    "v2_53"
+   ],
+   "scale": "wide"
+  },
+  "moto": {
+   "role": "moto",
+   "clips": [
+    "v2_39930",
+    "v2_39934",
+    "v2_39928",
+    "v2_39929",
+    "v2_99864",
+    "v2_99875",
+    "v2_39917",
+    "v2_39920",
+    "C02_moto",
+    "C02_front"
+   ],
+   "motion": 0.9,
+   "scale": "medium",
+   "alt": [
+    "road"
+   ]
+  },
+  "car": {
+   "role": "car",
+   "clips": [
+    "v2_74",
+    "v2_75",
+    "v2_52427",
+    "v2_66",
+    "v2_53",
+    "v2_71",
+    "v2_49",
+    "v2_63",
+    "A01_car",
+    "B02_car"
+   ],
+   "motion": 0.8,
+   "scale": "medium",
+   "alt": [
+    "hero_end",
+    "road"
+   ]
+  },
+  "road": {
+   "role": "road",
+   "clips": [
+    "v2_4633",
+    "v2_100342",
+    "v2_506",
+    "A01_road",
+    "C02_road",
+    "A02_drive"
+   ],
+   "motion": 0.8,
+   "scale": "wide",
+   "alt": [
+    "car"
+   ]
+  },
+  "hero_end": {
+   "role": "end",
+   "clips": [
+    "v2_53",
+    "v2_66",
+    "v2_75",
+    "A01_car"
+   ],
+   "scale": "wide",
+   "speed": 0.85
+  }
+ },
+ "texts": [
+  {
+   "t": "THE GARAGE",
+   "t0": 0.1,
+   "t1": 1.9,
+   "size": 84,
+   "y": 1380
+  },
+  {
+   "t": "Every key has a story.",
+   "t0": 17.4,
+   "t1": 19.35,
+   "size": 74,
+   "y": 1390,
+   "spacing": false
+  }
+ ],
+ "id": "A03"
+}
