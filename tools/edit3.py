@@ -24,6 +24,9 @@ for lk in ("riviera3", "alpine3", "garage3", "medsun3"):
     E.LOOKS[lk] = f"lut3d=file={LUTS / (lk + '.cube')}:interp=tetrahedral,unsharp=5:5:0.3,noise=alls=3:allf=t"
 
 
+SHARP_MIN = 0.35
+
+
 def choose(slots, durs, pool_all, used=None):
     used = used or set()
     plan, prev, used_pal = [], None, []
@@ -52,7 +55,7 @@ def choose(slots, durs, pool_all, used=None):
                 lm = float(np.mean(a["lum"][q]))
                 shp = float(np.mean(a["sharp"][q]))
                 mo = float(np.mean(a["mot"][q]))
-                qual = math.log1p(shp) * 0.25 - abs(lm - 0.47) * 1.2 - (1.2 if lm < 0.25 or lm > 0.75 else 0) - abs(mo / 3 - slot.get("motion", 0.5)) * 0.3
+                qual = math.log1p(shp) * 0.25 - abs(lm - 0.47) * 1.2 - (4.0 if lm > 0.68 else 0) - (3.0 if lm < 0.2 else 0) - (3.0 if float(np.min(a['sharp'][q])) < SHARP_MIN else 0) - abs(mo / 3 - slot.get("motion", 0.5)) * 0.3
                 w = s_sem * 12 + qual
                 if w > best_w:
                     best_w, best_t = w, t0
@@ -106,7 +109,9 @@ def build(spec_path):
         h = plan[0]
         d = durs[-1]
         t_end = h["in"]
-        if t_end - d >= 0.2:
+        q0, q1 = int(max(0, t_end - d) * 4), max(int(max(0, t_end - d) * 4) + 1, int(t_end * 4))
+        lw = float(np.max(h["a"]["lum"][q0:q1])) if q1 > q0 else 1.0
+        if t_end - d >= 0.2 and 0.2 < lw < 0.66:
             plan.append({"slot": dict(h["slot"], section="loop", move="static"), "clip": h["clip"], "in": t_end - d, "dur": d, "a": h["a"]})
         else:
             plan += choose([slots[-1]], [durs[-1]], pool, used={p["clip"] for p in plan})
@@ -140,8 +145,8 @@ def build(spec_path):
     (wd / "list.txt").write_text("".join(f"file '{f}'\n" for f in files))
     total = bounds[-1] / FPS
     texts = [E.drawtext(**t) for t in spec.get("texts", [])]
-    vchain = ("[0:v]split[a][b];[b]curves=all='0/0 0.62/0 1/1',gblur=sigma=28[g];[a][g]blend=all_mode=screen:all_opacity=0.16,"
-              "vignette=angle=PI/6" + ("," + ",".join(texts) if texts else "") + "[v]")
+    vchain = ("[0:v]format=gbrp,split[a][b];[b]curves=all='0/0 0.66/0 1/0.9',gblur=sigma=28[g];[a][g]blend=all_mode=screen:all_opacity=0.12,"
+              "format=yuv420p,vignette=angle=PI/6" + ("," + ",".join(texts) if texts else "") + "[v]")
     out = ROOT / "renders" / "v3" / f"{fid}.mp4"
     out.parent.mkdir(parents=True, exist_ok=True)
     E.sh(["ffmpeg", "-v", "error", "-y", "-f", "concat", "-safe", "0", "-i", str(wd / "list.txt"), "-i", spec["music"],

@@ -29,13 +29,11 @@
   "A01_car",
   "A01_carclose",
   "A01_pool",
-  "A01_poolview",
   "A01_port",
   "A01_road",
   "A01_sunset",
   "A01_town",
   "A01_yacht",
-  "A02_cable",
   "A02_drive",
   "B01_revolve",
   "B01_rooftop",
@@ -47,11 +45,9 @@
   "v2_2169",
   "v2_22738",
   "v2_2676",
-  "v2_3363",
   "v2_36676",
   "v2_38794",
   "v2_40080",
-  "v2_40097",
   "v2_40098",
   "v2_40099",
   "v2_4045",
@@ -61,7 +57,6 @@
   "v2_4300",
   "v2_4301",
   "v2_4317",
-  "v2_43178",
   "v2_43180",
   "v2_4416",
   "v2_4446",
@@ -76,8 +71,6 @@
   "v2_44555",
   "v2_44557",
   "v2_44559",
-  "v2_4641",
-  "v2_4680",
   "v2_49",
   "v2_4995",
   "v2_4997",
@@ -87,9 +80,6 @@
   "v2_51540",
   "v2_51549",
   "v2_51562",
-  "v2_51571",
-  "v2_51631",
-  "v2_52415",
   "v2_52427",
   "v2_53",
   "v2_5363",
@@ -101,7 +91,11 @@
   "v2_71",
   "v2_72",
   "v2_74",
-  "v2_75"
+  "v2_75",
+  "v2_4043",
+  "v2_4118",
+  "v2_2447",
+  "v2_2597"
  ],
  "sections": [
   {
@@ -206,16 +200,28 @@
    "motion": 0.8
   },
   "dinner": {
-   "prompt": "an elegant restaurant table with wine glasses and candles"
+   "prompt": "an elegant restaurant table with wine glasses and candles",
+   "clips": [
+    "B01_revolve",
+    "v2_4076",
+    "v2_41258",
+    "v2_4416",
+    "v2_4043",
+    "v2_4118",
+    "v2_2447",
+    "v2_2597"
+   ]
   },
   "sunset": {
    "prompt": "golden sunset over a harbor with yachts",
    "speed": 0.85
   },
   "loop": {
-   "prompt": "red sports car"
+   "prompt": "a red sports car parked by the sea at golden hour",
+   "motion": 0.3
   }
  },
  "texts": [],
- "id": "V3_01"
+ "id": "V3_01",
+ "loop": false
 }

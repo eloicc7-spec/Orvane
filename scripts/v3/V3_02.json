@@ -61,7 +61,6 @@
   "v2_42299",
   "v2_4283",
   "v2_4344",
-  "v2_4633",
   "v2_4640",
   "v2_46893",
   "v2_46896",
@@ -69,11 +68,6 @@
   "v2_51539",
   "v2_51540",
   "v2_51541",
-  "v2_51549",
-  "v2_51562",
-  "v2_51571",
-  "v2_51631",
-  "v2_52415",
   "v2_833"
  ],
  "sections": [
@@ -139,11 +133,11 @@
  ],
  "slots": {
   "hook": {
-   "prompt": "a skier carving fast through fresh powder snow, sunny day",
+   "prompt": "a snowboarder riding fast down a sunny snowy slope, snow spray",
    "clips": [
-    "v2_3338",
     "v2_3373",
-    "v2_3380"
+    "v2_3380",
+    "v2_3346"
    ],
    "motion": 0.9
   },

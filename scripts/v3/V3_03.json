@@ -30,9 +30,7 @@
   "A01_carclose",
   "A01_road",
   "A01_town",
-  "A02_cable",
   "A02_drive",
-  "B02_car",
   "C02_front",
   "C02_garage",
   "C02_mech",
@@ -40,7 +38,6 @@
   "C02_moto",
   "C02_oil",
   "C02_road",
-  "v2_3363",
   "v2_39917",
   "v2_39920",
   "v2_39928",
@@ -49,20 +46,13 @@
   "v2_39934",
   "v2_41937",
   "v2_43180",
-  "v2_44541",
-  "v2_44542",
-  "v2_44557",
-  "v2_44559",
   "v2_4633",
-  "v2_49",
   "v2_506",
   "v2_52427",
   "v2_53",
-  "v2_63",
   "v2_64",
   "v2_65",
   "v2_66",
-  "v2_71",
   "v2_72",
   "v2_74",
   "v2_75"
@@ -142,14 +132,13 @@
  ],
  "slots": {
   "hook": {
-   "prompt": "sports car red tail lights glowing at night",
+   "prompt": "a motorcyclist riding straight toward the camera with the headlight on",
    "clips": [
-    "v2_75",
-    "v2_66",
-    "v2_53",
-    "v2_74"
+    "v2_39929",
+    "v2_39930",
+    "v2_39934"
    ],
-   "motion": 0.5
+   "motion": 0.8
   },
   "gauge": {
    "prompt": "a car tachometer needle rising, dashboard lights"
@@ -176,7 +165,7 @@
    "motion": 0.9
   },
   "loop": {
-   "prompt": "tail lights"
+   "prompt": "motorcyclist headlight"
   }
  },
  "texts": [],
