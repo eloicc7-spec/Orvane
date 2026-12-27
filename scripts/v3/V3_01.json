@@ -36,7 +36,6 @@
   "A01_yacht",
   "A02_drive",
   "B01_revolve",
-  "B01_rooftop",
   "B02_car",
   "v2_1214",
   "v2_1224",
@@ -143,7 +142,7 @@
     "road",
     "yacht",
     "dinner",
-    "people"
+    "car"
    ]
   },
   {
@@ -217,7 +216,14 @@
    "speed": 0.85
   },
   "loop": {
-   "prompt": "a red sports car parked by the sea at golden hour",
+   "prompt": "a red sports car, glossy, golden hour",
+   "clips": [
+    "v2_74",
+    "v2_75",
+    "v2_66",
+    "v2_53",
+    "v2_52427"
+   ],
    "motion": 0.3
   }
  },

@@ -66,7 +66,6 @@
   "v2_46896",
   "v2_51529",
   "v2_51539",
-  "v2_51540",
   "v2_51541",
   "v2_833"
  ],
@@ -133,13 +132,13 @@
  ],
  "slots": {
   "hook": {
-   "prompt": "a snowboarder riding fast down a sunny snowy slope, snow spray",
+   "prompt": "a skier in the foreground carving down a sunny snowy slope",
    "clips": [
-    "v2_3373",
-    "v2_3380",
-    "v2_3346"
+    "v2_3338",
+    "v2_3346",
+    "v2_3380"
    ],
-   "motion": 0.9
+   "motion": 0.8
   },
   "peak": {
    "prompt": "majestic snowy mountain peaks above the clouds"

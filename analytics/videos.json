@@ -1,0 +1,1621 @@
+{
+ "V3_04": {
+  "title": "Mediterranean Summer",
+  "duration": 24.0,
+  "look": "medsun3",
+  "music": {
+   "style": "medsun",
+   "bpm": 120,
+   "accents": [
+    4.0,
+    8.0,
+    20.0
+   ],
+   "plan": [
+    "hook",
+    "hook",
+    "build",
+    "build",
+    "drop",
+    "drop",
+    "drop",
+    "drop",
+    "drop",
+    "drop",
+    "ride",
+    "ride"
+   ]
+  },
+  "shots": [
+   {
+    "shot": 0,
+    "section": "hook",
+    "prompt": "a white sailboat sailing on deep blue sea, aerial view",
+    "clip": "v2_51478",
+    "in": 1.5,
+    "dur": 1.0,
+    "move": "push",
+    "exposure": 0.001,
+    "t0": 0.0,
+    "t1": 1.0,
+    "cats": [
+     "yacht",
+     "sea"
+    ]
+   },
+   {
+    "shot": 1,
+    "section": "hook",
+    "prompt": "luxury villa with infinity pool overlooking the sea",
+    "clip": "v2_4692",
+    "in": 6.5,
+    "dur": 1.0,
+    "move": "pull",
+    "exposure": 0.169,
+    "t0": 1.0,
+    "t1": 2.0,
+    "cats": [
+     "sea",
+     "home"
+    ]
+   },
+   {
+    "shot": 2,
+    "section": "hook",
+    "prompt": "woman walking on a beach at golden hour",
+    "clip": "v2_44474",
+    "in": 7.0,
+    "dur": 1.0,
+    "move": "static",
+    "exposure": 0.091,
+    "t0": 2.0,
+    "t1": 3.0,
+    "cats": [
+     "sea",
+     "people",
+     "sunset"
+    ]
+   },
+   {
+    "shot": 3,
+    "section": "hook",
+    "prompt": "sailboat in a sunny bay",
+    "clip": "v2_4317",
+    "in": 5.0,
+    "dur": 1.0,
+    "move": "push",
+    "exposure": -0.096,
+    "t0": 3.0,
+    "t1": 4.0,
+    "cats": [
+     "yacht"
+    ]
+   },
+   {
+    "shot": 4,
+    "section": "build",
+    "prompt": "turquoise mediterranean water from above",
+    "clip": "v2_42495",
+    "in": 12.0,
+    "dur": 1.0,
+    "move": "drift_r",
+    "exposure": 0.073,
+    "t0": 4.0,
+    "t1": 5.0,
+    "cats": [
+     "sea"
+    ]
+   },
+   {
+    "shot": 5,
+    "section": "build",
+    "prompt": "luxury swimming pool with sun loungers",
+    "clip": "v2_40100",
+    "in": 10.5,
+    "dur": 1.0,
+    "move": "static",
+    "exposure": 0.091,
+    "t0": 5.0,
+    "t1": 6.0,
+    "cats": [
+     "home"
+    ]
+   },
+   {
+    "shot": 6,
+    "section": "build",
+    "prompt": "rocky coastline cliffs and sea",
+    "clip": "A01_sunset",
+    "in": 7.0,
+    "dur": 1.0,
+    "move": "push",
+    "exposure": 0.084,
+    "t0": 6.0,
+    "t1": 7.0,
+    "cats": [
+     "sea"
+    ]
+   },
+   {
+    "shot": 7,
+    "section": "build",
+    "prompt": "happy couple relaxing in the sun on vacation",
+    "clip": "v2_44528",
+    "in": 1.5,
+    "dur": 1.0,
+    "move": "static",
+    "exposure": 0.029,
+    "t0": 7.0,
+    "t1": 8.0,
+    "cats": [
+     "people"
+    ]
+   },
+   {
+    "shot": 8,
+    "section": "drop",
+    "prompt": "motorboat speeding across clear blue water",
+    "clip": "v2_4995",
+    "in": 0.5,
+    "dur": 1.0,
+    "move": "push",
+    "exposure": -0.023,
+    "t0": 8.0,
+    "t1": 9.0,
+    "cats": [
+     "yacht",
+     "sea"
+    ]
+   },
+   {
+    "shot": 9,
+    "section": "drop",
+    "prompt": "woman walking on a beach at golden hour",
+    "clip": "v2_1224",
+    "in": 17.0,
+    "dur": 1.0,
+    "move": "static",
+    "exposure": 0.068,
+    "t0": 9.0,
+    "t1": 10.0,
+    "cats": [
+     "sea",
+     "people",
+     "sunset"
+    ]
+   },
+   {
+    "shot": 10,
+    "section": "drop",
+    "prompt": "sailboat in a sunny bay",
+    "clip": "v2_40097",
+    "in": 15.5,
+    "dur": 1.0,
+    "move": "pull",
+    "exposure": -0.14,
+    "t0": 10.0,
+    "t1": 11.0,
+    "cats": [
+     "yacht"
+    ]
+   },
+   {
+    "shot": 11,
+    "section": "drop",
+    "prompt": "luxury swimming pool with sun loungers",
+    "clip": "v2_5007",
+    "in": 9.0,
+    "dur": 1.0,
+    "move": "push",
+    "exposure": -0.207,
+    "t0": 11.0,
+    "t1": 12.0,
+    "cats": [
+     "home"
+    ]
+   },
+   {
+    "shot": 12,
+    "section": "drop",
+    "prompt": "turquoise mediterranean water from above",
+    "clip": "v2_5006",
+    "in": 12.5,
+    "dur": 1.0,
+    "move": "pull",
+    "exposure": -0.097,
+    "t0": 12.0,
+    "t1": 13.0,
+    "cats": [
+     "sea"
+    ]
+   },
+   {
+    "shot": 13,
+    "section": "drop",
+    "prompt": "happy couple relaxing in the sun on vacation",
+    "clip": "v2_43089",
+    "in": 2.5,
+    "dur": 1.0,
+    "move": "push",
+    "exposure": -0.012,
+    "t0": 13.0,
+    "t1": 14.0,
+    "cats": [
+     "people"
+    ]
+   },
+   {
+    "shot": 14,
+    "section": "drop",
+    "prompt": "motorboat speeding across clear blue water",
+    "clip": "v2_44378",
+    "in": 5.0,
+    "dur": 1.0,
+    "move": "drift_r",
+    "exposure": 0.038,
+    "t0": 14.0,
+    "t1": 15.0,
+    "cats": [
+     "yacht",
+     "sea"
+    ]
+   },
+   {
+    "shot": 15,
+    "section": "drop",
+    "prompt": "tropical island from above",
+    "clip": "v2_44385",
+    "in": 14.5,
+    "dur": 1.0,
+    "move": "static",
+    "exposure": 0.165,
+    "t0": 15.0,
+    "t1": 16.0,
+    "cats": [
+     "sea"
+    ]
+   },
+   {
+    "shot": 16,
+    "section": "drop",
+    "prompt": "people dancing at a summer beach party at night",
+    "clip": "v2_44536",
+    "in": 13.0,
+    "dur": 0.5,
+    "move": "push",
+    "exposure": 0.112,
+    "t0": 16.0,
+    "t1": 16.5,
+    "cats": [
+     "sea",
+     "people",
+     "party"
+    ]
+   },
+   {
+    "shot": 17,
+    "section": "drop",
+    "prompt": "motorboat speeding across clear blue water",
+    "clip": "v2_44373",
+    "in": 2.5,
+    "dur": 0.5,
+    "move": "static",
+    "exposure": 0.173,
+    "t0": 16.5,
+    "t1": 17.0,
+    "cats": [
+     "yacht",
+     "sea"
+    ]
+   },
+   {
+    "shot": 18,
+    "section": "drop",
+    "prompt": "turquoise mediterranean water from above",
+    "clip": "v2_1952",
+    "in": 19.0,
+    "dur": 0.5,
+    "move": "pull",
+    "exposure": 0.446,
+    "t0": 17.0,
+    "t1": 17.5,
+    "cats": [
+     "sea"
+    ]
+   },
+   {
+    "shot": 19,
+    "section": "drop",
+    "prompt": "fireworks in the night sky",
+    "clip": "v2_5376",
+    "in": 12.5,
+    "dur": 0.5,
+    "move": "static",
+    "exposure": 0.123,
+    "t0": 17.5,
+    "t1": 18.0,
+    "cats": [
+     "party"
+    ]
+   },
+   {
+    "shot": 20,
+    "section": "drop",
+    "prompt": "happy couple relaxing in the sun on vacation",
+    "clip": "v2_44495",
+    "in": 8.5,
+    "dur": 0.5,
+    "move": "push",
+    "exposure": 0.305,
+    "t0": 18.0,
+    "t1": 18.5,
+    "cats": [
+     "people"
+    ]
+   },
+   {
+    "shot": 21,
+    "section": "drop",
+    "prompt": "motorboat speeding across clear blue water",
+    "clip": "v2_5377",
+    "in": 13.5,
+    "dur": 0.5,
+    "move": "pull",
+    "exposure": 0.156,
+    "t0": 18.5,
+    "t1": 19.0,
+    "cats": [
+     "yacht",
+     "sea"
+    ]
+   },
+   {
+    "shot": 22,
+    "section": "drop",
+    "prompt": "people dancing at a summer beach party at night",
+    "clip": "v2_4640",
+    "in": 6.0,
+    "dur": 0.5,
+    "move": "static",
+    "exposure": 0.591,
+    "t0": 19.0,
+    "t1": 19.5,
+    "cats": [
+     "sea",
+     "people",
+     "party"
+    ]
+   },
+   {
+    "shot": 23,
+    "section": "drop",
+    "prompt": "turquoise mediterranean water from above",
+    "clip": "v2_51574",
+    "in": 4.0,
+    "dur": 0.5,
+    "move": "push",
+    "exposure": 0.224,
+    "t0": 19.5,
+    "t1": 20.0,
+    "cats": [
+     "sea"
+    ]
+   },
+   {
+    "shot": 24,
+    "section": "outro",
+    "prompt": "orange sunset over the sea",
+    "clip": "v2_40080",
+    "in": 17.5,
+    "dur": 2.0,
+    "move": "drift_r",
+    "exposure": 0.151,
+    "t0": 20.0,
+    "t1": 22.0,
+    "cats": [
+     "sea",
+     "sunset"
+    ]
+   },
+   {
+    "shot": 25,
+    "section": "outro",
+    "prompt": "sailboat",
+    "clip": "v2_4680",
+    "in": 9.5,
+    "dur": 2.0,
+    "move": "push",
+    "exposure": 0.026,
+    "t0": 22.0,
+    "t1": 24.0,
+    "cats": [
+     "yacht"
+    ]
+   }
+  ],
+  "metrics": [],
+  "ingested": "2026-12-27"
+ },
+ "V3_01": {
+  "title": "Monaco Lifestyle",
+  "duration": 19.666666666666668,
+  "look": "riviera3",
+  "music": {
+   "style": "riviera",
+   "bpm": 122,
+   "accents": [
+    3.934,
+    7.869,
+    15.738
+   ],
+   "plan": [
+    "hook",
+    "hook",
+    "build",
+    "build",
+    "drop",
+    "drop",
+    "drop",
+    "drop",
+    "ride",
+    "ride"
+   ]
+  },
+  "shots": [
+   {
+    "shot": 0,
+    "section": "hook",
+    "prompt": "extreme close-up of a glossy red sports car body in bright sunlight",
+    "clip": "v2_49",
+    "in": 5.5,
+    "dur": 1.0,
+    "move": "static",
+    "exposure": 0.6,
+    "t0": 0.0,
+    "t1": 1.0,
+    "cats": [
+     "car"
+    ]
+   },
+   {
+    "shot": 1,
+    "section": "hook",
+    "prompt": "aerial view of a mediterranean harbor full of luxury yachts on a sunny day",
+    "clip": "v2_40080",
+    "in": 17.5,
+    "dur": 0.967,
+    "move": "drift_l",
+    "exposure": 0.138,
+    "t0": 1.0,
+    "t1": 1.967,
+    "cats": [
+     "yacht"
+    ]
+   },
+   {
+    "shot": 2,
+    "section": "hook",
+    "prompt": "champagne poured into a crystal flute, golden bokeh lights",
+    "clip": "v2_22738",
+    "in": 4.0,
+    "dur": 1.0,
+    "move": "static",
+    "exposure": -0.005,
+    "t0": 1.967,
+    "t1": 2.967,
+    "cats": [
+     "luxury_detail",
+     "sunset"
+    ]
+   },
+   {
+    "shot": 3,
+    "section": "hook",
+    "prompt": "stylish young woman with sunglasses in a luxury convertible sports car",
+    "clip": "v2_53",
+    "in": 2.5,
+    "dur": 0.967,
+    "move": "pull",
+    "exposure": 0.003,
+    "t0": 2.967,
+    "t1": 3.934,
+    "cats": [
+     "car",
+     "people",
+     "luxury_detail"
+    ]
+   },
+   {
+    "shot": 4,
+    "section": "build",
+    "prompt": "a white luxury superyacht at sea",
+    "clip": "v2_4317",
+    "in": 5.0,
+    "dur": 1.0,
+    "move": "static",
+    "exposure": -0.096,
+    "t0": 3.934,
+    "t1": 4.934,
+    "cats": [
+     "yacht",
+     "sea"
+    ]
+   },
+   {
+    "shot": 5,
+    "section": "build",
+    "prompt": "a red sports car driving fast",
+    "clip": "A01_road",
+    "in": 6.0,
+    "dur": 0.967,
+    "move": "push",
+    "exposure": 0.134,
+    "t0": 4.934,
+    "t1": 5.901,
+    "cats": [
+     "car"
+    ]
+   },
+   {
+    "shot": 6,
+    "section": "build",
+    "prompt": "two hands clinking champagne glasses at an elegant party",
+    "clip": "v2_51529",
+    "in": 9.5,
+    "dur": 1.0,
+    "move": "drift_r",
+    "exposure": 0.447,
+    "t0": 5.901,
+    "t1": 6.901,
+    "cats": [
+     "people",
+     "luxury_detail",
+     "party"
+    ]
+   },
+   {
+    "shot": 7,
+    "section": "build",
+    "prompt": "sunny mediterranean coastline with turquoise water seen from above",
+    "clip": "v2_36676",
+    "in": 13.5,
+    "dur": 0.967,
+    "move": "static",
+    "exposure": 0.175,
+    "t0": 6.901,
+    "t1": 7.868,
+    "cats": [
+     "sea"
+    ]
+   },
+   {
+    "shot": 8,
+    "section": "drop",
+    "prompt": "a red sports car driving fast",
+    "clip": "v2_71",
+    "in": 0.5,
+    "dur": 0.5,
+    "move": "pull",
+    "exposure": 0.379,
+    "t0": 7.868,
+    "t1": 8.368,
+    "cats": [
+     "car"
+    ]
+   },
+   {
+    "shot": 9,
+    "section": "drop",
+    "prompt": "a speedboat cutting through turquoise sea, aerial view",
+    "clip": "v2_5363",
+    "in": 2.5,
+    "dur": 0.5,
+    "move": "push",
+    "exposure": 0.222,
+    "t0": 8.368,
+    "t1": 8.868,
+    "cats": [
+     "yacht",
+     "sea"
+    ]
+   },
+   {
+    "shot": 10,
+    "section": "drop",
+    "prompt": "stylish young woman with sunglasses in a luxury convertible sports car",
+    "clip": "v2_43180",
+    "in": 7.5,
+    "dur": 0.467,
+    "move": "drift_l",
+    "exposure": 0.501,
+    "t0": 8.868,
+    "t1": 9.335,
+    "cats": [
+     "car",
+     "people",
+     "luxury_detail"
+    ]
+   },
+   {
+    "shot": 11,
+    "section": "drop",
+    "prompt": "a red sports car driving fast",
+    "clip": "v2_44495",
+    "in": 11.0,
+    "dur": 0.5,
+    "move": "static",
+    "exposure": 0.289,
+    "t0": 9.335,
+    "t1": 9.835,
+    "cats": [
+     "car"
+    ]
+   },
+   {
+    "shot": 12,
+    "section": "drop",
+    "prompt": "a white luxury superyacht at sea",
+    "clip": "v2_40099",
+    "in": 14.0,
+    "dur": 0.5,
+    "move": "pull",
+    "exposure": 0.058,
+    "t0": 9.835,
+    "t1": 10.335,
+    "cats": [
+     "yacht",
+     "sea"
+    ]
+   },
+   {
+    "shot": 13,
+    "section": "drop",
+    "prompt": "champagne poured into a crystal flute, golden bokeh lights",
+    "clip": "v2_44474",
+    "in": 11.5,
+    "dur": 0.5,
+    "move": "push",
+    "exposure": 0.076,
+    "t0": 10.335,
+    "t1": 10.835,
+    "cats": [
+     "luxury_detail",
+     "sunset"
+    ]
+   },
+   {
+    "shot": 14,
+    "section": "drop",
+    "prompt": "a red sports car driving fast",
+    "clip": "v2_4995",
+    "in": 11.0,
+    "dur": 0.467,
+    "move": "pull",
+    "exposure": -0.03,
+    "t0": 10.835,
+    "t1": 11.302,
+    "cats": [
+     "car"
+    ]
+   },
+   {
+    "shot": 15,
+    "section": "drop",
+    "prompt": "aerial view of a mediterranean harbor full of luxury yachts on a sunny day",
+    "clip": "v2_5007",
+    "in": 3.0,
+    "dur": 0.5,
+    "move": "drift_l",
+    "exposure": -0.101,
+    "t0": 11.302,
+    "t1": 11.802,
+    "cats": [
+     "yacht"
+    ]
+   },
+   {
+    "shot": 16,
+    "section": "ride",
+    "prompt": "a sports car on a winding coastal road",
+    "clip": "v2_1224",
+    "in": 17.0,
+    "dur": 1.0,
+    "move": "static",
+    "exposure": 0.068,
+    "t0": 11.802,
+    "t1": 12.802,
+    "cats": [
+     "car",
+     "sea"
+    ]
+   },
+   {
+    "shot": 17,
+    "section": "ride",
+    "prompt": "a white luxury superyacht at sea",
+    "clip": "v2_4997",
+    "in": 10.5,
+    "dur": 0.967,
+    "move": "push",
+    "exposure": -0.218,
+    "t0": 12.802,
+    "t1": 13.769,
+    "cats": [
+     "yacht",
+     "sea"
+    ]
+   },
+   {
+    "shot": 18,
+    "section": "ride",
+    "prompt": "an elegant restaurant table with wine glasses and candles",
+    "clip": "v2_2447",
+    "in": 3.0,
+    "dur": 1.0,
+    "move": "static",
+    "exposure": 0.324,
+    "t0": 13.769,
+    "t1": 14.769,
+    "cats": [
+     "luxury_detail"
+    ]
+   },
+   {
+    "shot": 19,
+    "section": "ride",
+    "prompt": "a red sports car driving fast",
+    "clip": "v2_44498",
+    "in": 2.0,
+    "dur": 0.967,
+    "move": "push",
+    "exposure": 0.392,
+    "t0": 14.769,
+    "t1": 15.736,
+    "cats": [
+     "car"
+    ]
+   },
+   {
+    "shot": 20,
+    "section": "outro",
+    "prompt": "golden sunset over a harbor with yachts",
+    "clip": "v2_44499",
+    "in": 4.0,
+    "dur": 1.967,
+    "move": "static",
+    "exposure": 0.497,
+    "t0": 15.736,
+    "t1": 17.703,
+    "cats": [
+     "yacht",
+     "sunset"
+    ]
+   },
+   {
+    "shot": 21,
+    "section": "outro",
+    "prompt": "a red sports car, glossy, golden hour",
+    "clip": "v2_74",
+    "in": 4.5,
+    "dur": 1.967,
+    "move": "pull",
+    "exposure": 0.6,
+    "t0": 17.703,
+    "t1": 19.67,
+    "cats": [
+     "car",
+     "sunset"
+    ]
+   }
+  ],
+  "metrics": [],
+  "ingested": "2026-12-27"
+ },
+ "V3_02": {
+  "title": "Après-Ski Experience",
+  "duration": 20.966666666666665,
+  "look": "alpine3",
+  "music": {
+   "style": "apres",
+   "bpm": 126,
+   "accents": [
+    3.81,
+    7.619,
+    15.238
+   ],
+   "plan": [
+    "hook",
+    "hook",
+    "build",
+    "build",
+    "drop",
+    "drop",
+    "drop",
+    "drop",
+    "ride",
+    "ride",
+    "ride"
+   ]
+  },
+  "shots": [
+   {
+    "shot": 0,
+    "section": "hook",
+    "prompt": "a skier in the foreground carving down a sunny snowy slope",
+    "clip": "v2_3338",
+    "in": 1.5,
+    "dur": 0.967,
+    "move": "drift_r",
+    "exposure": -0.123,
+    "t0": 0.0,
+    "t1": 0.967,
+    "cats": [
+     "car",
+     "snow"
+    ]
+   },
+   {
+    "shot": 1,
+    "section": "hook",
+    "prompt": "majestic snowy mountain peaks above the clouds",
+    "clip": "v2_3362",
+    "in": 13.5,
+    "dur": 0.933,
+    "move": "pull",
+    "exposure": -0.106,
+    "t0": 0.967,
+    "t1": 1.9,
+    "cats": [
+     "snow"
+    ]
+   },
+   {
+    "shot": 2,
+    "section": "hook",
+    "prompt": "skiers going down a sunny snowy slope",
+    "clip": "v2_3384",
+    "in": 3.0,
+    "dur": 0.967,
+    "move": "push",
+    "exposure": -0.098,
+    "t0": 1.9,
+    "t1": 2.867,
+    "cats": [
+     "snow"
+    ]
+   },
+   {
+    "shot": 3,
+    "section": "hook",
+    "prompt": "chairlift cable car over snowy pine forest",
+    "clip": "v2_3314",
+    "in": 9.0,
+    "dur": 0.933,
+    "move": "drift_l",
+    "exposure": -0.075,
+    "t0": 2.867,
+    "t1": 3.8,
+    "cats": [
+     "car",
+     "snow"
+    ]
+   },
+   {
+    "shot": 4,
+    "section": "build",
+    "prompt": "skiers going down a sunny snowy slope",
+    "clip": "A02_skisun",
+    "in": 2.0,
+    "dur": 0.967,
+    "move": "pull",
+    "exposure": 0.085,
+    "t0": 3.8,
+    "t1": 4.767,
+    "cats": [
+     "snow"
+    ]
+   },
+   {
+    "shot": 5,
+    "section": "build",
+    "prompt": "majestic snowy mountain peaks above the clouds",
+    "clip": "A02_aerial",
+    "in": 7.5,
+    "dur": 0.933,
+    "move": "push",
+    "exposure": -0.084,
+    "t0": 4.767,
+    "t1": 5.7,
+    "cats": [
+     "snow"
+    ]
+   },
+   {
+    "shot": 6,
+    "section": "build",
+    "prompt": "cozy wooden mountain chalet in the snow",
+    "clip": "v2_3370",
+    "in": 14.5,
+    "dur": 0.967,
+    "move": "drift_l",
+    "exposure": 0.082,
+    "t0": 5.7,
+    "t1": 6.667,
+    "cats": [
+     "snow",
+     "home"
+    ]
+   },
+   {
+    "shot": 7,
+    "section": "build",
+    "prompt": "warm fireplace with burning logs, cozy",
+    "clip": "A02_fire",
+    "in": 11.0,
+    "dur": 0.967,
+    "move": "push",
+    "exposure": 0.6,
+    "t0": 6.667,
+    "t1": 7.634,
+    "cats": [
+     "home"
+    ]
+   },
+   {
+    "shot": 8,
+    "section": "drop",
+    "prompt": "skiers going down a sunny snowy slope",
+    "clip": "A02_cable",
+    "in": 3.5,
+    "dur": 0.467,
+    "move": "drift_l",
+    "exposure": 0.302,
+    "t0": 7.634,
+    "t1": 8.101,
+    "cats": [
+     "snow"
+    ]
+   },
+   {
+    "shot": 9,
+    "section": "drop",
+    "prompt": "friends dancing and celebrating at a party, festive lights",
+    "clip": "v2_51529",
+    "in": 11.5,
+    "dur": 0.467,
+    "move": "static",
+    "exposure": 0.443,
+    "t0": 8.101,
+    "t1": 8.568,
+    "cats": [
+     "people",
+     "party"
+    ]
+   },
+   {
+    "shot": 10,
+    "section": "drop",
+    "prompt": "friends toasting with champagne glasses, celebration",
+    "clip": "v2_22738",
+    "in": 4.5,
+    "dur": 0.467,
+    "move": "push",
+    "exposure": -0.012,
+    "t0": 8.568,
+    "t1": 9.035,
+    "cats": [
+     "people",
+     "luxury_detail"
+    ]
+   },
+   {
+    "shot": 11,
+    "section": "drop",
+    "prompt": "skiers going down a sunny snowy slope",
+    "clip": "v2_3389",
+    "in": 14.0,
+    "dur": 0.5,
+    "move": "drift_r",
+    "exposure": -0.215,
+    "t0": 9.035,
+    "t1": 9.535,
+    "cats": [
+     "snow"
+    ]
+   },
+   {
+    "shot": 12,
+    "section": "drop",
+    "prompt": "a DJ mixing music on a mixer with colorful lights",
+    "clip": "v2_4283",
+    "in": 7.0,
+    "dur": 0.467,
+    "move": "push",
+    "exposure": -0.209,
+    "t0": 9.535,
+    "t1": 10.002,
+    "cats": [
+     "people",
+     "party"
+    ]
+   },
+   {
+    "shot": 13,
+    "section": "drop",
+    "prompt": "friends dancing and celebrating at a party, festive lights",
+    "clip": "v2_3373",
+    "in": 8.0,
+    "dur": 0.467,
+    "move": "drift_l",
+    "exposure": -0.21,
+    "t0": 10.002,
+    "t1": 10.469,
+    "cats": [
+     "people",
+     "party"
+    ]
+   },
+   {
+    "shot": 14,
+    "section": "drop",
+    "prompt": "skiers going down a sunny snowy slope",
+    "clip": "v2_3354",
+    "in": 0.5,
+    "dur": 0.5,
+    "move": "push",
+    "exposure": -0.264,
+    "t0": 10.469,
+    "t1": 10.969,
+    "cats": [
+     "snow"
+    ]
+   },
+   {
+    "shot": 15,
+    "section": "drop",
+    "prompt": "friends toasting with champagne glasses, celebration",
+    "clip": "v2_341",
+    "in": 5.0,
+    "dur": 0.467,
+    "move": "drift_l",
+    "exposure": -0.212,
+    "t0": 10.969,
+    "t1": 11.436,
+    "cats": [
+     "people",
+     "luxury_detail"
+    ]
+   },
+   {
+    "shot": 16,
+    "section": "ride",
+    "prompt": "friends dancing and celebrating at a party, festive lights",
+    "clip": "v2_4640",
+    "in": 13.0,
+    "dur": 0.933,
+    "move": "pull",
+    "exposure": 0.534,
+    "t0": 11.436,
+    "t1": 12.369,
+    "cats": [
+     "people",
+     "party"
+    ]
+   },
+   {
+    "shot": 17,
+    "section": "ride",
+    "prompt": "friends toasting with champagne glasses, celebration",
+    "clip": "v2_51539",
+    "in": 18.5,
+    "dur": 0.967,
+    "move": "push",
+    "exposure": 0.524,
+    "t0": 12.369,
+    "t1": 13.336,
+    "cats": [
+     "people",
+     "luxury_detail"
+    ]
+   },
+   {
+    "shot": 18,
+    "section": "ride",
+    "prompt": "warm fireplace with burning logs, cozy",
+    "clip": "v2_350",
+    "in": 5.5,
+    "dur": 0.967,
+    "move": "static",
+    "exposure": 0.6,
+    "t0": 13.336,
+    "t1": 14.303,
+    "cats": [
+     "home"
+    ]
+   },
+   {
+    "shot": 19,
+    "section": "ride",
+    "prompt": "a DJ mixing music on a mixer with colorful lights",
+    "clip": "v2_46893",
+    "in": 14.5,
+    "dur": 0.933,
+    "move": "push",
+    "exposure": 0.274,
+    "t0": 14.303,
+    "t1": 15.236,
+    "cats": [
+     "people",
+     "party"
+    ]
+   },
+   {
+    "shot": 20,
+    "section": "ride",
+    "prompt": "skiers going down a sunny snowy slope",
+    "clip": "A02_fog",
+    "in": 1.5,
+    "dur": 0.967,
+    "move": "pull",
+    "exposure": -0.09,
+    "t0": 15.236,
+    "t1": 16.203,
+    "cats": [
+     "snow"
+    ]
+   },
+   {
+    "shot": 21,
+    "section": "ride",
+    "prompt": "majestic snowy mountain peaks above the clouds",
+    "clip": "v2_42299",
+    "in": 3.0,
+    "dur": 0.933,
+    "move": "push",
+    "exposure": 0.293,
+    "t0": 16.203,
+    "t1": 17.136,
+    "cats": [
+     "snow"
+    ]
+   },
+   {
+    "shot": 22,
+    "section": "outro",
+    "prompt": "golden sunset light over snowy mountains",
+    "clip": "v2_302",
+    "in": 8.5,
+    "dur": 1.9,
+    "move": "drift_r",
+    "exposure": 0.453,
+    "t0": 17.136,
+    "t1": 19.036,
+    "cats": [
+     "snow",
+     "sunset"
+    ]
+   },
+   {
+    "shot": 23,
+    "section": "outro",
+    "prompt": "skier in powder snow",
+    "clip": "A02_ski",
+    "in": 8.0,
+    "dur": 1.933,
+    "move": "static",
+    "exposure": -0.132,
+    "t0": 19.036,
+    "t1": 20.969,
+    "cats": [
+     "snow"
+    ]
+   }
+  ],
+  "metrics": [],
+  "ingested": "2026-12-27"
+ },
+ "V3_03": {
+  "title": "Dream Garage",
+  "duration": 17.133333333333333,
+  "look": "garage3",
+  "music": {
+   "style": "garage",
+   "bpm": 126,
+   "accents": [
+    1.905,
+    5.714,
+    13.333
+   ],
+   "plan": [
+    "hook",
+    "build",
+    "build",
+    "drop",
+    "drop",
+    "drop",
+    "drop",
+    "ride",
+    "ride"
+   ]
+  },
+  "shots": [
+   {
+    "shot": 0,
+    "section": "hook",
+    "prompt": "a motorcyclist riding straight toward the camera with the headlight on",
+    "clip": "v2_39930",
+    "in": 5.5,
+    "dur": 0.967,
+    "move": "push",
+    "exposure": 0.365,
+    "t0": 0.0,
+    "t1": 0.967,
+    "cats": [
+     "moto"
+    ]
+   },
+   {
+    "shot": 1,
+    "section": "hook",
+    "prompt": "a car tachometer needle rising, dashboard lights",
+    "clip": "v2_43180",
+    "in": 7.5,
+    "dur": 0.933,
+    "move": "static",
+    "exposure": 0.508,
+    "t0": 0.967,
+    "t1": 1.9,
+    "cats": [
+     "car"
+    ]
+   },
+   {
+    "shot": 2,
+    "section": "build",
+    "prompt": "close-up detail of a motorcycle headlight and chrome",
+    "clip": "C02_oil",
+    "in": 16.5,
+    "dur": 0.967,
+    "move": "push",
+    "exposure": 0.6,
+    "t0": 1.9,
+    "t1": 2.867,
+    "cats": [
+     "moto"
+    ]
+   },
+   {
+    "shot": 3,
+    "section": "build",
+    "prompt": "a sports car parked in a dark garage",
+    "clip": "C02_mech2",
+    "in": 17.0,
+    "dur": 0.933,
+    "move": "static",
+    "exposure": 0.6,
+    "t0": 2.867,
+    "t1": 3.8,
+    "cats": [
+     "car"
+    ]
+   },
+   {
+    "shot": 4,
+    "section": "build",
+    "prompt": "a motorcyclist riding fast on an open road",
+    "clip": "C02_moto",
+    "in": 1.5,
+    "dur": 0.967,
+    "move": "push",
+    "exposure": 0.6,
+    "t0": 3.8,
+    "t1": 4.767,
+    "cats": [
+     "moto"
+    ]
+   },
+   {
+    "shot": 5,
+    "section": "build",
+    "prompt": "close-up of an engine, mechanical detail",
+    "clip": "C02_garage",
+    "in": 0.5,
+    "dur": 0.933,
+    "move": "static",
+    "exposure": 0.562,
+    "t0": 4.767,
+    "t1": 5.7,
+    "cats": [
+     "car"
+    ]
+   },
+   {
+    "shot": 6,
+    "section": "drop",
+    "prompt": "a sports car driving fast, dynamic shot",
+    "clip": "A01_road",
+    "in": 6.0,
+    "dur": 0.5,
+    "move": "pull",
+    "exposure": 0.143,
+    "t0": 5.7,
+    "t1": 6.2,
+    "cats": [
+     "car"
+    ]
+   },
+   {
+    "shot": 7,
+    "section": "drop",
+    "prompt": "a motorcyclist riding fast on an open road",
+    "clip": "v2_39934",
+    "in": 6.0,
+    "dur": 0.467,
+    "move": "drift_r",
+    "exposure": 0.216,
+    "t0": 6.2,
+    "t1": 6.667,
+    "cats": [
+     "moto"
+    ]
+   },
+   {
+    "shot": 8,
+    "section": "drop",
+    "prompt": "empty highway through mountains, driving point of view",
+    "clip": "v2_506",
+    "in": 4.5,
+    "dur": 0.467,
+    "move": "static",
+    "exposure": 0.307,
+    "t0": 6.667,
+    "t1": 7.134,
+    "cats": [
+     "snow"
+    ]
+   },
+   {
+    "shot": 9,
+    "section": "drop",
+    "prompt": "a sports car driving fast, dynamic shot",
+    "clip": "v2_53",
+    "in": 3.0,
+    "dur": 0.5,
+    "move": "drift_r",
+    "exposure": 0.003,
+    "t0": 7.134,
+    "t1": 7.634,
+    "cats": [
+     "car"
+    ]
+   },
+   {
+    "shot": 10,
+    "section": "drop",
+    "prompt": "close-up of an engine, mechanical detail",
+    "clip": "v2_4633",
+    "in": 2.0,
+    "dur": 0.467,
+    "move": "push",
+    "exposure": 0.071,
+    "t0": 7.634,
+    "t1": 8.101,
+    "cats": [
+     "car"
+    ]
+   },
+   {
+    "shot": 11,
+    "section": "drop",
+    "prompt": "a motorcyclist riding fast on an open road",
+    "clip": "C02_road",
+    "in": 1.0,
+    "dur": 0.467,
+    "move": "pull",
+    "exposure": 0.333,
+    "t0": 8.101,
+    "t1": 8.568,
+    "cats": [
+     "moto"
+    ]
+   },
+   {
+    "shot": 12,
+    "section": "drop",
+    "prompt": "a sports car driving fast, dynamic shot",
+    "clip": "v2_39920",
+    "in": 0.5,
+    "dur": 0.467,
+    "move": "static",
+    "exposure": 0.217,
+    "t0": 8.568,
+    "t1": 9.035,
+    "cats": [
+     "car"
+    ]
+   },
+   {
+    "shot": 13,
+    "section": "drop",
+    "prompt": "empty highway through mountains, driving point of view",
+    "clip": "A01_town",
+    "in": 0.5,
+    "dur": 0.5,
+    "move": "drift_l",
+    "exposure": 0.169,
+    "t0": 9.035,
+    "t1": 9.535,
+    "cats": [
+     "snow"
+    ]
+   },
+   {
+    "shot": 14,
+    "section": "drop",
+    "prompt": "a motorcyclist riding fast on an open road",
+    "clip": "v2_39917",
+    "in": 9.0,
+    "dur": 0.467,
+    "move": "pull",
+    "exposure": 0.6,
+    "t0": 9.535,
+    "t1": 10.002,
+    "cats": [
+     "moto"
+    ]
+   },
+   {
+    "shot": 15,
+    "section": "drop",
+    "prompt": "a sports car driving fast, dynamic shot",
+    "clip": "A01_car",
+    "in": 1.5,
+    "dur": 0.467,
+    "move": "drift_r",
+    "exposure": 0.6,
+    "t0": 10.002,
+    "t1": 10.469,
+    "cats": [
+     "car"
+    ]
+   },
+   {
+    "shot": 16,
+    "section": "drop",
+    "prompt": "empty highway through mountains, driving point of view",
+    "clip": "v2_75",
+    "in": 9.0,
+    "dur": 0.5,
+    "move": "pull",
+    "exposure": 0.6,
+    "t0": 10.469,
+    "t1": 10.969,
+    "cats": [
+     "snow"
+    ]
+   },
+   {
+    "shot": 17,
+    "section": "drop",
+    "prompt": "close-up detail of a motorcycle headlight and chrome",
+    "clip": "v2_39928",
+    "in": 2.0,
+    "dur": 0.467,
+    "move": "static",
+    "exposure": 0.6,
+    "t0": 10.969,
+    "t1": 11.436,
+    "cats": [
+     "moto"
+    ]
+   },
+   {
+    "shot": 18,
+    "section": "drop",
+    "prompt": "a sports car driving fast, dynamic shot",
+    "clip": "A02_drive",
+    "in": 12.5,
+    "dur": 0.467,
+    "move": "push",
+    "exposure": 0.6,
+    "t0": 11.436,
+    "t1": 11.903,
+    "cats": [
+     "car"
+    ]
+   },
+   {
+    "shot": 19,
+    "section": "drop",
+    "prompt": "a motorcyclist riding fast on an open road",
+    "clip": "C02_mech",
+    "in": 1.5,
+    "dur": 0.467,
+    "move": "static",
+    "exposure": 0.6,
+    "t0": 11.903,
+    "t1": 12.37,
+    "cats": [
+     "moto"
+    ]
+   },
+   {
+    "shot": 20,
+    "section": "drop",
+    "prompt": "empty highway through mountains, driving point of view",
+    "clip": "v2_41937",
+    "in": 3.0,
+    "dur": 0.5,
+    "move": "drift_l",
+    "exposure": 0.6,
+    "t0": 12.37,
+    "t1": 12.87,
+    "cats": [
+     "snow"
+    ]
+   },
+   {
+    "shot": 21,
+    "section": "drop",
+    "prompt": "a sports car driving fast, dynamic shot",
+    "clip": "A01_carclose",
+    "in": 0.5,
+    "dur": 0.467,
+    "move": "push",
+    "exposure": 0.6,
+    "t0": 12.87,
+    "t1": 13.337,
+    "cats": [
+     "car"
+    ]
+   },
+   {
+    "shot": 22,
+    "section": "ride",
+    "prompt": "empty highway through mountains, driving point of view",
+    "clip": "v2_65",
+    "in": 6.5,
+    "dur": 0.967,
+    "move": "pull",
+    "exposure": 0.6,
+    "t0": 13.337,
+    "t1": 14.304,
+    "cats": [
+     "snow"
+    ]
+   },
+   {
+    "shot": 23,
+    "section": "ride",
+    "prompt": "a sports car driving fast, dynamic shot",
+    "clip": "v2_66",
+    "in": 9.5,
+    "dur": 0.933,
+    "move": "push",
+    "exposure": 0.6,
+    "t0": 14.304,
+    "t1": 15.237,
+    "cats": [
+     "car"
+    ]
+   },
+   {
+    "shot": 24,
+    "section": "loop",
+    "prompt": "a motorcyclist riding straight toward the camera with the headlight on",
+    "clip": "v2_39930",
+    "in": 3.6,
+    "dur": 1.9,
+    "move": "static",
+    "exposure": 0.358,
+    "t0": 15.237,
+    "t1": 17.137,
+    "cats": [
+     "moto"
+    ]
+   }
+  ],
+  "metrics": [],
+  "ingested": "2026-12-27"
+ }
+}
