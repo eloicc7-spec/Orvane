@@ -1,0 +1,22 @@
+{
+ "A01": {"title": "Your dream life starts here", "series": "A · Luxury Experience", "label": null, "voice": null,
+  "text_cards": ["The coast road, before the town wakes.", "Salt air. Nowhere you have to be.", "A view you didn't inherit.", "Built one quiet morning at a time."],
+  "music": "a01"},
+ "A02": {"title": "The perfect winter weekend", "series": "A · Luxury Experience", "label": null, "voice": "af_heart",
+  "lines": ["Friday, six p.m. The city finally lets go of you.", "Three hours of road, and the air gets colder.", "First tracks, before anyone else is awake.", "Cold hands. A warm fire.", "This is what all the long weeks were for."],
+  "music": "a02"},
+ "B01": {"title": "Imagine parking your car next to your living room", "series": "B · Beyond Luxury", "label": "ILLUSTRATION · not the actual building",
+  "voice": "am_michael", "source": "Porsche Newsroom",
+  "lines": ["In Sunny Isles Beach, Florida, there is a sixty-storey tower where your car takes the elevator with you.", "It is the Porsche Design Tower.", "A patented car lift, the Dezervator, carries you, still sitting in your car, up to your own garage.", "Every residence has a garage in the sky.", "Somebody had to imagine it first. Then build it."],
+  "music": "b01"},
+ "B02": {"title": "Why Rolls-Royce puts stars inside its cars", "series": "B · Beyond Luxury", "label": "ILLUSTRATION · no brand footage",
+  "voice": "am_michael", "source": "Rolls-Royce Motor Cars",
+  "lines": ["Those stars above the seats are not printed.", "Craftspeople perforate the leather with up to sixteen hundred holes, each one counted.", "Then every fibre optic strand is set by hand, its end trimmed at a different angle, so it twinkles.", "A standard sky takes at least nine hours. A personal one, more than seventeen.", "Some things are worth doing slowly."],
+  "music": "b02"},
+ "C01": {"title": "He had everything except time", "series": "C · Cinematic Stories", "label": "FICTIONAL STORY", "voice": "bm_george",
+  "lines": ["He bought the watch the year he made partner.", "He wore it to every meeting he could not miss.", "He missed the others.", "Recitals. Birthdays. One quiet Sunday with his father.", "The watch still keeps perfect time.", "That was never the problem."],
+  "music": "c01"},
+ "C02": {"title": "Nobody saw the beginning", "series": "C · Cinematic Stories", "label": "FICTIONAL STORY", "voice": "am_adam",
+  "lines": ["Nobody saw the beginning.", "The five forty bus. The second shift. A notebook full of numbers that did not add up yet.", "He fixed other people's engines, and dreamed about his own.", "Years, not weeks.", "Then one morning, the road was his.", "Everyone sees the arrival. He remembers the beginning."],
+  "music": "c02"}
+}

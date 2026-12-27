@@ -1,0 +1,37 @@
+noslug A01_road 52427
+noslug A01_car 74
+noslug A01_carclose 63
+ok A01_town
+ok A01_pool
+ok A01_poolview
+ok A01_yacht
+ok A01_port
+ok A01_sunset
+noslug A02_drive 64
+ok A02_aerial
+ok A02_cable
+ok A02_ski
+ok A02_skisun
+ok A02_cabins
+ok A02_fire
+ok A02_firehand
+ok A02_fog
+ok B01_cityv
+ok B01_up
+ok B01_floors
+ok B01_avenue
+ok B01_rooftop
+ok B01_revolve
+FAIL B02_stars no downloadable size for https://mixkit.co/free-stock-video/dark-starry-night-100823/
+FAIL B02_stars2 no downloadable size for https://mixkit.co/free-stock-video/dark-blue-sky-full-of-stars-100826/
+ok B02_leather
+ok B02_leatherv
+ok B02_craft
+ok B02_car
+ok C01_mech
+ok C01_hands
+ok C01_work
+ok C01_clock
+ok C01_rain
+ok C01_couple
+ok C01_bigben

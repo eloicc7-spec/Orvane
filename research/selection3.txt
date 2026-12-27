@@ -1,0 +1,11 @@
+A01_road 52427
+C02_bus 3429
+C02_notes 99888
+C02_mech 41928
+C02_mech2 41933
+C02_oil 41936
+C02_garage 41927
+C02_walk 4855
+C02_moto 39929
+C02_road 39912
+C02_front 39930

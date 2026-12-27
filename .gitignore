@@ -1,0 +1,11 @@
+footage/
+renders/
+music/*.wav
+music/*.mid
+voice/
+*.mp4
+logs/*.err
+logs/cmp/
+logs/txt_*/
+logs/*.png
+illus/
