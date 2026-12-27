@@ -1,0 +1,238 @@
+{
+ "id": "A03",
+ "music": "/home/user/Vicecrypta-/projects/p02/v2/music/A03.wav",
+ "bpm": 124,
+ "duration": 19.366666666666667,
+ "shots": [
+  {
+   "shot": 0,
+   "section": "hook",
+   "role": "hero",
+   "clip": "v2_63",
+   "in": 0.5,
+   "dur": 1.933,
+   "move": "static",
+   "exposure": 0.6
+  },
+  {
+   "shot": 1,
+   "section": "build",
+   "role": "detail",
+   "clip": "v2_64",
+   "in": 1.0,
+   "dur": 0.967,
+   "move": "push",
+   "exposure": 0.6
+  },
+  {
+   "shot": 2,
+   "section": "build",
+   "role": "garage",
+   "clip": "v2_53",
+   "in": 2.75,
+   "dur": 0.967,
+   "move": "static",
+   "exposure": -0.014
+  },
+  {
+   "shot": 3,
+   "section": "build",
+   "role": "moto",
+   "clip": "v2_39920",
+   "in": 1.0,
+   "dur": 0.967,
+   "move": "push",
+   "exposure": 0.259
+  },
+  {
+   "shot": 4,
+   "section": "build",
+   "role": "detail",
+   "clip": "C02_oil",
+   "in": 12.5,
+   "dur": 0.967,
+   "move": "static",
+   "exposure": 0.6
+  },
+  {
+   "shot": 5,
+   "section": "drop",
+   "role": "car",
+   "clip": "v2_71",
+   "in": 6.25,
+   "dur": 0.5,
+   "move": "drift_r",
+   "exposure": 0.189
+  },
+  {
+   "shot": 6,
+   "section": "drop",
+   "role": "moto",
+   "clip": "v2_39930",
+   "in": 2.25,
+   "dur": 0.467,
+   "move": "push",
+   "exposure": 0.333
+  },
+  {
+   "shot": 7,
+   "section": "drop",
+   "role": "road",
+   "clip": "A01_road",
+   "in": 6.5,
+   "dur": 0.5,
+   "move": "static",
+   "exposure": 0.089
+  },
+  {
+   "shot": 8,
+   "section": "drop",
+   "role": "car",
+   "clip": "B02_car",
+   "in": 9.75,
+   "dur": 0.467,
+   "move": "push",
+   "exposure": 0.376
+  },
+  {
+   "shot": 9,
+   "section": "drop",
+   "role": "detail",
+   "clip": "v2_65",
+   "in": 0.5,
+   "dur": 0.5,
+   "move": "static",
+   "exposure": 0.6
+  },
+  {
+   "shot": 10,
+   "section": "drop",
+   "role": "moto",
+   "clip": "v2_39928",
+   "in": 5.5,
+   "dur": 0.467,
+   "move": "push",
+   "exposure": 0.6
+  },
+  {
+   "shot": 11,
+   "section": "drop",
+   "role": "car",
+   "clip": "v2_49",
+   "in": 2.5,
+   "dur": 0.5,
+   "move": "drift_r",
+   "exposure": -0.176
+  },
+  {
+   "shot": 12,
+   "section": "drop",
+   "role": "road",
+   "clip": "C02_road",
+   "in": 0.5,
+   "dur": 0.467,
+   "move": "static",
+   "exposure": 0.303
+  },
+  {
+   "shot": 13,
+   "section": "drop",
+   "role": "moto",
+   "clip": "v2_39934",
+   "in": 4.25,
+   "dur": 0.5,
+   "move": "drift_r",
+   "exposure": 0.205
+  },
+  {
+   "shot": 14,
+   "section": "drop",
+   "role": "car",
+   "clip": "v2_74",
+   "in": 0.5,
+   "dur": 0.467,
+   "move": "push",
+   "exposure": 0.6
+  },
+  {
+   "shot": 15,
+   "section": "drop",
+   "role": "detail",
+   "clip": "C02_mech",
+   "in": 1.5,
+   "dur": 0.5,
+   "move": "drift_l",
+   "exposure": 0.6
+  },
+  {
+   "shot": 16,
+   "section": "drop",
+   "role": "road",
+   "clip": "v2_4633",
+   "in": 1.75,
+   "dur": 0.467,
+   "move": "push",
+   "exposure": 0.031
+  },
+  {
+   "shot": 17,
+   "section": "road",
+   "role": "road",
+   "clip": "v2_506",
+   "in": 3.75,
+   "dur": 0.967,
+   "move": "drift_r",
+   "exposure": 0.295
+  },
+  {
+   "shot": 18,
+   "section": "road",
+   "role": "moto",
+   "clip": "v2_39929",
+   "in": 2.5,
+   "dur": 0.967,
+   "move": "static",
+   "exposure": 0.6
+  },
+  {
+   "shot": 19,
+   "section": "road",
+   "role": "car",
+   "clip": "v2_66",
+   "in": 10.25,
+   "dur": 0.967,
+   "move": "pull",
+   "exposure": 0.6
+  },
+  {
+   "shot": 20,
+   "section": "road",
+   "role": "road",
+   "clip": "A01_road",
+   "in": 6.08,
+   "dur": 1.0,
+   "move": "drift_l",
+   "exposure": 0.106
+  },
+  {
+   "shot": 21,
+   "section": "end",
+   "role": "moto",
+   "clip": "v2_39917",
+   "in": 0.5,
+   "dur": 1.933,
+   "move": "pull",
+   "exposure": 0.6
+  },
+  {
+   "shot": 22,
+   "section": "end",
+   "role": "end",
+   "clip": "v2_75",
+   "in": 7.5,
+   "dur": 1.933,
+   "move": "push",
+   "exposure": 0.6
+  }
+ ]
+}

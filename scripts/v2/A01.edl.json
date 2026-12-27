@@ -1,0 +1,198 @@
+{
+ "id": "A01",
+ "music": "/home/user/Vicecrypta-/projects/p02/v2/music/A01.wav",
+ "bpm": 122,
+ "duration": 15.733333333333333,
+ "shots": [
+  {
+   "shot": 0,
+   "section": "hook",
+   "role": "hero",
+   "clip": "v2_63",
+   "in": 0.5,
+   "dur": 1.0,
+   "move": "static",
+   "exposure": 0.6
+  },
+  {
+   "shot": 1,
+   "section": "hook",
+   "role": "yacht",
+   "clip": "v2_40097",
+   "in": 9.75,
+   "dur": 0.967,
+   "move": "push",
+   "exposure": -0.102
+  },
+  {
+   "shot": 2,
+   "section": "build",
+   "role": "place",
+   "clip": "v2_40080",
+   "in": 16.75,
+   "dur": 1.0,
+   "move": "drift_l",
+   "exposure": 0.106
+  },
+  {
+   "shot": 3,
+   "section": "build",
+   "role": "detail",
+   "clip": "v2_51631",
+   "in": 12.25,
+   "dur": 0.967,
+   "move": "pull",
+   "exposure": 0.068
+  },
+  {
+   "shot": 4,
+   "section": "build",
+   "role": "people",
+   "clip": "v2_71",
+   "in": 10.25,
+   "dur": 1.0,
+   "move": "static",
+   "exposure": 0.367
+  },
+  {
+   "shot": 5,
+   "section": "build",
+   "role": "sea",
+   "clip": "v2_5363",
+   "in": 8.75,
+   "dur": 0.967,
+   "move": "pull",
+   "exposure": 0.231
+  },
+  {
+   "shot": 6,
+   "section": "drop",
+   "role": "car",
+   "clip": "v2_53",
+   "in": 2.75,
+   "dur": 0.5,
+   "move": "static",
+   "exposure": -0.011
+  },
+  {
+   "shot": 7,
+   "section": "drop",
+   "role": "sea",
+   "clip": "v2_5375",
+   "in": 14.25,
+   "dur": 0.5,
+   "move": "push",
+   "exposure": 0.567
+  },
+  {
+   "shot": 8,
+   "section": "drop",
+   "role": "people",
+   "clip": "v2_43180",
+   "in": 7.75,
+   "dur": 0.467,
+   "move": "pull",
+   "exposure": 0.489
+  },
+  {
+   "shot": 9,
+   "section": "drop",
+   "role": "car",
+   "clip": "v2_52427",
+   "in": 6.5,
+   "dur": 0.5,
+   "move": "push",
+   "exposure": 0.089
+  },
+  {
+   "shot": 10,
+   "section": "drop",
+   "role": "detail",
+   "clip": "v2_51571",
+   "in": 28.75,
+   "dur": 0.5,
+   "move": "static",
+   "exposure": -0.116
+  },
+  {
+   "shot": 11,
+   "section": "drop",
+   "role": "yacht",
+   "clip": "v2_4301",
+   "in": 7.5,
+   "dur": 0.5,
+   "move": "drift_l",
+   "exposure": -0.249
+  },
+  {
+   "shot": 12,
+   "section": "drop",
+   "role": "car",
+   "clip": "v2_49",
+   "in": 2.5,
+   "dur": 0.467,
+   "move": "static",
+   "exposure": -0.147
+  },
+  {
+   "shot": 13,
+   "section": "drop",
+   "role": "place",
+   "clip": "A01_town",
+   "in": 5.75,
+   "dur": 0.5,
+   "move": "drift_r",
+   "exposure": 0.205
+  },
+  {
+   "shot": 14,
+   "section": "ride",
+   "role": "road",
+   "clip": "v2_4633",
+   "in": 1.75,
+   "dur": 1.0,
+   "move": "static",
+   "exposure": 0.068
+  },
+  {
+   "shot": 15,
+   "section": "ride",
+   "role": "yacht",
+   "clip": "v2_4446",
+   "in": 10.0,
+   "dur": 0.967,
+   "move": "pull",
+   "exposure": 0.6
+  },
+  {
+   "shot": 16,
+   "section": "ride",
+   "role": "sea",
+   "clip": "v2_5363",
+   "in": 8.71,
+   "dur": 1.0,
+   "move": "push",
+   "exposure": 0.232
+  },
+  {
+   "shot": 17,
+   "section": "ride",
+   "role": "people",
+   "clip": "v2_22738",
+   "in": 4.0,
+   "dur": 0.967,
+   "move": "pull",
+   "exposure": -0.021
+  },
+  {
+   "shot": 18,
+   "section": "end",
+   "role": "sunset",
+   "clip": "A01_sunset",
+   "in": 14.25,
+   "dur": 1.967,
+   "move": "push",
+   "exposure": 0.066
+  }
+ ]
+}

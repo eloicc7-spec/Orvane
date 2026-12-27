@@ -72,9 +72,7 @@
   "early": {
    "role": "early",
    "clips": [
-    "C01_clock",
-    "v2_608",
-    "v2_3651"
+    "C01_clock"
    ],
    "look": "effort",
    "scale": "close",
@@ -84,18 +82,16 @@
   "work": {
    "role": "work",
    "clips": [
-    "v2_100543",
     "v2_40788",
     "v2_52079",
-    "v2_608",
-    "C01_work",
-    "C02_mech",
-    "C02_mech2",
-    "v2_41937"
+    "v2_597",
+    "v2_609",
+    "C02_mech"
    ],
    "look": "effort",
    "scale": "medium",
    "alt": [
+    "work",
     "work_detail",
     "walk"
    ]
@@ -103,22 +99,22 @@
   "work_detail": {
    "role": "detail",
    "clips": [
-    "C01_hands",
     "C02_oil",
     "C02_mech2",
-    "C01_mech"
+    "v2_41937"
    ],
    "look": "effort",
    "scale": "close",
    "alt": [
-    "work"
+    "work",
+    "work_detail",
+    "walk"
    ]
   },
   "rain": {
    "role": "rain",
    "clips": [
-    "C01_rain",
-    "C02_bus"
+    "C01_rain"
    ],
    "look": "effort",
    "scale": "wide"
@@ -128,22 +124,30 @@
    "clips": [
     "v2_608",
     "v2_609",
-    "v2_597",
     "C02_walk",
     "C02_bus"
    ],
    "look": "effort",
-   "scale": "wide"
+   "scale": "wide",
+   "alt": [
+    "work",
+    "work_detail",
+    "walk"
+   ]
   },
   "clock": {
    "role": "clock",
    "clips": [
-    "C01_clock",
-    "v2_3651",
-    "v2_3650"
+    "v2_608",
+    "C02_walk"
    ],
    "look": "effort",
-   "scale": "close"
+   "scale": "close",
+   "alt": [
+    "work",
+    "work_detail",
+    "walk"
+   ]
   },
   "moto": {
    "role": "moto",
@@ -165,8 +169,7 @@
     "v2_74",
     "v2_52427",
     "v2_75",
-    "v2_49",
-    "A01_car"
+    "v2_49"
    ],
    "motion": 0.8,
    "alt": [
@@ -234,8 +237,7 @@
    "role": "yacht",
    "clips": [
     "v2_4446",
-    "v2_4301",
-    "A01_yacht"
+    "v2_4301"
    ]
   },
   "peak": {

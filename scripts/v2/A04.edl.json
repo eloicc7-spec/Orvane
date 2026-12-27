@@ -1,0 +1,268 @@
+{
+ "id": "A04",
+ "music": "/home/user/Vicecrypta-/projects/p02/v2/music/A04.wav",
+ "bpm": 120,
+ "duration": 24.0,
+ "shots": [
+  {
+   "shot": 0,
+   "section": "hook",
+   "role": "hero",
+   "clip": "v2_5007",
+   "in": 6.5,
+   "dur": 1.0,
+   "move": "push",
+   "exposure": -0.178
+  },
+  {
+   "shot": 1,
+   "section": "hook",
+   "role": "beach",
+   "clip": "v2_1224",
+   "in": 17.0,
+   "dur": 1.0,
+   "move": "pull",
+   "exposure": 0.05
+  },
+  {
+   "shot": 2,
+   "section": "build",
+   "role": "sea",
+   "clip": "v2_4997",
+   "in": 10.25,
+   "dur": 1.0,
+   "move": "drift_l",
+   "exposure": -0.232
+  },
+  {
+   "shot": 3,
+   "section": "build",
+   "role": "town",
+   "clip": "v2_4206",
+   "in": 4.75,
+   "dur": 1.0,
+   "move": "pull",
+   "exposure": 0.012
+  },
+  {
+   "shot": 4,
+   "section": "build",
+   "role": "beach",
+   "clip": "v2_44528",
+   "in": 1.25,
+   "dur": 1.0,
+   "move": "drift_r",
+   "exposure": 0.01
+  },
+  {
+   "shot": 5,
+   "section": "build",
+   "role": "boat",
+   "clip": "v2_4995",
+   "in": 1.0,
+   "dur": 1.0,
+   "move": "static",
+   "exposure": -0.042
+  },
+  {
+   "shot": 6,
+   "section": "flow",
+   "role": "boat",
+   "clip": "v2_5363",
+   "in": 8.75,
+   "dur": 1.0,
+   "move": "push",
+   "exposure": 0.23
+  },
+  {
+   "shot": 7,
+   "section": "flow",
+   "role": "beach",
+   "clip": "v2_44535",
+   "in": 5.0,
+   "dur": 1.0,
+   "move": "drift_r",
+   "exposure": 0.139
+  },
+  {
+   "shot": 8,
+   "section": "flow",
+   "role": "sea",
+   "clip": "v2_40080",
+   "in": 17.5,
+   "dur": 1.0,
+   "move": "pull",
+   "exposure": 0.122
+  },
+  {
+   "shot": 9,
+   "section": "flow",
+   "role": "people",
+   "clip": "v2_44536",
+   "in": 13.25,
+   "dur": 1.0,
+   "move": "drift_r",
+   "exposure": 0.102
+  },
+  {
+   "shot": 10,
+   "section": "flow",
+   "role": "boat",
+   "clip": "v2_2049",
+   "in": 15.5,
+   "dur": 1.0,
+   "move": "push",
+   "exposure": 0.248
+  },
+  {
+   "shot": 11,
+   "section": "flow",
+   "role": "sunset",
+   "clip": "A01_sunset",
+   "in": 0.5,
+   "dur": 1.0,
+   "move": "drift_r",
+   "exposure": 0.067
+  },
+  {
+   "shot": 12,
+   "section": "flow",
+   "role": "beach",
+   "clip": "v2_44474",
+   "in": 6.25,
+   "dur": 1.0,
+   "move": "push",
+   "exposure": 0.059
+  },
+  {
+   "shot": 13,
+   "section": "flow",
+   "role": "sea",
+   "clip": "v2_40099",
+   "in": 13.25,
+   "dur": 1.0,
+   "move": "pull",
+   "exposure": 0.041
+  },
+  {
+   "shot": 14,
+   "section": "flow",
+   "role": "people",
+   "clip": "v2_46893",
+   "in": 14.25,
+   "dur": 1.0,
+   "move": "drift_l",
+   "exposure": 0.241
+  },
+  {
+   "shot": 15,
+   "section": "flow",
+   "role": "boat",
+   "clip": "v2_4680",
+   "in": 0.5,
+   "dur": 1.0,
+   "move": "pull",
+   "exposure": 0.066
+  },
+  {
+   "shot": 16,
+   "section": "peak",
+   "role": "party",
+   "clip": "v2_341",
+   "in": 5.0,
+   "dur": 0.5,
+   "move": "push",
+   "exposure": -0.195
+  },
+  {
+   "shot": 17,
+   "section": "peak",
+   "role": "fireworks",
+   "clip": "v2_4151",
+   "in": 17.0,
+   "dur": 0.5,
+   "move": "static",
+   "exposure": 0.319
+  },
+  {
+   "shot": 18,
+   "section": "peak",
+   "role": "people",
+   "clip": "v2_42299",
+   "in": 1.5,
+   "dur": 0.5,
+   "move": "drift_l",
+   "exposure": 0.161
+  },
+  {
+   "shot": 19,
+   "section": "peak",
+   "role": "party",
+   "clip": "v2_4640",
+   "in": 26.5,
+   "dur": 0.5,
+   "move": "pull",
+   "exposure": 0.517
+  },
+  {
+   "shot": 20,
+   "section": "peak",
+   "role": "boat",
+   "clip": "v2_5375",
+   "in": 14.25,
+   "dur": 0.5,
+   "move": "static",
+   "exposure": 0.567
+  },
+  {
+   "shot": 21,
+   "section": "peak",
+   "role": "party",
+   "clip": "v2_46896",
+   "in": 2.75,
+   "dur": 0.5,
+   "move": "pull",
+   "exposure": 0.549
+  },
+  {
+   "shot": 22,
+   "section": "peak",
+   "role": "sea",
+   "clip": "v2_40101",
+   "in": 5.75,
+   "dur": 0.5,
+   "move": "drift_l",
+   "exposure": 0.147
+  },
+  {
+   "shot": 23,
+   "section": "peak",
+   "role": "fireworks",
+   "clip": "v2_4064",
+   "in": 8.0,
+   "dur": 0.5,
+   "move": "static",
+   "exposure": 0.6
+  },
+  {
+   "shot": 24,
+   "section": "end",
+   "role": "sunset",
+   "clip": "v2_44500",
+   "in": 4.75,
+   "dur": 2.0,
+   "move": "drift_l",
+   "exposure": 0.6
+  },
+  {
+   "shot": 25,
+   "section": "end",
+   "role": "sunset",
+   "clip": "v2_44499",
+   "in": 5.75,
+   "dur": 2.0,
+   "move": "push",
+   "exposure": 0.487
+  }
+ ]
+}

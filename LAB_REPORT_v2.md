@@ -1,6 +1,6 @@
 # Project 02 · Lab phase 2 — new creative direction "luxury lifestyle" (27/12/2026)
 
-**Status:** 6 new pilots (A01–A06), not published. Cost 0 USD. The 6 original pilots are kept in `renders/v1/` for comparison.
+**Status:** 6 new pilots (A01–A06), not published. Cost 0 USD. The 6 original v1 pilots were already delivered to the owner and are kept for comparison. A container reset deleted the local copies; they can be re-rendered from the v1 tools and specs in this branch.
 **Name:** not decided. "Nexora" appears only as a placeholder on the identity boards.
 **Separation:** own branch (`claude/p02-lab`), own files, licences and costs. Nothing touches ViceCrypta, which keeps
 publishing on its own.
@@ -73,7 +73,15 @@ Each MP4 has an `*.edl.json` (clip, in-point, duration, move, exposure per shot)
    - One variable per experiment, as in ViceCrypta.
 5. **Time per film:** ~1–4 min of rendering on 4 CPUs (clip analysis is cached).
 
-## 6. Limitations (honest)
+## 6. Self-review per pilot (frame contact sheets)
+- **A01:** strong hook (red bodywork) + "MONACO / STATE OF MIND"; varied (sea, cars, champagne, people). Only 2–3 shots are really Monaco.
+- **A02:** a coherent arc (slope → lifts → party → fire → sunset). Mountains are generic (not Courchevel). The text never names a resort.
+- **A03:** the most "campaign" film (red, metal, night, motorbikes); the drop at 1 beat works. Several bike shots come from the same shoot.
+- **A04:** the brightest and most aspirational (turquoise, sunsets, boats, party); the best candidate for the first test.
+- **A05:** elegant but the weakest: Mixkit has no mansions or premium interiors. Built on watches, architecture, pools and glasses.
+- **A06:** a cold → warm contrast with the drop on the switch; the effort section uses dawn running, gym, workshop and rain.
+
+## 7. Limitations (honest)
 - **Mixkit footage:**
   - There is little Monaco, Dubai, Courchevel or St. Moritz footage. A02 uses generic mountains; A01 has only 2–3 real Monaco shots.
   - For truly "premium" location footage you need paid banks or your own shoots (not authorised).

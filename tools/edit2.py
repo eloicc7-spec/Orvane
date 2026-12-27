@@ -86,6 +86,16 @@ def window_score(a, need, prefer_motion=0.5):
     return best, bt
 
 
+SAME_ID = {}
+for _l in open(Path(__file__).resolve().parents[1] / "licenses.tsv"):
+    _c = _l.split("\t")
+    if _c[0].startswith("footage/") and len(_c) > 1:
+        import re as _re
+        _m = _re.search(r"-(\d+)/?$", _c[1].strip())
+        if _m:
+            SAME_ID[_c[0][8:-4]] = _m.group(1)
+
+
 def choose(slots, durations, used):
     plan, prev, used_pal = [], None, []
     for slot, need in zip(slots, durations):
@@ -119,6 +129,7 @@ def choose(slots, durations, used):
         cands.sort(key=lambda c: -c[0])
         _, name, t0, a = cands[0]
         used.add(name)
+        used.update(n for n, i in SAME_ID.items() if i == SAME_ID.get(name))
         used_pal.append(np.array(a["palette"]))
         prev = {"a": a, "slot": slot, "name": name}
         plan.append({"slot": slot, "clip": name, "in": t0, "dur": need, "a": a})

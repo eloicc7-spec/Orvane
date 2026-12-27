@@ -1,0 +1,168 @@
+{
+ "id": "A05",
+ "music": "/home/user/Vicecrypta-/projects/p02/v2/music/A05.wav",
+ "bpm": 118,
+ "duration": 24.4,
+ "shots": [
+  {
+   "shot": 0,
+   "section": "hook",
+   "role": "watch",
+   "clip": "v2_3674",
+   "in": 0.5,
+   "dur": 2.033,
+   "move": "pull",
+   "exposure": 0.336
+  },
+  {
+   "shot": 1,
+   "section": "slow",
+   "role": "architecture",
+   "clip": "B01_up",
+   "in": 0.5,
+   "dur": 2.033,
+   "move": "static",
+   "exposure": 0.161
+  },
+  {
+   "shot": 2,
+   "section": "slow",
+   "role": "interior",
+   "clip": "v2_4047",
+   "in": 1.75,
+   "dur": 2.033,
+   "move": "drift_l",
+   "exposure": -0.185
+  },
+  {
+   "shot": 3,
+   "section": "slow",
+   "role": "pool",
+   "clip": "v2_4045",
+   "in": 0.5,
+   "dur": 2.033,
+   "move": "static",
+   "exposure": -0.22
+  },
+  {
+   "shot": 4,
+   "section": "slow",
+   "role": "architecture",
+   "clip": "v2_49871",
+   "in": 0.5,
+   "dur": 2.033,
+   "move": "drift_r",
+   "exposure": 0.555
+  },
+  {
+   "shot": 5,
+   "section": "slow",
+   "role": "dinner",
+   "clip": "v2_22738",
+   "in": 3.25,
+   "dur": 2.033,
+   "move": "push",
+   "exposure": -0.016
+  },
+  {
+   "shot": 6,
+   "section": "slow",
+   "role": "interior",
+   "clip": "B01_revolve",
+   "in": 6.25,
+   "dur": 2.033,
+   "move": "pull",
+   "exposure": 0.6
+  },
+  {
+   "shot": 7,
+   "section": "detail",
+   "role": "watch",
+   "clip": "v2_3653",
+   "in": 1.25,
+   "dur": 1.033,
+   "move": "static",
+   "exposure": 0.438
+  },
+  {
+   "shot": 8,
+   "section": "detail",
+   "role": "craft",
+   "clip": "v2_3652",
+   "in": 8.75,
+   "dur": 1.0,
+   "move": "push",
+   "exposure": -0.165
+  },
+  {
+   "shot": 9,
+   "section": "detail",
+   "role": "glass",
+   "clip": "v2_51631",
+   "in": 12.0,
+   "dur": 1.033,
+   "move": "drift_r",
+   "exposure": 0.068
+  },
+  {
+   "shot": 10,
+   "section": "detail",
+   "role": "architecture",
+   "clip": "v2_40653",
+   "in": 7.5,
+   "dur": 1.0,
+   "move": "static",
+   "exposure": 0.6
+  },
+  {
+   "shot": 11,
+   "section": "detail",
+   "role": "watch",
+   "clip": "v2_3672",
+   "in": 9.5,
+   "dur": 1.033,
+   "move": "drift_r",
+   "exposure": -0.152
+  },
+  {
+   "shot": 12,
+   "section": "detail",
+   "role": "pool",
+   "clip": "v2_2676",
+   "in": 4.75,
+   "dur": 1.0,
+   "move": "push",
+   "exposure": -0.052
+  },
+  {
+   "shot": 13,
+   "section": "detail",
+   "role": "craft",
+   "clip": "B02_craft",
+   "in": 3.5,
+   "dur": 1.033,
+   "move": "drift_l",
+   "exposure": -0.127
+  },
+  {
+   "shot": 14,
+   "section": "detail",
+   "role": "glass",
+   "clip": "v2_51571",
+   "in": 28.25,
+   "dur": 1.0,
+   "move": "pull",
+   "exposure": -0.114
+  },
+  {
+   "shot": 15,
+   "section": "end",
+   "role": "view",
+   "clip": "v2_4692",
+   "in": 8.0,
+   "dur": 2.033,
+   "move": "static",
+   "exposure": 0.145
+  }
+ ]
+}

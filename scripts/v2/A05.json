@@ -98,12 +98,9 @@
   "interior": {
    "role": "interior",
    "clips": [
-    "v2_4046",
-    "v2_4047",
-    "v2_4488",
-    "v2_4019",
     "B01_revolve",
-    "v2_4076"
+    "v2_4076",
+    "v2_4047"
    ],
    "scale": "wide"
   },
@@ -111,8 +108,7 @@
    "role": "pool",
    "clips": [
     "v2_4045",
-    "v2_2676",
-    "A01_pool"
+    "v2_2676"
    ],
    "scale": "wide",
    "alt": [

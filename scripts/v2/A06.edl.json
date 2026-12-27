@@ -1,0 +1,258 @@
+{
+ "id": "A06",
+ "music": "/home/user/Vicecrypta-/projects/p02/v2/music/A06.wav",
+ "bpm": 122,
+ "duration": 20.666666666666668,
+ "shots": [
+  {
+   "shot": 0,
+   "section": "effort",
+   "role": "early",
+   "clip": "C01_clock",
+   "in": 2.75,
+   "dur": 1.0,
+   "move": "static",
+   "exposure": -0.267
+  },
+  {
+   "shot": 1,
+   "section": "effort",
+   "role": "work",
+   "clip": "v2_597",
+   "in": 8.5,
+   "dur": 0.967,
+   "move": "drift_l",
+   "exposure": 0.275
+  },
+  {
+   "shot": 2,
+   "section": "effort",
+   "role": "detail",
+   "clip": "C02_oil",
+   "in": 12.5,
+   "dur": 1.0,
+   "move": "push",
+   "exposure": 0.6
+  },
+  {
+   "shot": 3,
+   "section": "effort",
+   "role": "rain",
+   "clip": "C01_rain",
+   "in": 1.0,
+   "dur": 0.967,
+   "move": "static",
+   "exposure": 0.046
+  },
+  {
+   "shot": 4,
+   "section": "effort",
+   "role": "work",
+   "clip": "v2_609",
+   "in": 3.0,
+   "dur": 1.0,
+   "move": "drift_l",
+   "exposure": 0.077
+  },
+  {
+   "shot": 5,
+   "section": "effort",
+   "role": "walk",
+   "clip": "v2_608",
+   "in": 3.0,
+   "dur": 0.967,
+   "move": "push",
+   "exposure": 0.26
+  },
+  {
+   "shot": 6,
+   "section": "effort",
+   "role": "clock",
+   "clip": "C02_walk",
+   "in": 2.25,
+   "dur": 1.0,
+   "move": "static",
+   "exposure": 0.086
+  },
+  {
+   "shot": 7,
+   "section": "effort",
+   "role": "detail",
+   "clip": "C02_mech2",
+   "in": 1.75,
+   "dur": 0.967,
+   "move": "drift_l",
+   "exposure": 0.6
+  },
+  {
+   "shot": 8,
+   "section": "freedom",
+   "role": "moto",
+   "clip": "v2_39930",
+   "in": 2.0,
+   "dur": 0.5,
+   "move": "pull",
+   "exposure": 0.335
+  },
+  {
+   "shot": 9,
+   "section": "freedom",
+   "role": "sea",
+   "clip": "v2_5363",
+   "in": 9.25,
+   "dur": 0.5,
+   "move": "static",
+   "exposure": 0.228
+  },
+  {
+   "shot": 10,
+   "section": "freedom",
+   "role": "car",
+   "clip": "v2_52427",
+   "in": 6.5,
+   "dur": 0.467,
+   "move": "drift_l",
+   "exposure": 0.098
+  },
+  {
+   "shot": 11,
+   "section": "freedom",
+   "role": "ski",
+   "clip": "v2_3338",
+   "in": 2.25,
+   "dur": 0.5,
+   "move": "push",
+   "exposure": -0.14
+  },
+  {
+   "shot": 12,
+   "section": "freedom",
+   "role": "boat",
+   "clip": "v2_5007",
+   "in": 6.5,
+   "dur": 0.5,
+   "move": "pull",
+   "exposure": -0.173
+  },
+  {
+   "shot": 13,
+   "section": "freedom",
+   "role": "toast",
+   "clip": "v2_51631",
+   "in": 12.0,
+   "dur": 0.5,
+   "move": "static",
+   "exposure": 0.068
+  },
+  {
+   "shot": 14,
+   "section": "freedom",
+   "role": "moto",
+   "clip": "v2_39934",
+   "in": 4.25,
+   "dur": 0.467,
+   "move": "pull",
+   "exposure": 0.201
+  },
+  {
+   "shot": 15,
+   "section": "freedom",
+   "role": "beach",
+   "clip": "v2_1224",
+   "in": 17.5,
+   "dur": 0.5,
+   "move": "static",
+   "exposure": 0.06
+  },
+  {
+   "shot": 16,
+   "section": "freedom",
+   "role": "car",
+   "clip": "v2_49",
+   "in": 2.5,
+   "dur": 0.5,
+   "move": "pull",
+   "exposure": -0.176
+  },
+  {
+   "shot": 17,
+   "section": "freedom",
+   "role": "sea",
+   "clip": "v2_40097",
+   "in": 9.5,
+   "dur": 0.5,
+   "move": "static",
+   "exposure": -0.095
+  },
+  {
+   "shot": 18,
+   "section": "arrive",
+   "role": "road",
+   "clip": "v2_4633",
+   "in": 1.75,
+   "dur": 0.967,
+   "move": "push",
+   "exposure": 0.055
+  },
+  {
+   "shot": 19,
+   "section": "arrive",
+   "role": "yacht",
+   "clip": "v2_4301",
+   "in": 2.0,
+   "dur": 1.0,
+   "move": "pull",
+   "exposure": -0.254
+  },
+  {
+   "shot": 20,
+   "section": "arrive",
+   "role": "beach",
+   "clip": "v2_44528",
+   "in": 1.5,
+   "dur": 0.967,
+   "move": "drift_r",
+   "exposure": 0.009
+  },
+  {
+   "shot": 21,
+   "section": "arrive",
+   "role": "peak",
+   "clip": "v2_3362",
+   "in": 13.0,
+   "dur": 1.0,
+   "move": "static",
+   "exposure": -0.125
+  },
+  {
+   "shot": 22,
+   "section": "arrive",
+   "role": "car",
+   "clip": "v2_74",
+   "in": 0.5,
+   "dur": 0.967,
+   "move": "push",
+   "exposure": 0.6
+  },
+  {
+   "shot": 23,
+   "section": "arrive",
+   "role": "sunset",
+   "clip": "A01_sunset",
+   "in": 0.5,
+   "dur": 1.0,
+   "move": "drift_l",
+   "exposure": 0.067
+  },
+  {
+   "shot": 24,
+   "section": "end",
+   "role": "sunset",
+   "clip": "v2_36676",
+   "in": 7.75,
+   "dur": 1.967,
+   "move": "push",
+   "exposure": 0.135
+  }
+ ]
+}

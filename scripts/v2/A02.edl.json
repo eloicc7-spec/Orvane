@@ -1,0 +1,268 @@
+{
+ "id": "A02",
+ "music": "/home/user/Vicecrypta-/projects/p02/v2/music/A02.wav",
+ "bpm": 126,
+ "duration": 21.9,
+ "shots": [
+  {
+   "shot": 0,
+   "section": "hook",
+   "role": "hero",
+   "clip": "v2_3338",
+   "in": 11.0,
+   "dur": 0.967,
+   "move": "drift_l",
+   "exposure": -0.159
+  },
+  {
+   "shot": 1,
+   "section": "hook",
+   "role": "peak",
+   "clip": "v2_3362",
+   "in": 13.75,
+   "dur": 0.933,
+   "move": "static",
+   "exposure": -0.124
+  },
+  {
+   "shot": 2,
+   "section": "build",
+   "role": "slope",
+   "clip": "v2_3314",
+   "in": 7.5,
+   "dur": 0.967,
+   "move": "pull",
+   "exposure": -0.063
+  },
+  {
+   "shot": 3,
+   "section": "build",
+   "role": "lift",
+   "clip": "v2_3363",
+   "in": 1.0,
+   "dur": 0.933,
+   "move": "drift_l",
+   "exposure": 0.288
+  },
+  {
+   "shot": 4,
+   "section": "build",
+   "role": "peak",
+   "clip": "v2_3384",
+   "in": 14.0,
+   "dur": 0.967,
+   "move": "static",
+   "exposure": -0.058
+  },
+  {
+   "shot": 5,
+   "section": "build",
+   "role": "slope",
+   "clip": "v2_3373",
+   "in": 3.25,
+   "dur": 0.933,
+   "move": "pull",
+   "exposure": -0.203
+  },
+  {
+   "shot": 6,
+   "section": "build",
+   "role": "cabin",
+   "clip": "A02_fog",
+   "in": 2.0,
+   "dur": 0.967,
+   "move": "push",
+   "exposure": -0.108
+  },
+  {
+   "shot": 7,
+   "section": "build",
+   "role": "snow",
+   "clip": "v2_3354",
+   "in": 8.75,
+   "dur": 0.967,
+   "move": "static",
+   "exposure": -0.282
+  },
+  {
+   "shot": 8,
+   "section": "drop",
+   "role": "slope",
+   "clip": "v2_3351",
+   "in": 13.75,
+   "dur": 0.467,
+   "move": "pull",
+   "exposure": -0.348
+  },
+  {
+   "shot": 9,
+   "section": "drop",
+   "role": "party",
+   "clip": "v2_341",
+   "in": 5.0,
+   "dur": 0.467,
+   "move": "drift_r",
+   "exposure": -0.231
+  },
+  {
+   "shot": 10,
+   "section": "drop",
+   "role": "hero",
+   "clip": "v2_3380",
+   "in": 9.25,
+   "dur": 0.467,
+   "move": "push",
+   "exposure": -0.387
+  },
+  {
+   "shot": 11,
+   "section": "drop",
+   "role": "party",
+   "clip": "v2_350",
+   "in": 10.25,
+   "dur": 0.5,
+   "move": "drift_r",
+   "exposure": 0.392
+  },
+  {
+   "shot": 12,
+   "section": "drop",
+   "role": "toast",
+   "clip": "v2_51631",
+   "in": 12.75,
+   "dur": 0.467,
+   "move": "push",
+   "exposure": 0.068
+  },
+  {
+   "shot": 13,
+   "section": "drop",
+   "role": "slope",
+   "clip": "A02_skisun",
+   "in": 2.5,
+   "dur": 0.467,
+   "move": "static",
+   "exposure": 0.064
+  },
+  {
+   "shot": 14,
+   "section": "drop",
+   "role": "dj",
+   "clip": "v2_833",
+   "in": 1.0,
+   "dur": 0.5,
+   "move": "pull",
+   "exposure": 0.6
+  },
+  {
+   "shot": 15,
+   "section": "drop",
+   "role": "party",
+   "clip": "v2_302",
+   "in": 8.5,
+   "dur": 0.467,
+   "move": "drift_l",
+   "exposure": 0.214
+  },
+  {
+   "shot": 16,
+   "section": "party",
+   "role": "toast",
+   "clip": "v2_51529",
+   "in": 9.75,
+   "dur": 0.933,
+   "move": "static",
+   "exposure": 0.429
+  },
+  {
+   "shot": 17,
+   "section": "party",
+   "role": "party",
+   "clip": "v2_4640",
+   "in": 6.5,
+   "dur": 0.967,
+   "move": "drift_r",
+   "exposure": 0.58
+  },
+  {
+   "shot": 18,
+   "section": "party",
+   "role": "fire",
+   "clip": "A02_firehand",
+   "in": 4.5,
+   "dur": 0.967,
+   "move": "push",
+   "exposure": 0.6
+  },
+  {
+   "shot": 19,
+   "section": "party",
+   "role": "dj",
+   "clip": "v2_4127",
+   "in": 2.75,
+   "dur": 0.933,
+   "move": "static",
+   "exposure": 0.6
+  },
+  {
+   "shot": 20,
+   "section": "party",
+   "role": "toast",
+   "clip": "v2_51571",
+   "in": 8.0,
+   "dur": 0.967,
+   "move": "push",
+   "exposure": -0.002
+  },
+  {
+   "shot": 21,
+   "section": "party",
+   "role": "party",
+   "clip": "v2_51540",
+   "in": 29.0,
+   "dur": 0.933,
+   "move": "drift_l",
+   "exposure": 0.523
+  },
+  {
+   "shot": 22,
+   "section": "ride",
+   "role": "drive",
+   "clip": "A02_drive",
+   "in": 1.0,
+   "dur": 0.967,
+   "move": "pull",
+   "exposure": 0.6
+  },
+  {
+   "shot": 23,
+   "section": "ride",
+   "role": "peak",
+   "clip": "v2_3370",
+   "in": 16.0,
+   "dur": 0.933,
+   "move": "static",
+   "exposure": 0.114
+  },
+  {
+   "shot": 24,
+   "section": "ride",
+   "role": "fire",
+   "clip": "A02_fire",
+   "in": 4.5,
+   "dur": 0.967,
+   "move": "drift_r",
+   "exposure": 0.6
+  },
+  {
+   "shot": 25,
+   "section": "end",
+   "role": "sunset",
+   "clip": "v2_4283",
+   "in": 9.5,
+   "dur": 1.9,
+   "move": "pull",
+   "exposure": -0.218
+  }
+ ]
+}
