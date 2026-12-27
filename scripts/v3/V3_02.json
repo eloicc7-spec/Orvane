@@ -1,0 +1,187 @@
+{
+ "title": "Après-Ski Experience",
+ "look": "alpine3",
+ "music": "/home/user/Vicecrypta-/projects/p02/v3/music/V3_02.wav",
+ "music_args": [
+  "apres",
+  11,
+  22,
+  [
+   [
+    "hook",
+    2
+   ],
+   [
+    "build",
+    2
+   ],
+   [
+    "drop",
+    4
+   ],
+   [
+    "ride",
+    3
+   ]
+  ]
+ ],
+ "pool": [
+  "A02_aerial",
+  "A02_cabins",
+  "A02_cable",
+  "A02_fire",
+  "A02_firehand",
+  "A02_fog",
+  "A02_ski",
+  "A02_skisun",
+  "v2_22738",
+  "v2_302",
+  "v2_3314",
+  "v2_3317",
+  "v2_332",
+  "v2_3338",
+  "v2_3346",
+  "v2_3347",
+  "v2_3351",
+  "v2_3354",
+  "v2_3362",
+  "v2_3363",
+  "v2_3370",
+  "v2_3373",
+  "v2_3380",
+  "v2_3384",
+  "v2_3389",
+  "v2_341",
+  "v2_348",
+  "v2_350",
+  "v2_4018",
+  "v2_4064",
+  "v2_4127",
+  "v2_4151",
+  "v2_42299",
+  "v2_4283",
+  "v2_4344",
+  "v2_4633",
+  "v2_4640",
+  "v2_46893",
+  "v2_46896",
+  "v2_51529",
+  "v2_51539",
+  "v2_51540",
+  "v2_51541",
+  "v2_51549",
+  "v2_51562",
+  "v2_51571",
+  "v2_51631",
+  "v2_52415",
+  "v2_833"
+ ],
+ "sections": [
+  {
+   "name": "hook",
+   "bars": 2,
+   "cut": 2,
+   "slots": [
+    "hook",
+    "peak",
+    "slope",
+    "lift"
+   ]
+  },
+  {
+   "name": "build",
+   "bars": 2,
+   "cut": 2,
+   "slots": [
+    "slope",
+    "peak",
+    "cabin",
+    "fire"
+   ]
+  },
+  {
+   "name": "drop",
+   "bars": 2,
+   "cut": 1,
+   "slots": [
+    "slope",
+    "party",
+    "toast",
+    "slope",
+    "dj",
+    "party",
+    "slope",
+    "toast"
+   ]
+  },
+  {
+   "name": "ride",
+   "bars": 3,
+   "cut": 2,
+   "slots": [
+    "party",
+    "toast",
+    "fire",
+    "dj",
+    "slope",
+    "peak"
+   ]
+  },
+  {
+   "name": "outro",
+   "bars": 2,
+   "cut": 4,
+   "slots": [
+    "sunset",
+    "loop"
+   ]
+  }
+ ],
+ "slots": {
+  "hook": {
+   "prompt": "a skier carving fast through fresh powder snow, sunny day",
+   "clips": [
+    "v2_3338",
+    "v2_3373",
+    "v2_3380"
+   ],
+   "motion": 0.9
+  },
+  "peak": {
+   "prompt": "majestic snowy mountain peaks above the clouds"
+  },
+  "slope": {
+   "prompt": "skiers going down a sunny snowy slope",
+   "motion": 0.8
+  },
+  "lift": {
+   "prompt": "chairlift cable car over snowy pine forest"
+  },
+  "cabin": {
+   "prompt": "cozy wooden mountain chalet in the snow"
+  },
+  "fire": {
+   "prompt": "warm fireplace with burning logs, cozy"
+  },
+  "party": {
+   "prompt": "friends dancing and celebrating at a party, festive lights",
+   "motion": 0.8
+  },
+  "toast": {
+   "prompt": "friends toasting with champagne glasses, celebration"
+  },
+  "dj": {
+   "prompt": "a DJ mixing music on a mixer with colorful lights",
+   "motion": 0.7
+  },
+  "sunset": {
+   "prompt": "golden sunset light over snowy mountains",
+   "speed": 0.85
+  },
+  "loop": {
+   "prompt": "skier in powder snow"
+  }
+ },
+ "texts": [],
+ "id": "V3_02"
+}

@@ -1,0 +1,197 @@
+{
+ "title": "Mediterranean Summer",
+ "look": "medsun3",
+ "music": "/home/user/Vicecrypta-/projects/p02/v3/music/V3_04.wav",
+ "music_args": [
+  "medsun",
+  12,
+  24,
+  [
+   [
+    "hook",
+    2
+   ],
+   [
+    "build",
+    2
+   ],
+   [
+    "drop",
+    6
+   ],
+   [
+    "ride",
+    2
+   ]
+  ]
+ ],
+ "pool": [
+  "A01_pool",
+  "A01_poolview",
+  "A01_port",
+  "A01_sunset",
+  "A01_town",
+  "A01_yacht",
+  "B01_rooftop",
+  "C01_couple",
+  "v2_1214",
+  "v2_1224",
+  "v2_2049",
+  "v2_2164",
+  "v2_2169",
+  "v2_22738",
+  "v2_2676",
+  "v2_36676",
+  "v2_38794",
+  "v2_40080",
+  "v2_40097",
+  "v2_40098",
+  "v2_40099",
+  "v2_4029",
+  "v2_4045",
+  "v2_4047",
+  "v2_4064",
+  "v2_4151",
+  "v2_4204",
+  "v2_4301",
+  "v2_4317",
+  "v2_4446",
+  "v2_44474",
+  "v2_44495",
+  "v2_44498",
+  "v2_44499",
+  "v2_44500",
+  "v2_44528",
+  "v2_44535",
+  "v2_44536",
+  "v2_4640",
+  "v2_4641",
+  "v2_4680",
+  "v2_46893",
+  "v2_46896",
+  "v2_4692",
+  "v2_4995",
+  "v2_4997",
+  "v2_5007",
+  "v2_5363",
+  "v2_5375"
+ ],
+ "sections": [
+  {
+   "name": "hook",
+   "bars": 2,
+   "cut": 2,
+   "slots": [
+    "hook",
+    "villa",
+    "beach",
+    "sail"
+   ]
+  },
+  {
+   "name": "build",
+   "bars": 2,
+   "cut": 2,
+   "slots": [
+    "sea",
+    "pool",
+    "cliff",
+    "couple"
+   ]
+  },
+  {
+   "name": "drop",
+   "bars": 4,
+   "cut": 2,
+   "slots": [
+    "boat",
+    "beach",
+    "sail",
+    "pool",
+    "sea",
+    "couple",
+    "boat",
+    "island"
+   ]
+  },
+  {
+   "name": "drop",
+   "bars": 2,
+   "cut": 1,
+   "slots": [
+    "party",
+    "boat",
+    "sea",
+    "fireworks",
+    "couple",
+    "boat",
+    "party",
+    "sea"
+   ]
+  },
+  {
+   "name": "outro",
+   "bars": 2,
+   "cut": 4,
+   "slots": [
+    "sunset",
+    "loop"
+   ]
+  }
+ ],
+ "slots": {
+  "hook": {
+   "prompt": "a white sailboat sailing on deep blue sea, aerial view",
+   "clips": [
+    "v2_40097",
+    "v2_4680",
+    "v2_5375"
+   ],
+   "motion": 0.5
+  },
+  "villa": {
+   "prompt": "luxury villa with infinity pool overlooking the sea"
+  },
+  "beach": {
+   "prompt": "woman walking on a beach at golden hour"
+  },
+  "sail": {
+   "prompt": "sailboat in a sunny bay"
+  },
+  "sea": {
+   "prompt": "turquoise mediterranean water from above"
+  },
+  "pool": {
+   "prompt": "luxury swimming pool with sun loungers"
+  },
+  "cliff": {
+   "prompt": "rocky coastline cliffs and sea"
+  },
+  "couple": {
+   "prompt": "happy couple relaxing in the sun on vacation"
+  },
+  "boat": {
+   "prompt": "motorboat speeding across clear blue water",
+   "motion": 0.8
+  },
+  "island": {
+   "prompt": "tropical island from above"
+  },
+  "party": {
+   "prompt": "people dancing at a summer beach party at night",
+   "motion": 0.8
+  },
+  "fireworks": {
+   "prompt": "fireworks in the night sky"
+  },
+  "sunset": {
+   "prompt": "orange sunset over the sea",
+   "speed": 0.85
+  },
+  "loop": {
+   "prompt": "sailboat"
+  }
+ },
+ "texts": [],
+ "id": "V3_04"
+}

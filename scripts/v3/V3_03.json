@@ -1,0 +1,184 @@
+{
+ "title": "Dream Garage",
+ "look": "garage3",
+ "music": "/home/user/Vicecrypta-/projects/p02/v3/music/V3_03.wav",
+ "music_args": [
+  "garage",
+  9,
+  23,
+  [
+   [
+    "hook",
+    1
+   ],
+   [
+    "build",
+    2
+   ],
+   [
+    "drop",
+    4
+   ],
+   [
+    "ride",
+    2
+   ]
+  ]
+ ],
+ "pool": [
+  "A01_car",
+  "A01_carclose",
+  "A01_road",
+  "A01_town",
+  "A02_cable",
+  "A02_drive",
+  "B02_car",
+  "C02_front",
+  "C02_garage",
+  "C02_mech",
+  "C02_mech2",
+  "C02_moto",
+  "C02_oil",
+  "C02_road",
+  "v2_3363",
+  "v2_39917",
+  "v2_39920",
+  "v2_39928",
+  "v2_39929",
+  "v2_39930",
+  "v2_39934",
+  "v2_41937",
+  "v2_43180",
+  "v2_44541",
+  "v2_44542",
+  "v2_44557",
+  "v2_44559",
+  "v2_4633",
+  "v2_49",
+  "v2_506",
+  "v2_52427",
+  "v2_53",
+  "v2_63",
+  "v2_64",
+  "v2_65",
+  "v2_66",
+  "v2_71",
+  "v2_72",
+  "v2_74",
+  "v2_75"
+ ],
+ "punch_sections": [
+  "drop",
+  "ride"
+ ],
+ "sections": [
+  {
+   "name": "hook",
+   "bars": 1,
+   "cut": 2,
+   "slots": [
+    "hook",
+    "gauge"
+   ]
+  },
+  {
+   "name": "build",
+   "bars": 2,
+   "cut": 2,
+   "slots": [
+    "detail",
+    "garage",
+    "moto",
+    "engine"
+   ]
+  },
+  {
+   "name": "drop",
+   "bars": 2,
+   "cut": 1,
+   "slots": [
+    "car",
+    "moto",
+    "road",
+    "car",
+    "engine",
+    "moto",
+    "car",
+    "road"
+   ]
+  },
+  {
+   "name": "drop",
+   "bars": 2,
+   "cut": 1,
+   "slots": [
+    "moto",
+    "car",
+    "road",
+    "detail",
+    "car",
+    "moto",
+    "road",
+    "car"
+   ]
+  },
+  {
+   "name": "ride",
+   "bars": 1,
+   "cut": 2,
+   "slots": [
+    "road",
+    "car"
+   ]
+  },
+  {
+   "name": "outro",
+   "bars": 1,
+   "cut": 4,
+   "slots": [
+    "loop"
+   ]
+  }
+ ],
+ "slots": {
+  "hook": {
+   "prompt": "sports car red tail lights glowing at night",
+   "clips": [
+    "v2_75",
+    "v2_66",
+    "v2_53",
+    "v2_74"
+   ],
+   "motion": 0.5
+  },
+  "gauge": {
+   "prompt": "a car tachometer needle rising, dashboard lights"
+  },
+  "detail": {
+   "prompt": "close-up detail of a motorcycle headlight and chrome"
+  },
+  "garage": {
+   "prompt": "a sports car parked in a dark garage"
+  },
+  "moto": {
+   "prompt": "a motorcyclist riding fast on an open road",
+   "motion": 0.9
+  },
+  "engine": {
+   "prompt": "close-up of an engine, mechanical detail"
+  },
+  "car": {
+   "prompt": "a sports car driving fast, dynamic shot",
+   "motion": 0.9
+  },
+  "road": {
+   "prompt": "empty highway through mountains, driving point of view",
+   "motion": 0.9
+  },
+  "loop": {
+   "prompt": "tail lights"
+  }
+ },
+ "texts": [],
+ "id": "V3_03"
+}
