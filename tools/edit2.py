@@ -236,6 +236,11 @@ def build(spec_path):
     out = ROOT / "renders" / "v2" / f"{fid}.mp4"
     out.parent.mkdir(parents=True, exist_ok=True)
     grad = ROOT / "v2" / "grad.png"  # soft bottom gradient so serif text reads on snow/sky without boxes
+    if not grad.exists():
+        from PIL import Image
+        g = np.zeros((H, W, 4), np.uint8)
+        g[..., 3] = (np.clip((np.arange(H) - 1050) / (H - 1050), 0, 1) ** 1.6 * 0.42 * 255).astype(np.uint8)[:, None]
+        Image.fromarray(g).save(grad)
     sh(["ffmpeg", "-v", "error", "-y", "-f", "concat", "-safe", "0", "-i", str(wd / "list.txt"), "-i", spec["music"], "-loop", "1", "-i", str(grad),
         "-filter_complex", f"[0:v][2:v]overlay=0:0:shortest=1[g];[g]{','.join(post)}[v];[1:a]atrim=0:{total:.3f},afade=t=out:st={total - 1.2:.3f}:d=1.2,loudnorm=I=-14:TP=-1.0:LRA=9[a]",
         "-map", "[v]", "-map", "[a]", "-c:v", "libx264", "-preset", "slow", "-crf", "17", "-pix_fmt", "yuv420p", "-c:a", "aac", "-b:a", "256k",
