@@ -4,8 +4,7 @@
 - **YouTube (verified):** public channel pages and RSS feeds read on 27/12/2026 (`tools/yt_research.py`, `tools/yt_handles.py`; raw data in
   `competitors_named.json` / `competitors_yt.json`). Figures: subscribers as shown on the page; views for the last 15 uploads.
   The RSS feed mixes Shorts and long videos, so "top reciente" can be either.
-- **Instagram / TikTok:** this lab's network blocks instagram.com and tiktok.com. Their figures below are **reported by third-party
-  trackers** (source linked), not verified by us. A host-access card for a direct check is optional (see LAB_REPORT_v2).
+- **Instagram / TikTok:** section B = reported by third-party trackers (linked). Section B2 = verified directly on public profiles.
 - Thumbnails/first frames could not be downloaded (i.ytimg.com is blocked too). Visual analysis comes from titles, public
   descriptions and the formats these accounts are known for. It is a hypothesis, not a measurement.
 
@@ -59,6 +58,26 @@
 | Carspotter Daily Monaco | YouTube/IG | 730 K+ subs, 415 M+ views (tracker; we verified 780 K on YouTube) | [ThoughtLeaders](https://app.thoughtleaders.io/youtube/carspotter-daily-monaco) |
 | Luxury TikTok ranking (US) | TikTok | category leaders 10–28 M (broad "luxury") | [Heepsy](https://www.heepsy.com/en/find-influencers/tiktok/luxury/united-states) |
 | #oldmoney | TikTok | hashtag cited from 680 M up to 8.6 B views (sources disagree) | [Later](https://later.com/social-media-glossary/old-money-aesthetic/) · [Know Your Meme](https://knowyourmeme.com/memes/old-money-aesthetic) |
+
+## B2. Verified directly on 27/12/2026 (after the owner enabled TikTok/Instagram access)
+| Account | Platform | Followers | Other public data |
+|---|---|---|---|
+| [Supercar Blondie](https://www.tiktok.com/@supercarblondie) | TikTok | 20.4 M | 385.7 M likes · 1,253 videos |
+| [Supercar Blondie](https://www.instagram.com/supercarblondie/) | Instagram | 17 M | 2,841 posts |
+| [Ferrari](https://www.tiktok.com/@ferrari) | TikTok | 7.5 M | brand campaigns |
+| [Lamborghini](https://www.tiktok.com/@lamborghini) | TikTok | 5.7 M | brand campaigns |
+| [Porsche](https://www.tiktok.com/@porsche) | TikTok | 5.5 M | brand campaigns |
+| [GERCOLLECTOR](https://www.instagram.com/gercollector/) | Instagram | 2 M | 3,529 posts (faceless car collection) |
+| [Shmee150](https://www.tiktok.com/@shmee150) | TikTok | 899.5 K | 34.6 M likes |
+| [Ushuaïa Ibiza](https://www.tiktok.com/@ushuaiaibiza) | TikTok | 701.8 K | Ibiza club / summer |
+| [Visit Dubai](https://www.tiktok.com/@visitdubai) | TikTok | 492.7 K | destination |
+| [Rolex](https://www.tiktok.com/@rolex) | TikTok | 233.8 K | watches |
+| [Four Seasons](https://www.tiktok.com/@fourseasons) | TikTok | 92 K | hotels |
+| [YachtBuyer](https://www.tiktok.com/@yachtbuyer) | TikTok | 82 K | yachts |
+| [Carspotter Daily Monaco](https://www.instagram.com/carspotterdailymonaco/) | Instagram | 70 K | 701 posts |
+| [Sotheby's Realty](https://www.tiktok.com/@sothebysrealty) | TikTok | 33.9 K | luxury real estate |
+Instagram stops answering without a login after a few checks (rate limit), so most Instagram figures are still those in section B.
+Data: `research/social_verified.json`, script `tools/social_check.py`. In total: 36 YouTube + 14 TikTok/Instagram verified + 7 reported.
 
 ## C. What the best performers have in common (patterns, not causes)
 1. **A real place or object, named in the first second:** "MONACO CHRISTMAS ELEGANCE" (201 K), "Lake Como 8K HDR" (1.15 M), "Inside the Season" (1.25 M, Courchevel).
