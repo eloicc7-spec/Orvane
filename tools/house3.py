@@ -15,7 +15,7 @@ sys.path.insert(0, str(Path(__file__).parent))
 import house as H  # noqa: E402
 from house import SR, midi, lp, hp, place, reverb, delay, pad, pluck, epiano, piano, marimba, bass, riser, impact  # noqa: E402
 
-SAMP = Path("/home/user/Vicecrypta-/projects/p02/samples")
+SAMP = Path("/home/user/p02data/samples")
 _cache = {}
 
 
@@ -99,6 +99,9 @@ STY = {
     "apres": dict(bpm=126, root=62, prog=[(0, "maj"), (-3, "min"), (-7, "maj"), (-5, "maj")], lead="piano", bassk="deep", perc=False, vox=True),
     "garage": dict(bpm=126, root=53, prog=[(0, "min"), (0, "min"), (-4, "maj"), (-2, "maj")], lead="pluck", bassk="rolling", perc=False, vox=False),
     "medsun": dict(bpm=120, root=55, prog=[(0, "min"), (-4, "maj"), (-2, "maj"), (-5, "min")], lead="marimba", bassk="deep", perc=True, vox=True),
+    # v4 (28/12): dark deep house for the Dark Luxury line (low-passed pads, sparse piano, deep sub) and a bright dream style
+    "noir": dict(bpm=116, root=50, prog=[(0, "min"), (-4, "maj"), (-9, "min"), (-2, "maj")], lead="piano", bassk="deep", perc=False, vox=True, dark=2600),
+    "dream": dict(bpm=120, root=56, prog=[(0, "maj"), (-5, "maj"), (-3, "min"), (-7, "maj")], lead="pluck", bassk="deep", perc=True, vox=True),
 }
 
 
@@ -236,6 +239,9 @@ def render(style, bars, seed=1, sections=None):
     side = Mu[:, 0] - Mu[:, 1]
     mid = (Mu[:, 0] + Mu[:, 1]) / 2
     Mu = np.stack([mid + side * 1.25, mid - side * 1.25], 1)  # widen pads
+    if S.get("dark"):
+        for c in range(2):
+            Mu[:, c] = lp(Mu[:, c], S["dark"])
     Lo = Lo * sc[:, None]
     Lo = np.tanh(1.6 * Lo) / 1.3
     Lo[:, 0] = lp(Lo[:, 0], 380)

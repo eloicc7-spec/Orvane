@@ -1,7 +1,7 @@
 """Three audiovisual identity directions (name NOT chosen — 'NEXORA' only as a provisional placeholder). OFL fonts only."""
 from PIL import Image, ImageDraw, ImageFont
-F = "/home/user/Vicecrypta-/projects/p02/fonts/"
-OUT = "/home/user/Vicecrypta-/projects/p02/v2/identity/"
+F = "/home/user/p02data/fonts/"
+OUT = "/home/user/p02data/v2/identity/"
 DIRS = [
     dict(key="I1_riviera_noir", title="I1 · RIVIERA NOIR", word="NEXORA", font="BodoniModa.ttf", sub="Montserrat.ttf",
          bg="#0B0B0C", fg="#F6F1E7", acc="#C8A96A", pal=["#0B0B0C", "#F6F1E7", "#C8A96A", "#7A1E22"],

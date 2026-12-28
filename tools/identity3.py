@@ -8,8 +8,8 @@ import numpy as np
 import soundfile as sf
 from PIL import Image, ImageDraw, ImageFont
 
-F = "/home/user/Vicecrypta-/projects/p02/fonts/"
-OUT = Path("/home/user/Vicecrypta-/projects/p02/v3/identity/")
+F = "/home/user/p02data/fonts/"
+OUT = Path("/home/user/p02data/v3/identity/")
 OUT.mkdir(parents=True, exist_ok=True)
 SR = 48000
 

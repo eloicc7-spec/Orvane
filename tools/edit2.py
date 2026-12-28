@@ -14,7 +14,7 @@ from pathlib import Path
 
 import numpy as np
 
-ROOT = Path("/home/user/Vicecrypta-/projects/p02")
+ROOT = Path("/home/user/p02data")
 FOOT = ROOT / "footage"
 CACHE = ROOT / "v2" / "analysis"
 WORK = ROOT / "v2" / "work"

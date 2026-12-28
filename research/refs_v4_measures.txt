@@ -1,0 +1,17 @@
+r1 Luxe.chronicles        bpm=  136 loud=-13.4dB bright= 1365Hz cuts= 20 medshot=0.60s
+r1 Jamesology Alps        bpm=  144 loud=-12.8dB bright= 1332Hz cuts= 38 medshot=0.43s
+r1 BillionaireMeex        bpm=  136 loud=-13.0dB bright= 1900Hz cuts= 17 medshot=0.83s
+r1 Arvelor                bpm=  112 loud=-15.1dB bright= 1680Hz cuts= 45 medshot=0.43s
+r1 LiamG mindset vlog     bpm=  136 loud=-14.7dB bright= 1260Hz cuts= 86 medshot=0.20s
+r1 Jamesology LakeComo    bpm=  112 loud=-13.3dB bright=  942Hz cuts= 12 medshot=0.63s
+r1 7Luxury night          bpm=  123 loud=-15.3dB bright= 2498Hz cuts=  8 medshot=0.37s
+r1 7FigureLives           bpm=   99 loud=-20.3dB bright=  819Hz cuts=  8 medshot=2.03s
+r2 courchevel UGC         bpm=  123 loud=-13.1dB bright= 2481Hz cuts= 18 medshot=0.53s
+r2 MALLET ski cars        bpm=  123 loud=-11.9dB bright= 1827Hz cuts= 11 medshot=0.97s
+r2 richest ski resort     bpm=  129 loud=-12.5dB bright= 2742Hz cuts=  6 medshot=1.27s
+r2 Maybach LuxurySpeed    bpm=   99 loud=-12.9dB bright= 1738Hz cuts=  1 medshot= nans
+r2 Momentum WIN           bpm=  129 loud=-12.5dB bright= 1635Hz cuts= 26 medshot=0.33s
+r2 Noctrenze              bpm=  152 loud=-13.5dB bright= 1544Hz cuts=  2 medshot=0.88s
+r2 Cryothum               bpm=  129 loud=-12.5dB bright= 2309Hz cuts=  3 medshot=0.35s
+r2 Successify             bpm=  129 loud=-17.3dB bright= 1530Hz cuts=  2 medshot=1.15s
+r2 MillionaireMotivation  bpm=  136 loud=-21.3dB bright=  719Hz cuts=  9 medshot=0.69s

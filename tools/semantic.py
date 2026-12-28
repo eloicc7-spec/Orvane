@@ -8,9 +8,9 @@ import numpy as np
 import onnxruntime as ort
 from tokenizers import Tokenizer
 
-M = Path("/home/user/Vicecrypta-/projects/p02/models/clip")
-FOOT = Path("/home/user/Vicecrypta-/projects/p02/footage")
-CACHE = Path("/home/user/Vicecrypta-/projects/p02/v3/clipemb")
+M = Path("/home/user/p02data/models/clip")
+FOOT = Path("/home/user/p02data/footage")
+CACHE = Path("/home/user/p02data/v3/clipemb")
 CACHE.mkdir(parents=True, exist_ok=True)
 _v = _t = _tok = None
 MEAN = np.array([0.48145466, 0.4578275, 0.40821073], np.float32)

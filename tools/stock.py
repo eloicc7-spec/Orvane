@@ -10,7 +10,7 @@ import urllib.request
 from pathlib import Path
 
 P02 = Path(__file__).resolve().parents[1]
-FOOT = P02 / "footage"
+FOOT = Path("/home/user/p02data/footage")
 LIC = P02 / "licenses.tsv"
 UA = {"User-Agent": "Mozilla/5.0"}
 
@@ -58,13 +58,17 @@ def inspect(page):
             "commercial_ok": lic == ["videoFree"] or set(lic) == {"videoFree"}, "sizes": sizes[:4], "vertical": vertical}
 
 
-def get(page, name):
+def get(page, name, log=True):
     info = inspect(page)
     if not info["commercial_ok"]:
         raise SystemExit(f"REJECTED (licence {info['licence']}): {info['title']}")
     FOOT.mkdir(parents=True, exist_ok=True)
-    for res in ("2160", "1080", "720"):
-        url = f"https://assets.mixkit.co/videos/{info['id']}/{info['id']}-{res}.mp4"
+    html = http(page).decode("utf-8", "replace")
+    m = re.search(r"https://assets\.mixkit\.co/active_storage/video_items/\d+/\d+/", html)
+    urls = [(res, f"https://assets.mixkit.co/videos/{info['id']}/{info['id']}-{res}.mp4") for res in ("2160", "1080", "720")]
+    if m:  # newer clips: active_storage paths (2026)
+        urls = [(res, f"{m.group(0)}{info['id']}-video-{res}.mp4") for res in ("2160", "1080")] + urls + [("720", f"{m.group(0)}{info['id']}-video-720.mp4")]
+    for res, url in urls:
         try:
             data = http(url, timeout=180)
         except Exception:
@@ -72,7 +76,8 @@ def get(page, name):
         if len(data) > 100_000:
             f = FOOT / f"{name}.mp4"
             f.write_bytes(data)
-            with open(LIC, "a") as fh:
+            if log:
+              with open(LIC, "a") as fh:
                 fh.write(f"footage/{f.name}\t{page}\tMixkit Video Free License (verified on page)\tyes\tno\t{info['title']} · {res}p · id {info['id']}\n")
             return {"file": str(f), "res": res, **info}
     raise SystemExit(f"no downloadable size for {page}")

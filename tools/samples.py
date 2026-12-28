@@ -3,7 +3,7 @@ anything else is skipped. Logged in licenses.tsv. python samples.py <category> "
 import re, sys, time, urllib.request, urllib.parse
 from pathlib import Path
 P02 = Path(__file__).resolve().parents[1]
-DIR = Path("/home/user/Vicecrypta-/projects/p02/samples")
+DIR = Path("/home/user/p02data/samples")
 UA = {"User-Agent": "Mozilla/5.0"}
 def http(u):
     time.sleep(1.5)

@@ -1,7 +1,7 @@
 #!/bin/bash
 # comparison compilation V2 → V3 (owner review only; cards with labels)
-cd /home/user/Vicecrypta-/projects/p02; W=v3/cmp; mkdir -p $W; rm -f $W/*.mp4 $W/list.txt
-F=/home/user/Vicecrypta-/projects/p02/fonts/Montserrat.ttf; G=/home/user/Vicecrypta-/projects/p02/fonts/CormorantGaramond.ttf
+cd /home/user/p02data; W=v3/cmp; mkdir -p $W; rm -f $W/*.mp4 $W/list.txt
+F=/home/user/p02data/fonts/Montserrat.ttf; G=/home/user/p02data/fonts/CormorantGaramond.ttf
 card(){ ffmpeg -v error -y -f lavfi -i color=c=0x0B0B0C:s=1080x1920:d=1.3:r=30 -f lavfi -i anullsrc=r=48000:cl=stereo -t 1.3 \
   -vf "drawtext=fontfile=$F:text='$1':fontsize=40:fontcolor=0xC8A96A:x=(w-text_w)/2:y=860,drawtext=fontfile=$G:text='$2':fontsize=76:fontcolor=0xF6F1E7:x=(w-text_w)/2:y=930" \
   -c:v libx264 -crf 20 -pix_fmt yuv420p -c:a aac -ar 48000 -shortest $W/$3.mp4; echo "file '$PWD/$W/$3.mp4'" >> $W/list.txt; }

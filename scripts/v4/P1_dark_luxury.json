@@ -1,0 +1,208 @@
+{
+ "id": "P1_dark_luxury",
+ "title": "After Hours (Dark Luxury)",
+ "category": "Dark Luxury 35%",
+ "music": "/home/user/p02data/v4/music/P1.wav",
+ "look": "noir",
+ "grain": 6,
+ "vignette": 4,
+ "shots": [
+  {
+   "clip": "m_49",
+   "in": 2.05,
+   "beats": 2,
+   "move": "punch",
+   "x": 0.55
+  },
+  {
+   "clip": "m_99872",
+   "in": 0.4,
+   "beats": 2,
+   "move": "push",
+   "x": 0.42
+  },
+  {
+   "clip": "m_28888",
+   "in": 3.0,
+   "beats": 2,
+   "move": "push",
+   "x": 0.45
+  },
+  {
+   "clip": "m_3652",
+   "in": 4.0,
+   "beats": 2,
+   "move": "pull",
+   "x": 0.35
+  },
+  {
+   "clip": "m_42039",
+   "in": 2.0,
+   "beats": 2,
+   "move": "push",
+   "x": 0.5
+  },
+  {
+   "clip": "m_49739",
+   "in": 2.0,
+   "beats": 2,
+   "move": "rise",
+   "x": 0.5
+  },
+  {
+   "clip": "m_64",
+   "in": 8.0,
+   "beats": 1,
+   "move": "punch",
+   "x": 0.55,
+   "flash": true
+  },
+  {
+   "clip": "m_63",
+   "in": 1.0,
+   "beats": 1,
+   "move": "panL",
+   "x": 0.45
+  },
+  {
+   "clip": "m_99872",
+   "in": 4.0,
+   "beats": 1,
+   "move": "punch",
+   "x": 0.5
+  },
+  {
+   "clip": "m_18305",
+   "in": 7.0,
+   "beats": 1,
+   "move": "push",
+   "x": 0.5
+  },
+  {
+   "clip": "m_3672",
+   "in": 3.0,
+   "beats": 1,
+   "move": "punch",
+   "x": 0.5
+  },
+  {
+   "clip": "m_65",
+   "in": 1.0,
+   "beats": 1,
+   "move": "panR",
+   "x": 0.5
+  },
+  {
+   "clip": "m_22739",
+   "in": 8.0,
+   "beats": 1,
+   "move": "push",
+   "x": 0.5
+  },
+  {
+   "clip": "m_49",
+   "in": 4.6,
+   "beats": 1,
+   "move": "punch",
+   "x": 0.7
+  },
+  {
+   "clip": "m_42039",
+   "in": 8.0,
+   "beats": 1,
+   "move": "push",
+   "x": 0.5
+  },
+  {
+   "clip": "m_49909",
+   "in": 2.5,
+   "beats": 1,
+   "move": "punch",
+   "x": 0.5
+  },
+  {
+   "clip": "m_44666",
+   "in": 2.0,
+   "beats": 1,
+   "move": "push",
+   "x": 0.5
+  },
+  {
+   "clip": "m_44070",
+   "in": 4.5,
+   "beats": 1,
+   "move": "punch",
+   "x": 0.6
+  },
+  {
+   "clip": "m_28888",
+   "in": 6.0,
+   "beats": 1,
+   "move": "punch",
+   "x": 0.45
+  },
+  {
+   "clip": "m_64",
+   "in": 12.0,
+   "beats": 1,
+   "move": "push",
+   "x": 0.55
+  },
+  {
+   "clip": "m_99872",
+   "in": 6.8,
+   "beats": 1,
+   "move": "punch",
+   "x": 0.5
+  },
+  {
+   "clip": "m_65",
+   "in": 4.0,
+   "beats": 1,
+   "move": "push",
+   "x": 0.4
+  },
+  {
+   "clip": "m_3652",
+   "in": 7.5,
+   "beats": 2,
+   "move": "pull",
+   "x": 0.4
+  },
+  {
+   "clip": "m_49",
+   "in": 5.4,
+   "beats": 2,
+   "move": "push",
+   "x": 0.7
+  }
+ ],
+ "texts": [
+  {
+   "t": "THEY SAW THE CAR.",
+   "t0": 0.35,
+   "t1": 2.0,
+   "style": "caps"
+  },
+  {
+   "t": "NOT THE NIGHTS",
+   "t0": 2.25,
+   "t1": 4.05,
+   "style": "caps"
+  },
+  {
+   "t": "THAT PAID FOR IT.",
+   "t0": 4.2,
+   "t1": 6.15,
+   "style": "caps"
+  },
+  {
+   "t": "AFTER HOURS",
+   "t0": 14.6,
+   "t1": 16.5,
+   "style": "label",
+   "y": 900,
+   "fade_out": 0.4
+  }
+ ]
+}
