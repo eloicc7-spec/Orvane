@@ -20,3 +20,11 @@
 - PENDING HYPOTHESIS: POV first frames (hand on the helm, plane window) beat third-person openers for the Dream line.
 - FACT (licences): Mixkit marks most moving-yacht, helicopter, private-jet and night-driving clips as Restricted; free stock alone
   cannot deliver "exclusive" — needs Pexels API (free key), licensed creators or own POV shoots.
+
+## V5 (28/12) — measurements
+- FACT (reference audio, owner's recordings, 48 kHz): platform playback ≈ -10.5 LUFS integrated, true peak ≈ 0 dBFS; energy
+  is low-heavy (sub+bass 42-85 %, presence ≤4 %, air ≤1.2 %). Our masters now target -10.5 LUFS / -1 dBTP and that balance.
+- FACT: V4 renders had non-square pixels (SAR 8456:8451) from even-rounding in the zoom/crop chain → edit4 forces setsar=1 and
+  fails QA otherwise.
+- PENDING HYPOTHESIS: kick-and-bass-led mixes (kick -12 dB RMS, bass -13/-14, music -17) read as "professional house" vs our
+  V3/V4 pad-heavy mixes — validate by ear (owner) and later by retention.

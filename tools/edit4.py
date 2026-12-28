@@ -86,7 +86,7 @@ def shot(i, s, dur, look, wd, draft):
     src = s["clip"]
     if src.startswith("gfx:"):
         f = DATA / "v4" / "gfx" / src[4:]
-        vf = f"scale={W}:{H},fps={FPS},trim=duration={dur:.4f},setpts=PTS-STARTPTS"
+        vf = f"scale={W}:{H},setsar=1,fps={FPS},trim=duration={dur:.4f},setpts=PTS-STARTPTS"
         sh(["ffmpeg", "-y", "-v", "error", "-ss", f"{s.get('in', 0):.3f}", "-i", str(f), "-vf", vf, "-an", "-c:v", "libx264",
             "-crf", "12", "-preset", "veryfast" if draft else "slow", "-pix_fmt", "yuv420p", "-t", f"{dur:.4f}", str(out)])
         return out
@@ -126,7 +126,7 @@ def shot(i, s, dur, look, wd, draft):
     g = max(0.75, min(1.35, (target / max(m, 0.03)) ** 0.35)) * s.get("gain", 1.0)
     flt = [f"setpts=(PTS-STARTPTS)/{sp}", f"fps={FPS}",
            f"scale=w='{sw}':h='{shh}':eval=frame:flags=lanczos",
-           f"crop={W}:{H}:x='max(0,min(iw-{W},iw*{cxe}-{W}/2))':y='max(0,min(ih-{H},ih*{cye}-{H}/2))'",
+           f"crop={W}:{H}:x='max(0,min(iw-{W},iw*{cxe}-{W}/2))':y='max(0,min(ih-{H},ih*{cye}-{H}/2))'", "setsar=1",
            f"eq=brightness={(g - 1) * 0.12:.4f}:gamma={g:.4f}", LOOKS[look]]
     if s.get("hflip"):
         flt.insert(2, "hflip")
@@ -161,7 +161,7 @@ def build(spec_path, draft=False):
     cat = wd / "cat.mp4"
     sh(["ffmpeg", "-y", "-v", "error", "-f", "concat", "-safe", "0", "-i", str(lst), "-c", "copy", str(cat)])
     texts = [drawtext(x, beat) for x in spec.get("texts", [])]
-    post = [f"vignette=angle=PI/{spec.get('vignette', 5)}", f"noise=alls={spec.get('grain', 5)}:allf=t"] + texts
+    post = ["setsar=1", f"vignette=angle=PI/{spec.get('vignette', 5)}", f"noise=alls={spec.get('grain', 5)}:allf=t"] + texts
     if spec.get("fade_out", True):
         post.append(f"fade=t=out:st={total - 0.35:.3f}:d=0.35")
     out = OUT / f"{fid}.mp4"
@@ -172,6 +172,9 @@ def build(spec_path, draft=False):
         "-c:v", "libx264", "-crf", "17" if not draft else "22", "-preset", "slow" if not draft else "veryfast",
         "-pix_fmt", "yuv420p", "-profile:v", "high", "-movflags", "+faststart", "-c:a", "aac", "-b:a", "320k", "-ar", "48000",
         "-t", f"{total:.3f}", str(out)])
+    sar = sh(["ffprobe", "-v", "error", "-select_streams", "v:0", "-show_entries", "stream=width,height,sample_aspect_ratio", "-of", "csv=p=0", str(out)]).strip()
+    if sar != f"{W},{H},1:1":
+        raise SystemExit(f"QA: output is {sar}, expected {W},{H},1:1 (square pixels)")
     (REPO / "scripts" / "v4").mkdir(parents=True, exist_ok=True)
     (REPO / "scripts" / "v4" / f"{fid}.edl.json").write_text(json.dumps(
         {"id": fid, "title": spec.get("title"), "duration": total, "bpm": mj["bpm"], "music": Path(spec["music"]).name,
