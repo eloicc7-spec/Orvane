@@ -175,7 +175,12 @@ def render(scene, secs, out):
                           "-i", "-", "-c:v", "libx264", "-crf", "12", "-preset", "medium", "-pix_fmt", "yuv420p", str(out)],
                          stdin=subprocess.PIPE)
     for i in range(n):
-        p.stdin.write(SCENES[scene](i / FPS, secs).convert("RGB").tobytes())
+        im = SCENES[scene](i / FPS, secs).convert("RGB")
+        if scene != "black":  # lift the composition clear of the platform caption zone (bottom ~25 %)
+            c = Image.new("RGB", (W, H), (6, 6, 6))
+            c.paste(im.crop((0, 200, W, H)), (0, 0))
+            im = c
+        p.stdin.write(im.tobytes())
     p.stdin.close()
     p.wait()
     print(out, n, "frames")

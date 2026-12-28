@@ -1,0 +1,234 @@
+{
+ "id": "P2_luxury_experiences",
+ "title": "Alpine Season (Luxury Experiences)",
+ "category": "Luxury Experiences 30%",
+ "music": "/home/user/p02data/v4/music/P2.wav",
+ "look": "alpine",
+ "grain": 4,
+ "vignette": 6,
+ "shots": [
+  {
+   "clip": "m_3362",
+   "in": 4.0,
+   "beats": 2,
+   "move": "punch",
+   "x": 0.45
+  },
+  {
+   "clip": "m_3474",
+   "in": 11.0,
+   "beats": 2,
+   "move": "push",
+   "x": 0.5
+  },
+  {
+   "clip": "m_3340",
+   "in": 3.0,
+   "beats": 2,
+   "move": "push",
+   "x": 0.6
+  },
+  {
+   "clip": "m_3347",
+   "in": 6.0,
+   "beats": 2,
+   "move": "push",
+   "x": 0.6
+  },
+  {
+   "clip": "m_3363",
+   "in": 3.0,
+   "beats": 2,
+   "move": "push",
+   "x": 0.5,
+   "fallback": "m_3384"
+  },
+  {
+   "clip": "m_3363",
+   "in": 6.0,
+   "beats": 1,
+   "move": "punch",
+   "x": 0.5,
+   "fallback": "m_3380"
+  },
+  {
+   "clip": "m_3389",
+   "in": 3.0,
+   "beats": 1,
+   "move": "punch",
+   "x": 0.5,
+   "fallback": "m_3362"
+  },
+  {
+   "clip": "m_51549",
+   "in": 7.0,
+   "beats": 1,
+   "move": "punch",
+   "x": 0.45,
+   "flash": true
+  },
+  {
+   "clip": "m_46896",
+   "in": 4.0,
+   "beats": 1,
+   "move": "punch",
+   "x": 0.4
+  },
+  {
+   "clip": "m_3347",
+   "in": 9.5,
+   "beats": 1,
+   "move": "push",
+   "x": 0.35
+  },
+  {
+   "clip": "m_1242",
+   "in": 2.0,
+   "beats": 1,
+   "move": "push",
+   "x": 0.5
+  },
+  {
+   "clip": "m_46893",
+   "in": 8.0,
+   "beats": 1,
+   "move": "punch",
+   "x": 0.55
+  },
+  {
+   "clip": "m_51540",
+   "in": 3.0,
+   "beats": 1,
+   "move": "push",
+   "x": 0.5,
+   "fallback": "m_51549"
+  },
+  {
+   "clip": "m_3362",
+   "in": 11.0,
+   "beats": 1,
+   "move": "push",
+   "x": 0.6
+  },
+  {
+   "clip": "m_3389",
+   "in": 6.0,
+   "beats": 1,
+   "move": "push",
+   "x": 0.5,
+   "fallback": "m_46896"
+  },
+  {
+   "clip": "m_3373",
+   "in": 3.0,
+   "beats": 1,
+   "move": "punch",
+   "x": 0.5,
+   "fallback": "m_3474"
+  },
+  {
+   "clip": "m_46893",
+   "in": 12.0,
+   "beats": 1,
+   "move": "push",
+   "x": 0.4
+  },
+  {
+   "clip": "m_1242",
+   "in": 6.0,
+   "beats": 1,
+   "move": "punch",
+   "x": 0.6
+  },
+  {
+   "clip": "m_4640",
+   "in": 3.0,
+   "beats": 1,
+   "move": "push",
+   "x": 0.5,
+   "fallback": "m_46893"
+  },
+  {
+   "clip": "m_46896",
+   "in": 1.0,
+   "beats": 1,
+   "move": "punch",
+   "x": 0.5
+  },
+  {
+   "clip": "m_3347",
+   "in": 3.0,
+   "beats": 1,
+   "move": "punch",
+   "x": 0.4
+  },
+  {
+   "clip": "m_51549",
+   "in": 10.5,
+   "beats": 1,
+   "move": "punch",
+   "x": 0.5
+  },
+  {
+   "clip": "m_3384",
+   "in": 13.0,
+   "beats": 1,
+   "move": "push",
+   "x": 0.5
+  },
+  {
+   "clip": "m_2684",
+   "in": 4.0,
+   "beats": 2,
+   "move": "push",
+   "x": 0.65
+  },
+  {
+   "clip": "m_4300",
+   "in": 2.0,
+   "beats": 2,
+   "move": "push",
+   "x": 0.45
+  },
+  {
+   "clip": "m_46896",
+   "in": 7.5,
+   "beats": 2,
+   "move": "push",
+   "x": 0.5
+  },
+  {
+   "clip": "m_51549",
+   "in": 10.5,
+   "beats": 2,
+   "move": "pull",
+   "x": 0.5
+  }
+ ],
+ "texts": [
+  {
+   "t": "first lift at nine\u2026",
+   "t0": 0.3,
+   "t1": 3.6,
+   "style": "lower"
+  },
+  {
+   "t": "the whole day up here\u2026",
+   "t0": 3.85,
+   "t1": 5.65,
+   "style": "lower"
+  },
+  {
+   "t": "dinner in monaco\u2026",
+   "t0": 14.35,
+   "t1": 15.2,
+   "style": "lower"
+  },
+  {
+   "t": "same time next week?",
+   "t0": 15.3,
+   "t1": 17.1,
+   "style": "lower"
+  }
+ ]
+}

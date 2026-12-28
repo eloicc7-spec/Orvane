@@ -32,7 +32,7 @@ TEXT_STYLES = {
     # Arvelor-like: small spaced caps, centre
     "caps": dict(font="Montserrat-Regular.ttf", size=44, spaced=True, color="F4EFE6", y=880),
     # UGC lowercase with ellipsis, serif
-    "lower": dict(font="Cormorant-Medium.ttf", size=66, spaced=False, color="FFFFFF", y=860),
+    "lower": dict(font="Cormorant-Medium.ttf", size=70, spaced=False, color="FFFFFF", y=860, border=2),
     # one huge word
     "big": dict(font="Anton-Regular.ttf", size=200, spaced=False, color="FFFFFF", y=820),
     # small label (chapter / UI)
@@ -76,7 +76,8 @@ def drawtext(x, beat):
     rise = x.get("rise", 10)
     y = f"{st['y']}+{rise}*(1-min(1,max(0,(t-{t0})/{fi})))"
     return (f"drawtext=fontfile={FONTS / st['font']}:text='{esc(txt)}':fontsize={st['size']}:fontcolor=0x{st['color']}:"
-            f"x=(w-text_w)/2:y='{y}':alpha='{a}':shadowcolor=black@0.55:shadowx=0:shadowy=2")
+            f"x=(w-text_w)/2:y='{y}':alpha='{a}':shadowcolor=black@0.55:shadowx=0:shadowy=2"
+            + (f":borderw={st['border']}:bordercolor=black@0.35" if st.get("border") else ""))
 
 
 def shot(i, s, dur, look, wd, draft):
@@ -90,6 +91,10 @@ def shot(i, s, dur, look, wd, draft):
             "-crf", "12", "-preset", "veryfast" if draft else "slow", "-pix_fmt", "yuv420p", "-t", f"{dur:.4f}", str(out)])
         return out
     f = FOOT / f"{src}.mp4"
+    if not f.exists() and s.get("fallback"):
+        print("  fallback", src, "->", s["fallback"])
+        f = FOOT / f"{s['fallback']}.mp4"
+        s["clip"] = s["fallback"]
     w, h, D = probe(f)
     sp = s.get("speed", 1.0)
     src_len = dur * sp

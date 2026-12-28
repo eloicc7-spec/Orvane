@@ -19,8 +19,9 @@ def http(url, timeout=40, tries=4):
     """Polite: 2 s between requests, exponential back-off on HTTP 429."""
     import time
     import urllib.error
+    import os
     for k in range(tries):
-        time.sleep(2)
+        time.sleep(float(os.environ.get("MIXKIT_PAUSE", "2")))
         try:
             with urllib.request.urlopen(urllib.request.Request(url, headers=UA), timeout=timeout) as r:
                 return r.read()

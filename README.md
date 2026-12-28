@@ -2,6 +2,8 @@
 Separate from ViceCrypta: own files, ledger, costs, decisions and learnings. Nothing here touches ViceCrypta's pipeline,
 accounts, calendars or scheduled tasks. Nothing is published. Branch: `claude/p02-lab`.
 
+**Latest: V4 (28/12) — 4 pilots from the owner's reference recordings: see `LAB_REPORT_v4.md`. Media cache: `/home/user/p02data` (rebuild with `tools/refetch.py`).**
+
 ## Creative bible (v0.1)
 **Promise:** the road to the life you want — the work, the patience, the quiet satisfaction of arriving. Not flexing money.
 **Tone:** calm, cinematic, honest. No guru talk, no "get rich" promises, no empty slogans. Show discipline and freedom.

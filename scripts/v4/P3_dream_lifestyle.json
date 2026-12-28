@@ -1,0 +1,232 @@
+{
+ "id": "P3_dream_lifestyle",
+ "title": "Offline (Dream Lifestyle)",
+ "category": "Dream Lifestyle 20%",
+ "music": "/home/user/p02data/v4/music/P3.wav",
+ "look": "dream",
+ "grain": 4,
+ "vignette": 5,
+ "shots": [
+  {
+   "clip": "m_2049",
+   "in": 2,
+   "beats": 2,
+   "move": "pull",
+   "x": 0.56
+  },
+  {
+   "clip": "m_4680",
+   "in": 5,
+   "beats": 2,
+   "move": "panL",
+   "x": 0.45
+  },
+  {
+   "clip": "m_5006",
+   "in": 8,
+   "beats": 2,
+   "move": "push",
+   "x": 0.45
+  },
+  {
+   "clip": "m_50176",
+   "in": 10,
+   "beats": 2,
+   "move": "push",
+   "x": 0.45,
+   "zoom": 1.3
+  },
+  {
+   "clip": "m_2049",
+   "in": 11,
+   "beats": 2,
+   "move": "push",
+   "x": 0.55
+  },
+  {
+   "clip": "m_51478",
+   "in": 4.7,
+   "beats": 1,
+   "move": "punch",
+   "x": 0.5,
+   "zoom": 1.5
+  },
+  {
+   "clip": "m_50175",
+   "in": 7,
+   "beats": 1,
+   "move": "punch",
+   "x": 0.52,
+   "zoom": 1.5
+  },
+  {
+   "clip": "m_2049",
+   "in": 15.5,
+   "beats": 1,
+   "move": "punch",
+   "x": 0.5,
+   "flash": true
+  },
+  {
+   "clip": "m_5006",
+   "in": 12,
+   "beats": 1,
+   "move": "punch",
+   "x": 0.45
+  },
+  {
+   "clip": "m_4680",
+   "in": 12,
+   "beats": 1,
+   "move": "push",
+   "x": 0.5
+  },
+  {
+   "clip": "m_51478",
+   "in": 8,
+   "beats": 1,
+   "move": "punch",
+   "x": 0.5,
+   "zoom": 1.5
+  },
+  {
+   "clip": "m_44499",
+   "in": 9,
+   "beats": 1,
+   "move": "punch",
+   "x": 0.7
+  },
+  {
+   "clip": "m_2676",
+   "in": 2,
+   "beats": 1,
+   "move": "push",
+   "x": 0.75
+  },
+  {
+   "clip": "m_44499",
+   "in": 2,
+   "beats": 1,
+   "move": "punch",
+   "x": 0.7
+  },
+  {
+   "clip": "m_40102",
+   "in": 3,
+   "beats": 1,
+   "move": "push",
+   "x": 0.72
+  },
+  {
+   "clip": "m_4641",
+   "in": 4,
+   "beats": 1,
+   "move": "punch",
+   "x": 0.5
+  },
+  {
+   "clip": "m_2676",
+   "in": 6,
+   "beats": 1,
+   "move": "punch",
+   "x": 0.75
+  },
+  {
+   "clip": "m_44499",
+   "in": 6,
+   "beats": 1,
+   "move": "push",
+   "x": 0.72
+  },
+  {
+   "clip": "m_40102",
+   "in": 14,
+   "beats": 1,
+   "move": "punch",
+   "x": 0.72
+  },
+  {
+   "clip": "m_40102",
+   "in": 22,
+   "beats": 1,
+   "move": "push",
+   "x": 0.72
+  },
+  {
+   "clip": "m_44373",
+   "in": 9,
+   "beats": 1,
+   "move": "push",
+   "x": 0.5
+  },
+  {
+   "clip": "m_4446",
+   "in": 2,
+   "beats": 1,
+   "move": "punch",
+   "x": 0.4
+  },
+  {
+   "clip": "m_4446",
+   "in": 6,
+   "beats": 1,
+   "move": "push",
+   "x": 0.45
+  },
+  {
+   "clip": "m_2676",
+   "in": 9,
+   "beats": 2,
+   "move": "push",
+   "x": 0.75
+  },
+  {
+   "clip": "m_40102",
+   "in": 19,
+   "beats": 2,
+   "move": "push",
+   "x": 0.72
+  },
+  {
+   "clip": "m_4446",
+   "in": 9,
+   "beats": 2,
+   "move": "pull",
+   "x": 0.45
+  },
+  {
+   "clip": "m_4446",
+   "in": 12.5,
+   "beats": 2,
+   "move": "push",
+   "x": 0.6
+  }
+ ],
+ "texts": [
+  {
+   "t": "NO ALARM.",
+   "t0": 0.35,
+   "t1": 1.95,
+   "style": "caps"
+  },
+  {
+   "t": "NO MEETINGS.",
+   "t0": 2.05,
+   "t1": 3.9,
+   "style": "caps"
+  },
+  {
+   "t": "JUST THE SEA.",
+   "t0": 4.05,
+   "t1": 5.95,
+   "style": "caps"
+  },
+  {
+   "t": "OFFLINE",
+   "t0": 16.1,
+   "t1": 18.0,
+   "style": "label",
+   "y": 900
+  }
+ ]
+}
