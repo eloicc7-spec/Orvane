@@ -1,0 +1,222 @@
+{
+ "title": "Above the Clouds (Après-Ski)",
+ "category": "Luxury Experiences 30%",
+ "music": "/home/user/p02data/v5/music/apres.wav",
+ "look": "alpine",
+ "grain": 3,
+ "vignette": 7,
+ "shots": [
+  {
+   "clip": "px_186843",
+   "in": 5.6,
+   "beats": 1,
+   "move": "punch",
+   "x": 0.55
+  },
+  {
+   "clip": "px_31752",
+   "in": 2.3,
+   "beats": 1,
+   "move": "push",
+   "x": 0.5
+  },
+  {
+   "clip": "m_3362",
+   "in": 6.2,
+   "beats": 1,
+   "move": "push",
+   "x": 0.45
+  },
+  {
+   "clip": "px_270940",
+   "in": 4.2,
+   "beats": 1,
+   "move": "pull",
+   "x": 0.5
+  },
+  {
+   "clip": "m_3474",
+   "in": 16.9,
+   "beats": 1,
+   "move": "push",
+   "x": 0.5
+  },
+  {
+   "clip": "px_65918",
+   "in": 7.4,
+   "beats": 1,
+   "move": "punch",
+   "x": 0.5
+  },
+  {
+   "clip": "px_29891",
+   "in": 8.7,
+   "beats": 1,
+   "move": "panR",
+   "x": 0.5
+  },
+  {
+   "clip": "px_325636",
+   "in": 9.2,
+   "beats": 1,
+   "move": "push",
+   "x": 0.5
+  },
+  {
+   "clip": "px_10787",
+   "in": 5.0,
+   "beats": 1,
+   "move": "push",
+   "x": 0.5
+  },
+  {
+   "clip": "m_51549",
+   "in": 3.8,
+   "beats": 1,
+   "move": "punch",
+   "x": 0.55
+  },
+  {
+   "clip": "m_1242",
+   "in": 3.8,
+   "beats": 1,
+   "move": "push",
+   "x": 0.5
+  },
+  {
+   "clip": "px_318415",
+   "in": 22.0,
+   "beats": 1,
+   "move": "rise",
+   "x": 0.5
+  },
+  {
+   "clip": "m_51540",
+   "in": 7.6,
+   "beats": 1,
+   "move": "punch",
+   "x": 0.5,
+   "flash": true
+  },
+  {
+   "clip": "m_46896",
+   "in": 6.8,
+   "beats": 1,
+   "move": "push",
+   "x": 0.5
+  },
+  {
+   "clip": "px_186843",
+   "in": 8.2,
+   "beats": 1,
+   "move": "punch",
+   "x": 0.5
+  },
+  {
+   "clip": "m_51549",
+   "in": 8.8,
+   "beats": 1,
+   "move": "punch",
+   "x": 0.6
+  },
+  {
+   "clip": "px_10787",
+   "in": 9.0,
+   "beats": 1,
+   "move": "panL",
+   "x": 0.5
+  },
+  {
+   "clip": "m_51540",
+   "in": 12.7,
+   "beats": 1,
+   "move": "push",
+   "x": 0.5
+  },
+  {
+   "clip": "px_65918",
+   "in": 10.4,
+   "beats": 1,
+   "move": "punch",
+   "x": 0.5
+  },
+  {
+   "clip": "m_46896",
+   "in": 9.5,
+   "beats": 1,
+   "move": "push",
+   "x": 0.5
+  },
+  {
+   "clip": "px_270940",
+   "in": 7.5,
+   "beats": 2,
+   "move": "pull",
+   "x": 0.5
+  },
+  {
+   "clip": "m_3347",
+   "in": 5.7,
+   "beats": 2,
+   "move": "push",
+   "x": 0.5
+  },
+  {
+   "clip": "px_10837",
+   "in": 6.9,
+   "beats": 2,
+   "move": "push",
+   "x": 0.5
+  },
+  {
+   "clip": "m_2684",
+   "in": 5.8,
+   "beats": 2,
+   "move": "panR",
+   "x": 0.6
+  },
+  {
+   "clip": "m_51540",
+   "in": 28.0,
+   "beats": 2,
+   "move": "push",
+   "x": 0.5
+  },
+  {
+   "clip": "px_31752",
+   "in": 5.4,
+   "beats": 2,
+   "move": "push",
+   "x": 0.5
+  },
+  {
+   "clip": "m_3362",
+   "in": 11.2,
+   "beats": 2,
+   "move": "pull",
+   "x": 0.45
+  },
+  {
+   "clip": "px_186843",
+   "in": 1.2,
+   "beats": 2,
+   "move": "push",
+   "x": 0.55
+  }
+ ],
+ "texts": [
+  {
+   "t": "above the clouds…",
+   "t0": 0.25,
+   "t1": 1.9,
+   "style": "lower"
+  },
+  {
+   "t": "…then après.",
+   "t0": 4.0,
+   "t1": 5.7,
+   "style": "lower"
+  }
+ ],
+ "id": "V5_apres_above_clouds"
+}

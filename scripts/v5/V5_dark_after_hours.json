@@ -1,0 +1,216 @@
+{
+ "title": "After Hours (Dark Luxury)",
+ "category": "Dark Luxury 35%",
+ "music": "/home/user/p02data/v5/music/noir.wav",
+ "look": "noir",
+ "grain": 6,
+ "vignette": 5,
+ "shots": [
+  {
+   "clip": "m_49",
+   "in": 1.9,
+   "beats": 2,
+   "move": "punch",
+   "x": 0.6
+  },
+  {
+   "clip": "m_99872",
+   "in": 0.5,
+   "beats": 2,
+   "move": "push",
+   "x": 0.45
+  },
+  {
+   "clip": "m_28888",
+   "in": 3.0,
+   "beats": 2,
+   "move": "push",
+   "x": 0.45
+  },
+  {
+   "clip": "px_24125",
+   "in": 1.0,
+   "beats": 2,
+   "move": "panR",
+   "x": 0.5
+  },
+  {
+   "clip": "m_42039",
+   "in": 6.5,
+   "beats": 2,
+   "move": "push",
+   "x": 0.5
+  },
+  {
+   "clip": "m_3652",
+   "in": 4.0,
+   "beats": 2,
+   "move": "pull",
+   "x": 0.38
+  },
+  {
+   "clip": "px_107900",
+   "in": 3.0,
+   "beats": 2,
+   "move": "push",
+   "x": 0.5
+  },
+  {
+   "clip": "m_100235",
+   "in": 2.0,
+   "beats": 1,
+   "move": "punch",
+   "x": 0.5
+  },
+  {
+   "clip": "m_64",
+   "in": 7.0,
+   "beats": 1,
+   "move": "punch",
+   "x": 0.55
+  },
+  {
+   "clip": "px_35849",
+   "in": 7.0,
+   "beats": 1,
+   "move": "punch",
+   "x": 0.5,
+   "flash": true
+  },
+  {
+   "clip": "m_99866",
+   "in": 3.6,
+   "beats": 1,
+   "move": "panL",
+   "x": 0.5
+  },
+  {
+   "clip": "px_14650",
+   "in": 9.0,
+   "beats": 1,
+   "move": "push",
+   "x": 0.5
+  },
+  {
+   "clip": "m_64",
+   "in": 12.8,
+   "beats": 1,
+   "move": "punch",
+   "x": 0.55
+  },
+  {
+   "clip": "px_35849",
+   "in": 14.0,
+   "beats": 1,
+   "move": "panR",
+   "x": 0.6
+  },
+  {
+   "clip": "m_99872",
+   "in": 4.6,
+   "beats": 1,
+   "move": "punch",
+   "x": 0.5
+  },
+  {
+   "clip": "px_88801",
+   "in": 44.0,
+   "beats": 1,
+   "move": "push",
+   "x": 0.5
+  },
+  {
+   "clip": "m_49",
+   "in": 4.6,
+   "beats": 1,
+   "move": "punch",
+   "x": 0.7
+  },
+  {
+   "clip": "m_4446",
+   "in": 3.0,
+   "beats": 2,
+   "move": "panL",
+   "x": 0.45
+  },
+  {
+   "clip": "px_119184",
+   "in": 6.0,
+   "beats": 2,
+   "move": "rise",
+   "x": 0.5
+  },
+  {
+   "clip": "m_28888",
+   "in": 7.7,
+   "beats": 2,
+   "move": "push",
+   "x": 0.45
+  },
+  {
+   "clip": "px_107900",
+   "in": 20.0,
+   "beats": 2,
+   "move": "pull",
+   "x": 0.5
+  },
+  {
+   "clip": "m_100235",
+   "in": 6.0,
+   "beats": 2,
+   "move": "push",
+   "x": 0.5
+  },
+  {
+   "clip": "px_35849",
+   "in": 10.0,
+   "beats": 2,
+   "move": "panL",
+   "x": 0.55
+  },
+  {
+   "clip": "m_42039",
+   "in": 12.8,
+   "beats": 2,
+   "move": "push",
+   "x": 0.5
+  },
+  {
+   "clip": "m_3652",
+   "in": 7.0,
+   "beats": 2,
+   "move": "pull",
+   "x": 0.4
+  },
+  {
+   "clip": "m_49",
+   "in": 5.4,
+   "beats": 4,
+   "move": "push",
+   "x": 0.7
+  }
+ ],
+ "texts": [
+  {
+   "t": "SOME NIGHTS",
+   "t0": 0.3,
+   "t1": 1.9,
+   "style": "caps"
+  },
+  {
+   "t": "ARE NOT FOR SLEEPING.",
+   "t0": 2.1,
+   "t1": 3.9,
+   "style": "caps"
+  },
+  {
+   "t": "AFTER HOURS",
+   "t0": 18.2,
+   "t1": 19.6,
+   "style": "label",
+   "y": 900,
+   "fade_out": 0.4
+  }
+ ],
+ "id": "V5_dark_after_hours"
+}
