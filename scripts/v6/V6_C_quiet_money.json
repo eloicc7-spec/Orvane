@@ -1,0 +1,84 @@
+{
+ "id": "V6_C_quiet_money",
+ "title": "V6_C_quiet_money",
+ "category": "ORVANE private test (Storyblocks watermarked comps, not licensed)",
+ "music": "/home/user/p02data/v6/silence124.wav",
+ "look": "mono",
+ "grain": 6,
+ "vignette": 5,
+ "texts": [
+  {
+   "t": "ORVANE",
+   "t0": 14.03,
+   "t1": 14.95,
+   "style": "label",
+   "y": 1700,
+   "fade_out": 0.3
+  }
+ ],
+ "shots": [
+  {
+   "clip": "sbwm_348786588",
+   "in": 20.34,
+   "beats": 4,
+   "move": "punch",
+   "x": 0.5
+  },
+  {
+   "clip": "sbwm_10892467",
+   "in": 7.6,
+   "beats": 4,
+   "move": "panL",
+   "x": 0.5
+  },
+  {
+   "clip": "sbwm_352835833",
+   "in": 12.56,
+   "beats": 4,
+   "move": "pull",
+   "x": 0.5
+  },
+  {
+   "clip": "sbwm_358872474",
+   "in": 3.14,
+   "beats": 3,
+   "move": "none",
+   "x": 0.5
+  },
+  {
+   "clip": "sbwm_352479946",
+   "in": 3.32,
+   "beats": 4,
+   "move": "panR",
+   "x": 0.5
+  },
+  {
+   "clip": "sbwm_10892480",
+   "in": 11.72,
+   "beats": 3,
+   "move": "push",
+   "x": 0.5
+  },
+  {
+   "clip": "sbwm_354700484",
+   "in": 7.09,
+   "beats": 4,
+   "move": "rise",
+   "x": 0.5
+  },
+  {
+   "clip": "sbwm_349164621",
+   "in": 6.54,
+   "beats": 3,
+   "move": "push",
+   "x": 0.5
+  },
+  {
+   "clip": "sbwm_7259463",
+   "in": 5.42,
+   "beats": 2,
+   "move": "panL",
+   "x": 0.5
+  }
+ ]
+}

@@ -1,0 +1,112 @@
+{
+ "id": "V6_B_riviera",
+ "title": "V6_B_riviera",
+ "category": "ORVANE private test (Storyblocks watermarked comps, not licensed)",
+ "music": "/home/user/p02data/v6/silence124.wav",
+ "look": "dream",
+ "grain": 2,
+ "vignette": 7,
+ "texts": [
+  {
+   "t": "ORVANE",
+   "t0": 14.03,
+   "t1": 14.95,
+   "style": "label",
+   "y": 1700,
+   "fade_out": 0.3
+  }
+ ],
+ "shots": [
+  {
+   "clip": "sbwm_353202885",
+   "in": 9.13,
+   "beats": 2,
+   "move": "punch",
+   "x": 0.5
+  },
+  {
+   "clip": "sbwm_352886055",
+   "in": 8.18,
+   "beats": 2,
+   "move": "panL",
+   "x": 0.5
+  },
+  {
+   "clip": "sbwm_355062992",
+   "in": 7.96,
+   "beats": 3,
+   "move": "pull",
+   "x": 0.5
+  },
+  {
+   "clip": "sbwm_359136951",
+   "in": 3.57,
+   "beats": 1,
+   "move": "none",
+   "x": 0.5
+  },
+  {
+   "clip": "sbwm_352883718",
+   "in": 5.98,
+   "beats": 1,
+   "move": "panR",
+   "x": 0.5
+  },
+  {
+   "clip": "sbwm_351895742",
+   "in": 3.62,
+   "beats": 1,
+   "move": "push",
+   "x": 0.5
+  },
+  {
+   "clip": "sbwm_359137739",
+   "in": 3.36,
+   "beats": 1,
+   "move": "rise",
+   "x": 0.5
+  },
+  {
+   "clip": "sbwm_347071430",
+   "in": 6.99,
+   "beats": 2,
+   "move": "push",
+   "x": 0.5
+  },
+  {
+   "clip": "sbwm_10914057",
+   "in": 1.0,
+   "beats": 3,
+   "move": "panL",
+   "x": 0.5
+  },
+  {
+   "clip": "sbwm_354144329",
+   "in": 7.79,
+   "beats": 3,
+   "move": "pull",
+   "x": 0.5
+  },
+  {
+   "clip": "sbwm_355372209",
+   "in": 5.69,
+   "beats": 4,
+   "move": "none",
+   "x": 0.5
+  },
+  {
+   "clip": "sbwm_358973760",
+   "in": 3.51,
+   "beats": 4,
+   "move": "panR",
+   "x": 0.5
+  },
+  {
+   "clip": "sbwm_358534621",
+   "in": 5.14,
+   "beats": 4,
+   "move": "push",
+   "x": 0.5
+  }
+ ]
+}

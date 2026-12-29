@@ -1,0 +1,119 @@
+{
+ "id": "V6_A_after_dark",
+ "title": "V6_A_after_dark",
+ "category": "ORVANE private test (Storyblocks watermarked comps, not licensed)",
+ "music": "/home/user/p02data/v6/silence124.wav",
+ "look": "noir",
+ "grain": 5,
+ "vignette": 5,
+ "texts": [
+  {
+   "t": "ORVANE",
+   "t0": 14.03,
+   "t1": 14.95,
+   "style": "label",
+   "y": 1700,
+   "fade_out": 0.3
+  }
+ ],
+ "shots": [
+  {
+   "clip": "sbwm_355333013",
+   "in": 2.99,
+   "beats": 2,
+   "move": "punch",
+   "x": 0.5
+  },
+  {
+   "clip": "sbwm_11083970",
+   "in": 0.3,
+   "beats": 2,
+   "move": "panL",
+   "x": 0.5
+  },
+  {
+   "clip": "sbwm_352276243",
+   "in": 5.82,
+   "beats": 2,
+   "move": "pull",
+   "x": 0.5
+  },
+  {
+   "clip": "sbwm_355333049",
+   "in": 4.22,
+   "beats": 4,
+   "move": "none",
+   "x": 0.5
+  },
+  {
+   "clip": "sbwm_355333085",
+   "in": 0.3,
+   "beats": 1,
+   "move": "panR",
+   "x": 0.5
+  },
+  {
+   "clip": "sbwm_8436496",
+   "in": 0.3,
+   "beats": 1,
+   "move": "push",
+   "x": 0.5
+  },
+  {
+   "clip": "sbwm_9441147",
+   "in": 10.69,
+   "beats": 1,
+   "move": "rise",
+   "x": 0.5
+  },
+  {
+   "clip": "sbwm_348377453",
+   "in": 3.74,
+   "beats": 3,
+   "move": "push",
+   "x": 0.5
+  },
+  {
+   "clip": "sbwm_358871112",
+   "in": 3.05,
+   "beats": 3,
+   "move": "panL",
+   "x": 0.5
+  },
+  {
+   "clip": "sbwm_11036063",
+   "in": 0.3,
+   "beats": 1,
+   "move": "pull",
+   "x": 0.5
+  },
+  {
+   "clip": "sbwm_352001735",
+   "in": 4.86,
+   "beats": 1,
+   "move": "none",
+   "x": 0.5
+  },
+  {
+   "clip": "sbwm_352908837",
+   "in": 4.02,
+   "beats": 4,
+   "move": "panR",
+   "x": 0.5
+  },
+  {
+   "clip": "sbwm_352441552",
+   "in": 0.3,
+   "beats": 2,
+   "move": "push",
+   "x": 0.5
+  },
+  {
+   "clip": "sbwm_352279678",
+   "in": 0.3,
+   "beats": 4,
+   "move": "rise",
+   "x": 0.5
+  }
+ ]
+}
