@@ -28,3 +28,9 @@
   fails QA otherwise.
 - PENDING HYPOTHESIS: kick-and-bass-led mixes (kick -12 dB RMS, bass -13/-14, music -17) read as "professional house" vs our
   V3/V4 pad-heavy mixes — validate by ear (owner) and later by retention.
+
+## V7 (29/12)
+- RESULT: tight 9:16 crops of 16:9 footage need a per-shot `x`; a 3-frame proof (`tools/proof7.py`) finds bad crops in seconds instead of a full render.
+- RESULT: auto-exposure below 0.94 turns bright day/sunset shots grey; limit darkening to the noir look.
+- RESULT: grain at CRF 17 gives ~50 Mbps files; cap at 20 Mbps with no visible loss.
+- PENDING HYPOTHESIS: an own 3D piece (D) builds more brand recall than stock montages — measure once accounts exist.
