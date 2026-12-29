@@ -1,0 +1,11 @@
+# STATE — ORVANE (29/12/2026)
+- **Separated from ViceCrypta** (export branch `orvane-export` → new private repo `orvane`). Spanish test phase. 0 USD spent.
+- **Tests delivered to the owner (private):**
+  - V5 Pixabay (After Hours / Above the Clouds / Offline);
+  - V6 Storyblocks watermarked: A After Dark, B Riviera, C Quiet Money.
+- **Music:** none of the owner's 14 songs is in the TikTok trending CML (20 countries); IG search needs Facebook Login; YouTube has no API.
+- **Waiting for the owner:**
+  - choose a register (A/B/C);
+  - Storyblocks subscription yes/no;
+  - create the ORVANE social accounts;
+  - pick a song.

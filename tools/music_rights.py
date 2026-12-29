@@ -4,8 +4,16 @@ no full-catalog search) → match titles. Instagram: Meta's licensed-for-third-p
 connected with Facebook Login). GET requests only — nothing is posted or changed.
 python music_rights.py "<song 1>" "<song 2>" ...   (run from the ViceCrypta pipeline env; uses its Zernio client)"""
 import json, re, sys, unicodedata, urllib.error, urllib.parse, urllib.request
-sys.path.insert(0, "/home/user/Vicecrypta-/pipeline")
-from vcstudio import zernio as Z  # read-only use of the shared Zernio client
+# Standalone minimal Zernio client (no dependency on any other project). The API key is never read or stored here:
+# the session's network proxy injects it for zernio.com (ORVANE must have ITS OWN Zernio key/accounts in its environment).
+class Z:
+    BASE = "https://zernio.com/api"
+    PLACEHOLDER = "Bearer injected-by-proxy"
+    @staticmethod
+    def call(method, path, query=None):
+        url = Z.BASE + path + ("?" + urllib.parse.urlencode(query) if query else "")
+        req = urllib.request.Request(url, headers={"Authorization": Z.PLACEHOLDER, "Accept": "application/json"}, method=method)
+        return json.loads(urllib.request.urlopen(req, timeout=60).read() or b"{}")
 CC = [None, "ES", "US", "GB", "FR", "DE", "IT", "MX", "BR", "AE", "NL", "PT", "AR", "CO", "CH", "AT", "BE", "CA", "AU", "TR"]
 norm = lambda s: re.sub(r"[^a-z0-9 ]", "", unicodedata.normalize("NFKD", s.lower()).encode("ascii", "ignore").decode()).strip()
 accs = {a["platform"]: a["_id"] for a in Z.call("GET", "/v1/accounts").get("accounts", []) if a.get("isActive")}

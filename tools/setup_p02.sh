@@ -3,7 +3,9 @@
 # Run from the repo root of the claude/p02-lab checkout:  bash projects/p02/tools/setup_p02.sh
 set -e
 apt-get install -y -qq dragonfly-reverb-vst3 zynaddsubfx-vst >/dev/null 2>&1 || echo "apt: plugins not installed (music5 needs Dragonfly)"
-PY=${PY:-/home/user/Vicecrypta-/.venv/bin/python}
+ROOT=$(cd "$(dirname "$0")/.." && pwd)
+[ -x "$ROOT/.venv/bin/python" ] || python3 -m venv "$ROOT/.venv"
+PY=${PY:-$ROOT/.venv/bin/python}
 $PY -m pip install -q dawdreamer pyloudnorm matplotlib fonttools librosa onnxruntime soundfile scipy pillow 2>&1 | grep -v notice || true
 cd "$(dirname "$0")"
 $PY refetch.py fonts
