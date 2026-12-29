@@ -9,3 +9,6 @@ logs/cmp/
 logs/txt_*/
 logs/*.png
 illus/
+.venv/
+__pycache__/
+*.pyc
