@@ -91,9 +91,9 @@ ring.data.materials.append(DARK); bpy.ops.object.shade_smooth(); ring.parent = b
 top = lambda i: -0.12 * i + R + 0.01
 LAUNCH = Vector((drift[5], 5 * GAP + OFF, top(5)))
 FX, FY, FZ = 0.0, 5 * GAP + 13.0, -60.0           # centre of the pin field (its top plane)
-CELL = 0.085; NX, NY = 120, 214
+CELL = 0.085; NX, NY = 210, 300; TX, TY = 45, 43     # text block (120x214 cells) centred in a wider field
 # text mask on the pin grid (4 lines); full stop of the last line = the sphere's landing point
-S = 8; im = Image.new("L", (NX * S, NY * S)); d = ImageDraw.Draw(im); y = 22
+S = 8; im = Image.new("L", (120 * S, 214 * S)); d = ImageDraw.Draw(im); y = 22
 for line, wd in (("NO", 46), ("RISK.", 92), ("NO", 46), ("REWARD", 86)):
     fs = 10
     while True:
@@ -102,7 +102,7 @@ for line, wd in (("NO", 46), ("RISK.", 92), ("NO", 46), ("REWARD", 86)):
         fs += 4
     d.text((13 * S - b[0], y * S - b[1]), line, font=f, fill=255); bx = (13 * S + b[2] - b[0], y * S + b[3] - b[1]); y += (b[3] - b[1]) / S + 8
 STOP = (bx[0] / S + 6.6, bx[1] / S - 5.4)
-mask = np.asarray(im.resize((NX, NY), Image.LANCZOS)).astype(np.float32) / 255; mask = np.clip((mask - 0.35) / 0.3, 0, 1)
+mask = np.zeros((NY, NX), np.float32); mask[TY:TY + 214, TX:TX + 120] = np.asarray(im.resize((120, 214), Image.LANCZOS)).astype(np.float32) / 255; STOP = (STOP[0] + TX, STOP[1] + TY); mask = np.clip((mask - 0.35) / 0.3, 0, 1)
 gx = (np.arange(NX) - NX / 2 + 0.5) * CELL + FX; gy = (NY / 2 - np.arange(NY) - 0.5) * CELL + FY
 GX, GY = np.meshgrid(gx, gy); BX = (STOP[0] - NX / 2) * CELL + FX; BY = (NY / 2 - STOP[1]) * CELL + FY
 DIST = np.hypot(GX - BX, GY - BY); JIT = rng.random(GX.shape).astype(np.float32)
@@ -145,7 +145,7 @@ for k in range(16):                               # light gates passed in the di
     z = -6 - k * 3.4
     for sx in (-1, 1): ABYSS.append(box(f"g{k}{sx}", (0.05, 5.5, 0.05), mat(f"g{k}{sx}", (0, 0, 0), 0, .5, 0, (1, .52, .18), 10), 0, (BX + sx * 3.2, BY, z)))
 # ---------- pins (one mesh, updated per frame)
-n = NX * NY; h = CELL * 0.47
+n = NX * NY; h = CELL * 0.485
 cube = np.array([(-1, -1, 0), (1, -1, 0), (1, 1, 0), (-1, 1, 0), (-1, -1, 1), (1, -1, 1), (1, 1, 1), (-1, 1, 1)], np.float32)
 V = np.zeros((n, 8, 3), np.float32); V[:, :, 0] = GX.reshape(-1, 1) + cube[:, 0] * h; V[:, :, 1] = GY.reshape(-1, 1) + cube[:, 1] * h; V[:, :4, 2] = FZ - 2.0
 quads = np.array([(4, 5, 6, 7), (0, 1, 5, 4), (1, 2, 6, 5), (2, 3, 7, 6), (3, 0, 4, 7)]); faces = (np.arange(n)[:, None, None] * 8 + quads).reshape(-1, 4)
@@ -162,7 +162,7 @@ me.materials.append(pm)
 
 
 def set_pins(f):
-    a = f - S4; z = 0.10 * JIT + 0.04 * np.sin(GX * 1.3 + f * .05) * np.cos(GY * 1.1 - f * .04); g = np.zeros_like(z)
+    a = f - S4; z = 0.10 * JIT * (1 - 0.72 * mask) + 0.04 * np.sin(GX * 1.3 + f * .05) * np.cos(GY * 1.1 - f * .04); g = np.zeros_like(z)
     if a >= 0:
         front = a * 0.30                          # shock wave travelling through the field
         ringw = np.exp(-((DIST - front) / 0.55) ** 2) * math.exp(-a / 45); z = z + 1.15 * ringw - 0.6 * np.exp(-(DIST / .5) ** 2) * math.exp(-a / 20)
@@ -175,7 +175,7 @@ def set_pins(f):
 # ---------- light + camera
 rim = area("rim", (-4, 10, 5), (0, 2, 0), 5, 1500, (1, .72, .45)); fill = area("fill", (5, -4, 6), (0, 1, 0), 6, 520, (.55, .72, 1)); strip = area("strip", (0, 3, 7), (0, 3, 0), .6, 420, (1, .9, .75), 9)
 LO = [(o, Vector(o.location)) for o in (rim, fill, strip)]
-k1 = area("k1", (FX - 9, FY + 7, FZ + 6), (FX, FY, FZ), 4, 2600, (1, .74, .46), 9); k2 = area("k2", (FX + 10, FY - 3, FZ + 7), (FX, FY, FZ), 6, 900, (.5, .7, 1)); k3 = area("k3", (FX, FY + 14, FZ + 5), (FX, FY, FZ), 12, 1600, (1, .82, .6), 2)
+k1 = area("k1", (FX - 9, FY + 7, FZ + 6), (FX, FY, FZ), 4, 2600, (1, .74, .46), 9); k2 = area("k2", (FX + 10, FY - 3, FZ + 7), (FX, FY, FZ), 6, 900, (.5, .7, 1)); k3 = area("k3", (FX, FY + 14, FZ + 5), (FX, FY, FZ), 12, 1600, (1, .82, .6), 2); k4 = area("k4", (FX - 3, FY - 9, FZ + 9), (FX, FY - 4, FZ), 5, 1100, (1, .8, .55))
 imp = bpy.data.lights.new("imp", "POINT"); imp.color = (1, .6, .25); imp.shadow_soft_size = .3; io = bpy.data.objects.new("imp", imp); sc.collection.objects.link(io); io.location = (BX, BY, FZ + 1.6)
 for f, e in ((S4 - 1, 0), (S4, 5000), (S4 + 4, 2500), (S4 + 26, 60)): imp.energy = e; imp.keyframe_insert("energy", frame=f)
 cam = bpy.data.objects.new("cam", bpy.data.cameras.new("cam")); sc.collection.objects.link(cam); sc.camera = cam
@@ -198,7 +198,7 @@ def camera(f):
         u = (f - S3) / (S4 - S3); return p + Vector((.35 * math.sin(u * 5), -.9 - .2 * u, 3.1 + 1.2 * math.sin(math.pi * u))), p + Vector((0, .15, -6)), 20
     a = f - S4; u = ease(clamp((a - 8) / 86)); sh = .16 * math.exp(-a / 5) * math.sin(a * 2.4)
     A, Al = Vector((BX - 1.6, BY - 3.6, FZ + 1.15 + sh)), Vector((BX - .7, BY + 1.6, FZ + .35)); hold = clamp((a - 94) / 100)
-    B = Vector((FX + .35 - .7 * hold, FY - 5.0 + 1.2 * hold, FZ + 19.4 - 1.3 * hold)); Bl = Vector((FX + .35 - .7 * hold, FY - .1, FZ + .2)); mid = Vector((BX - 4.5, BY - 3.5, FZ + 6))
+    B = Vector((FX + .85 - .7 * hold, FY - 5.0 + 1.2 * hold, FZ + 17.3 - 1.0 * hold)); Bl = Vector((FX + .85 - .7 * hold, FY - .1, FZ + .2)); mid = Vector((BX - 4.5, BY - 3.5, FZ + 6))
     P = A * (1 - u) ** 2 + mid * 2 * u * (1 - u) + B * u * u; L = Al.lerp(Bl, u); lens = 24 + 8 * u
     z = clamp((f - 362) / (N - 362))              # plunge into the full stop → match cut to frame 0
     if z: q = z ** 2.6; c0 = Vector((BX, BY, ballpos(f).z)); P = P.lerp(c0 + Vector((.95, -1.95, .16)), q); L = L.lerp(c0 + Vector((-.02, .5, .14)), min(1, q * 1.3)); lens += (26 - lens) * q
@@ -218,7 +218,7 @@ for f in range(F0, F1 + 1, STEP):
     b0 = ballpos(f)
     for o, l in LO: o.location = l + (Vector((0, b0.y, 0)) if f < S2 else b0 + Vector((0, -2, 0)) if f < S4 else Vector((0, 0, 500)))
     low = f >= S4 - 12; pins.hide_render = not (f >= S3)
-    for o in (k1, k2, k3): o.hide_render = not (f >= S3)
+    for o in (k1, k2, k3, k4): o.hide_render = not (f >= S3)
     cam.data.dof.aperture_fstop = .9 if f < 30 else 2.2 if f < S2 else 1.2 if f < S3 else 4 if f < S4 else 2.0 + 8 * clamp((f - S4) / 60)
     for o in bpy.data.objects:
         if o.name.startswith(("g", "ln", "col")) and o.type == "MESH": o.hide_render = f >= S4 and not (o.name.startswith("ln") and abs(o.location.x - FX) > 11)

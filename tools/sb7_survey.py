@@ -16,7 +16,7 @@ def get(u):
 
 for cat, qs in json.load(open(sys.argv[1])).items():
     for q in qs:
-        time.sleep(2)
+        time.sleep(1.5)
         try:
             h = get("https://www.storyblocks.com/video/search/" + urllib.parse.quote(q.replace(" ", "-"))).decode("utf8", "replace")
         except Exception as e:

@@ -1,0 +1,11 @@
+{"id":"V7_C_quiet_wealth","bpm":76,"look":"editorial","shots":[
+{"clip": "C641", "in": 11, "beats": 3, "x": 0.52},
+{"clip": "H392", "in": 6, "beats": 2, "x": 0.45, "speed": 1.8, "sat": 0.8},
+{"clip": "H305", "in": 3.5, "beats": 2, "x": 0.45},
+{"clip": "C638", "in": 4, "beats": 3, "x": 0.5, "sat": 0.8},
+{"clip": "C191", "in": 3, "beats": 2, "x": 0.5, "speed": 1.8, "sat": 0.8},
+{"clip": "C422", "in": 1, "beats": 2, "x": 0.5},
+{"clip": "C536", "in": 5, "beats": 3, "x": [[0, 0.45], [1, 0.47]]},
+{"clip": "C87", "in": 7.8, "beats": 2, "x": 0.55},
+{"clip": "H93", "in": 5, "beats": 3, "x": 0.6}],
+"texts":[{"t": "ORVANE", "t0": 15.1, "t1": 17.37, "style": "mark", "y": 1500, "line": true}]}
