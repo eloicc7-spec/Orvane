@@ -198,7 +198,7 @@ def camera(f):
         u = (f - S3) / (S4 - S3); return p + Vector((.35 * math.sin(u * 5), -.9 - .2 * u, 3.1 + 1.2 * math.sin(math.pi * u))), p + Vector((0, .15, -6)), 20
     a = f - S4; u = ease(clamp((a - 8) / 86)); sh = .16 * math.exp(-a / 5) * math.sin(a * 2.4)
     A, Al = Vector((BX - 1.6, BY - 3.6, FZ + 1.15 + sh)), Vector((BX - .7, BY + 1.6, FZ + .35)); hold = clamp((a - 94) / 100)
-    B = Vector((FX + .85 - .7 * hold, FY - 5.0 + 1.2 * hold, FZ + 17.3 - 1.0 * hold)); Bl = Vector((FX + .85 - .7 * hold, FY - .1, FZ + .2)); mid = Vector((BX - 4.5, BY - 3.5, FZ + 6))
+    B = Vector((FX + .85 - .7 * hold, FY - 6.5 + 1.2 * hold, FZ + 19.4 - 1.0 * hold)); Bl = Vector((FX + .85 - .7 * hold, FY - 1.6, FZ + .2)); mid = Vector((BX - 4.5, BY - 3.5, FZ + 6))
     P = A * (1 - u) ** 2 + mid * 2 * u * (1 - u) + B * u * u; L = Al.lerp(Bl, u); lens = 24 + 8 * u
     z = clamp((f - 362) / (N - 362))              # plunge into the full stop → match cut to frame 0
     if z: q = z ** 2.6; c0 = Vector((BX, BY, ballpos(f).z)); P = P.lerp(c0 + Vector((.95, -1.95, .16)), q); L = L.lerp(c0 + Vector((-.02, .5, .14)), min(1, q * 1.3)); lens += (26 - lens) * q

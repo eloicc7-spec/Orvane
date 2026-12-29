@@ -34,3 +34,4 @@
 - RESULT: auto-exposure below 0.94 turns bright day/sunset shots grey; limit darkening to the noir look.
 - RESULT: grain at CRF 17 gives ~50 Mbps files; cap at 20 Mbps with no visible loss.
 - PENDING HYPOTHESIS: an own 3D piece (D) builds more brand recall than stock montages — measure once accounts exist.
+- RESULT: check on-screen text against the app UI safe area (nothing essential below ~82 % of the height) on a cheap still BEFORE a long 3D render.

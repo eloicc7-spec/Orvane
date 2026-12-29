@@ -17,7 +17,7 @@ def mid(a, b):
     return cv2.addWeighted(cv2.remap(a, X - f[..., 0] / 2, Y - f[..., 1] / 2, 1, borderMode=2), .5, cv2.remap(b, X - g[..., 0] / 2, Y - g[..., 1] / 2, 1, borderMode=2), .5, 0)
 
 
-tp = e.V / "tmp" / "d_mark.png"; tp.parent.mkdir(exist_ok=True); e.text_png({"t": "ORVANE", "style": "mark", "y": 1560, "line": True}, tp)
+tp = e.V / "tmp" / "d_mark.png"; tp.parent.mkdir(exist_ok=True); e.text_png({"t": "ORVANE", "style": "mark", "y": 1610, "line": True}, tp)
 T = np.asarray(Image.open(tp)).astype(np.float32); ta = T[..., 3:] / 255; tc = T[..., 2::-1] / 255; rng = np.random.default_rng(7)
 enc = subprocess.Popen(["ffmpeg", "-y", "-v", "error", "-f", "rawvideo", "-pix_fmt", "bgr24", "-s", f"{W}x{H}", "-r", "30", "-i", "-", "-f", "lavfi", "-i", "anullsrc=r=48000:cl=stereo", "-shortest", "-vf", "setsar=1", "-c:v", "libx264", "-crf", "16", "-preset", "medium", "-profile:v", "high", "-pix_fmt", "yuv420p", "-c:a", "aac", "-b:a", "96k", "-movflags", "+faststart", out], stdin=subprocess.PIPE)
 for k in range(N):
