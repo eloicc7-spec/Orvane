@@ -1,0 +1,145 @@
+{
+ "id": "V6_test_watermarked",
+ "title": "ORVANE V6 private test (Storyblocks watermarked comps)",
+ "category": "private non-commercial test",
+ "music": "/home/user/p02data/v6/silence124.wav",
+ "look": "dream",
+ "grain": 2,
+ "vignette": 7,
+ "texts": [],
+ "shots": [
+  {
+   "clip": "sbwm_355333085",
+   "in": 4.4,
+   "beats": 2,
+   "move": "push",
+   "x": 0.5
+  },
+  {
+   "clip": "sbwm_10947786",
+   "in": 2.0,
+   "beats": 2,
+   "move": "rise",
+   "x": 0.5
+  },
+  {
+   "clip": "sbwm_354940159",
+   "in": 6.0,
+   "beats": 2,
+   "move": "push",
+   "x": 0.5
+  },
+  {
+   "clip": "sbwm_353502124",
+   "in": 6.0,
+   "beats": 1,
+   "move": "punch",
+   "x": 0.5
+  },
+  {
+   "clip": "sbwm_10914057",
+   "in": 2.0,
+   "beats": 1,
+   "move": "push",
+   "x": 0.55
+  },
+  {
+   "clip": "sbwm_10880209",
+   "in": 5.0,
+   "beats": 1,
+   "move": "push",
+   "x": 0.5
+  },
+  {
+   "clip": "sbwm_348591488",
+   "in": 8.0,
+   "beats": 1,
+   "move": "pull",
+   "x": 0.5
+  },
+  {
+   "clip": "sbwm_352908825",
+   "in": 6.0,
+   "beats": 1,
+   "move": "panR",
+   "x": 0.5
+  },
+  {
+   "clip": "sbwm_347246699",
+   "in": 9.0,
+   "beats": 2,
+   "move": "panL",
+   "x": 0.5
+  },
+  {
+   "clip": "sbwm_353201662",
+   "in": 3.0,
+   "beats": 2,
+   "move": "rise",
+   "x": 0.5
+  },
+  {
+   "clip": "sbwm_353069967",
+   "in": 2.0,
+   "beats": 1,
+   "move": "punch",
+   "x": 0.5
+  },
+  {
+   "clip": "sbwm_5438503",
+   "in": 18.0,
+   "beats": 1,
+   "move": "push",
+   "x": 0.5
+  },
+  {
+   "clip": "sbwm_354030561",
+   "in": 6.0,
+   "beats": 2,
+   "move": "push",
+   "x": 0.5
+  },
+  {
+   "clip": "sbwm_354011892",
+   "in": 4.0,
+   "beats": 2,
+   "move": "none",
+   "x": 0.5
+  },
+  {
+   "clip": "sbwm_351888187",
+   "in": 10.0,
+   "beats": 2,
+   "move": "push",
+   "x": 0.5
+  },
+  {
+   "clip": "sbwm_10945171",
+   "in": 3.0,
+   "beats": 1,
+   "move": "punch",
+   "x": 0.5
+  },
+  {
+   "clip": "sbwm_346682382",
+   "in": 12.0,
+   "beats": 1,
+   "move": "push",
+   "x": 0.5
+  },
+  {
+   "clip": "sbwm_10638986",
+   "in": 20.0,
+   "beats": 2,
+   "move": "panR",
+   "x": 0.5
+  },
+  {
+   "clip": "sbwm_355333305",
+   "in": 9.0,
+   "beats": 4,
+   "move": "push",
+   "x": 0.5
+  }
+ ]
+}
