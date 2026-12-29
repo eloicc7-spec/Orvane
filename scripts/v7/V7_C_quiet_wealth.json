@@ -1,6 +1,6 @@
 {"id":"V7_C_quiet_wealth","bpm":76,"look":"editorial","shots":[
 {"clip": "C641", "in": 11, "beats": 3, "x": 0.52},
-{"clip": "H392", "in": 6, "beats": 2, "x": 0.45, "speed": 1.8, "sat": 0.8},
+{"clip": "H392", "in": 6, "beats": 2, "x": 0.47, "speed": 1.8, "sat": 0.8, "zoom": 1.15},
 {"clip": "H305", "in": 3.5, "beats": 2, "x": 0.45},
 {"clip": "C638", "in": 4, "beats": 3, "x": 0.5, "sat": 0.8},
 {"clip": "C191", "in": 3, "beats": 2, "x": 0.5, "speed": 1.8, "sat": 0.8},

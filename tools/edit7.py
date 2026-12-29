@@ -71,7 +71,7 @@ def shot(a):
     i, s, nf, spec, nxt = a; dur = nf / FPS; sp = s.get("speed", 1); v0, v1 = sp if isinstance(sp, list) else (sp, sp)
     src, fps = load(s["clip"], s["in"], dur * max((v0 + v1) / 2, .1) + .1); n, h, w = src.shape[:3]
     look = s.get("look", spec["look"]); m = src[n // 2][::8, ::8].mean() / 255
-    g = float(np.clip((LOOKS[look][4] / max(m, .03)) ** .4, .72, 1.45)) * s.get("gain", 1)
+    g = float(np.clip((LOOKS[look][4] / max(m, .03)) ** .4, .72 if look == "noir" else .94, 1.45)) * s.get("gain", 1)
     out = V / "tmp" / spec["id"]; out.mkdir(parents=True, exist_ok=True); fn = out / f"{i:02d}.mp4"
     enc = subprocess.Popen(["ffmpeg", "-y", "-v", "error", "-f", "rawvideo", "-pix_fmt", "bgr24", "-s", f"{W}x{H}", "-r", str(FPS), "-i", "-", "-c:v", "libx264", "-crf", "10", "-preset", "veryfast", "-pix_fmt", "yuv420p", str(fn)], stdin=subprocess.PIPE)
     tin, tout = s.get("tr"), nxt.get("tr") if nxt else None; TN = 4
@@ -125,12 +125,12 @@ def build(sp, draft=False):
     total = round(pos * fb) / FPS
     with ThreadPoolExecutor(3) as ex: files = list(ex.map(shot, jobs))
     tmp = V / "tmp" / spec["id"]; (tmp / "l.txt").write_text("".join(f"file '{f}'\n" for f in files))
-    inp = ["-f", "concat", "-safe", "0", "-i", str(tmp / "l.txt")]; fc = ["[0:v]noise=alls=5:allf=t,vignette=PI/6.5[v0]"]; last = "v0"
+    inp = ["-f", "concat", "-safe", "0", "-i", str(tmp / "l.txt")]; fc = [f"[0:v]noise=alls=5:allf=t,vignette={'PI/6.5' if spec["look"] in ("noir", "forge") else 'PI/10'}[v0]"]; last = "v0"
     for k, x in enumerate(spec.get("texts", [])):
         p = tmp / f"t{k}.png"; text_png(x, p); inp += ["-loop", "1", "-t", f"{total}", "-i", str(p)]; fi, fo = x.get("fi", .25), x.get("fo", .2)
         fc.append(f"[{k+1}:v]format=rgba,fade=in:st={x['t0']}:d={fi}:alpha=1,fade=out:st={x['t1']-fo}:d={fo}:alpha=1[t{k}];[{last}][t{k}]overlay=0:0:enable='between(t,{x['t0']},{x['t1']})'[v{k+1}]"); last = f"v{k+1}"
     na = len(spec.get("texts", [])) + 1; out = OUT / f"{spec['id']}.mp4"
-    r = subprocess.run(["ffmpeg", "-y", "-v", "error", *inp, "-f", "lavfi", "-i", "anullsrc=r=48000:cl=stereo", "-filter_complex", ";".join(fc) + f";[{last}]setsar=1,format=yuv420p[o]", "-map", "[o]", "-map", f"{na}:a", "-t", f"{total}", "-r", str(FPS), "-c:v", "libx264", "-crf", "20" if draft else "17", "-preset", "veryfast" if draft else "medium", "-profile:v", "high", "-c:a", "aac", "-b:a", "96k", "-movflags", "+faststart", str(out)], capture_output=True, text=True)
+    r = subprocess.run(["ffmpeg", "-y", "-v", "error", *inp, "-f", "lavfi", "-i", "anullsrc=r=48000:cl=stereo", "-filter_complex", ";".join(fc) + f";[{last}]setsar=1,format=yuv420p[o]", "-map", "[o]", "-map", f"{na}:a", "-t", f"{total}", "-r", str(FPS), "-c:v", "libx264", "-crf", "21" if draft else "19", "-maxrate", "20M", "-bufsize", "30M", "-preset", "veryfast" if draft else "medium", "-profile:v", "high", "-c:a", "aac", "-b:a", "96k", "-movflags", "+faststart", str(out)], capture_output=True, text=True)
     if r.returncode: raise SystemExit(r.stderr[-1500:])
     q = subprocess.run(["ffprobe", "-v", "error", "-select_streams", "v:0", "-show_entries", "stream=width,height,sample_aspect_ratio,nb_frames", "-of", "csv=p=0", str(out)], capture_output=True, text=True).stdout.strip()
     assert q.startswith(f"{W},{H},1:1"), q
