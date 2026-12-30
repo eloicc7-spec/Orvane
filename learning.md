@@ -47,3 +47,6 @@
 - RESULT (V10): commercially usable stock has Lamborghini, some Ferrari, yachts and harbours, but almost no hypercars, collections at home or car + jet.
 - RESULT (V10): thin type disappears over fast photographs; heavy condensed type holds.
 - PENDING HYPOTHESIS (V10): effort and reward shots matched by shape (headlight/headlight, lamp/landing lights) are understood without text.
+- RESULT (V11): ChatGPT A/B pairs asked for "same camera, change only the light" align to within a few pixels and can be animated for 0 USD with the car unchanged.
+- RESULT (V11): text placed on the dark back of the subject stays readable and leaves the frame clean.
+- PENDING HYPOTHESIS (V11): same pose, two lives (hard cut after black) will retain better than a montage of luxury clips.

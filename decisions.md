@@ -28,3 +28,6 @@
 | P02-026 | 2026-12-30 | Editorial Storyblocks clips are banned for ORVANE; every clip is checked with tools/sb_rights.py. V9 has 11 editorial clips and cannot be published as it is. | claude |
 | P02-027 | 2026-12-30 | Recommended spending order: free ChatGPT test (01, 04, 07, 08) → APIMart cap 10 USD → one month of Storyblocks only when a pilot is approved for publication. Nothing contracted. | claude |
 | P02-028 | 2026-12-30 | V10 D is the unfinished V9 D animation, completed; AI images will use unbranded cars. | claude |
+| P02-029 | 2026-12-30 | OWNER: V11 brief. Integrate the 8 ChatGPT images, keep the five directions, fix D, exact animation budget first; the APIMart balance is also for MILO. 0 USD. | owner |
+| P02-030 | 2026-12-30 | Image pairs that differ only in light are animated without generative AI (tools/still_move.py); paid AI is proposed only for real shape changes (07). | claude |
+| P02-031 | 2026-12-30 | Any APIMart use needs a separate ORVANE key with its own cap; proposed 2 USD, not approved yet. | claude |
