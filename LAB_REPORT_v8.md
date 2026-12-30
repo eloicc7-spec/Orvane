@@ -4,7 +4,7 @@ Prueba privada: vistas previas con marca de agua, sin licencia. Sin música. 0 U
 
 | Piloto | Dura | Planos | Emoción | Cómo cumple la dirección |
 |---|---|---|---|---|
-| A THE DREAM | 18,3 s | 14 | deseo | El espectador entra en la mansión detrás del coche; mar, ciudad, nieve, avión y casa de noche. Cambia de escenario en cada corte. Frase: «Todo esto fue antes una idea.» |
+| A THE DREAM | 18,6 s | 14 | deseo | El espectador entra en la mansión detrás del coche; mar, ciudad, nieve, avión y casa de noche. Cambia de escenario en cada corte. Frase: «Todo esto fue antes una idea.» |
 | B NO RISK, NO RICH | 17,5 s | 14 | valor | El dinero está dentro de las letras y la cámara las atraviesa. Alguien camina solo de noche → ráfaga. Cierre: «Arriesga tu comodidad», no tu dinero. |
 | C FREEDOM | 21,6 s | 7 | aire | Caballo, vela, salto y zambullida, nado, montaña, dunas, nubes. Cuerpos en movimiento, no objetos. |
 | D DISCIPLINE | 18 s | 5 | voluntad | 3D propio. Mar negro sin camino. La Motivación corre con una bengala y sus piedras se hunden; la Disciplina levanta una piedra por paso y quedan encendidas. |

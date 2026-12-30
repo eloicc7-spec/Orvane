@@ -29,6 +29,6 @@ for k in range(N):
         P = json.loads((D / f"f{k:04d}.json").read_text()); o = ramp(k, 14, 26) * (1 - ramp(k, 66, 80))
         for n, (a, c) in LAB.items():
             if P.get(n): q = P[n]; X, Y = q[0] * (W if q[0] <= 2 else W / 540), q[1] * (H if q[1] <= 2 else H / 960); put(f, a, np.clip(X, 190, W - 190), Y - 120, c, o)
-    put(f, L1, W / 2, 470, IV, ramp(k, 330, 344) * (1 - ramp(k, 420, 430))); put(f, L2, W / 2, 580, (.42, .70, .87), ramp(k, 356, 372) * (1 - ramp(k, 420, 430))); put(f, MK, W / 2, 1640, IV, .85 * ramp(k, 392, 404) * (1 - ramp(k, 422, 431)))
+    put(f, L1, W / 2, 800, IV, ramp(k, 330, 344) * (1 - ramp(k, 420, 430))); put(f, L2, W / 2, 910, (.42, .70, .87), ramp(k, 356, 372) * (1 - ramp(k, 420, 430))); put(f, MK, W / 2, 1640, IV, .85 * ramp(k, 392, 404) * (1 - ramp(k, 422, 431)))
     f += rng.normal(0, .011, (H // 2, W // 2, 1)).astype(np.float32).repeat(2, 0).repeat(2, 1) * .8; p.stdin.write((np.clip(f, 0, 1) * 255 + .5).astype(np.uint8).tobytes())
 p.stdin.close(); sys.exit(p.wait())
