@@ -43,3 +43,7 @@
 - RESULT (V9): one mid-shot frame per cut from the finished render exposes weak shots fast (8 replaced after the first draft).
 - RESULT (V9): stock libraries lack modern mansions, private garages, night convoys and après-ski parties at this level; request them instead of filling.
 - PENDING HYPOTHESIS (V9): one motionless phrase over fast photographs is rewatched more than changing texts.
+- RESULT (V10): the title pattern missed editorial clips; the stock page field isEditorial is reliable (11 of the V9 clips are editorial).
+- RESULT (V10): commercially usable stock has Lamborghini, some Ferrari, yachts and harbours, but almost no hypercars, collections at home or car + jet.
+- RESULT (V10): thin type disappears over fast photographs; heavy condensed type holds.
+- PENDING HYPOTHESIS (V10): effort and reward shots matched by shape (headlight/headlight, lamp/landing lights) are understood without text.

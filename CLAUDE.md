@@ -9,6 +9,7 @@ ORVANE = aspirational luxury short-form brand (cars, money, watches, yachts, man
 - **Footage:**
   - Commercially licensed only (Pixabay, Mixkit "Free", Storyblocks with an active subscription).
   - Storyblocks: `get_download_url` LICENSES and records a download → call it only when the owner explicitly asks.
+  - **Never use EDITORIAL clips** (most Bugatti and many street or hotel supercars): run `python3 tools/sb_rights.py <ids>` before choosing.
   - Without a subscription, use only watermarked previews, for private tests.
 - **Music:**
   - No code-generated music (owner decision P02-012).

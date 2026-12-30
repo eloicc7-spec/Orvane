@@ -24,3 +24,7 @@
 | P02-022 | 2026-12-30 | OWNER: V9 brief. Far higher luxury, people inside extraordinary experiences, five different pilots, silent, no clip recycled; ChatGPT generates missing images; V8 DISCIPLINE and MENTALITY kept as experiments; identity stays open; V9 not merged into production. | owner |
 | P02-023 | 2026-12-30 | V9 D is a new metaphor (one golden drop a day on a stone, day 100 cracks, day 365 opens), readable without voice. | claude |
 | P02-024 | 2026-12-30 | V9 cuts are written in beats with adjustable bpm/offset; no voice in any pilot; missing shots go to the ChatGPT list instead of being filled. | claude |
+| P02-025 | 2026-12-30 | OWNER: V10 brief. Exhaustive reference re-read, equivalence sheet, three budgets, ChatGPT list, then five different pilots (A and C without text). 0 USD. | owner |
+| P02-026 | 2026-12-30 | Editorial Storyblocks clips are banned for ORVANE; every clip is checked with tools/sb_rights.py. V9 has 11 editorial clips and cannot be published as it is. | claude |
+| P02-027 | 2026-12-30 | Recommended spending order: free ChatGPT test (01, 04, 07, 08) → APIMart cap 10 USD → one month of Storyblocks only when a pilot is approved for publication. Nothing contracted. | claude |
+| P02-028 | 2026-12-30 | V10 D is the unfinished V9 D animation, completed; AI images will use unbranded cars. | claude |
