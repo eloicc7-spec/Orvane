@@ -12,7 +12,7 @@ Prueba privada: vistas previas con marca de agua, sin licencia. Sin música. 0 U
 | F QUIET LUXURY | 16,5 s | 4 | calma | Madera sobre agua, villa en el lago, corazón de un reloj, una copa al anochecer. Agua y viento. |
 
 ## Revisión y rehechos
-- Descartados por parecer banco de imágenes o por falta de calidad: correa de reloj, dados, garaje al aire libre, castillo con jardín, albañil a pleno sol en primer plano general.
+- Descartados por parecer banco de imágenes o por falta de calidad: correa de reloj, dados, garaje al aire libre, castillo con jardín y obra a pleno sol en plano general.
 - Descartadas todas las vistas previas de 360p.
 - A: se cambiaron dos clips que ya salieron en V6 (lo detectó `tools/check_v8.py`), se añadió un G-Class y se movió la frase al cielo.
 - B: el título de apertura salió demasiado oscuro; rehecho. Se evitó una matrícula legible.
@@ -31,3 +31,6 @@ Vías: Artgrid, Filmsupply o un rodaje propio. Todas exigen presupuesto y autori
 - La voz de E es sintética y debe avisarse.
 - Las «emociones» son intención creativa, no datos de audiencia.
 - La licencia del modelo de voz debe confirmarse antes de publicar.
+
+## Control técnico (final)
+Seis másteres 1080×1920, píxel 1:1, sin tramos negros de más de 0,4 s. 54 clips de archivo, 0 repetidos entre pilotos y 0 repetidos de V2–V7. A y B, en silencio; C, D y F, ambiente natural; E, voz (≈ −14 LUFS). Locución transcrita automáticamente: coincide con el guion. Carrusel de dos imágenes con 3D propio, sin marca de agua.

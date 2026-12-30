@@ -4,7 +4,7 @@ from pathlib import Path
 import cv2, numpy as np
 from PIL import Image, ImageDraw, ImageFont
 R = Path(__file__).parent.parent; V = Path("/home/user/p02data/v8/renders"); db = json.loads(Path("/home/user/p02data/v7/sb.json").read_text()); L = ["# V8 — registro de fuentes y licencias", "", "Vídeo de archivo: vistas previas públicas de Storyblocks **con marca de agua, sin licencia**: solo prueba privada, no publicables. Ninguna descarga licenciada. Coste: 0 USD.", "Pixabay: sin clave en este entorno. Mixkit: devolvió límite de peticiones (429). No se usaron.", ""]; T = []
-F = ImageFont.truetype("/home/user/p02data/fonts/Montserrat.ttf", 15)
+F = ImageFont.truetype("/home/user/p02data/fonts/Montserrat.ttf", 15); F.set_variation_by_axes([600])
 def fr(p, t):
     b = subprocess.run(["ffmpeg", "-v", "error", "-ss", f"{t:.2f}", "-i", str(p), "-frames:v", "1", "-vf", "scale=216:-1", "-f", "image2pipe", "-vcodec", "mjpeg", "-q:v", "3", "-"], capture_output=True).stdout; return Image.fromarray(cv2.imdecode(np.frombuffer(b, np.uint8), 1)[:, :, ::-1])
 for p in sorted((R / "scripts/v8").glob("V8_?_*.edl.json")):
