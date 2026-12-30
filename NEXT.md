@@ -1,8 +1,7 @@
 # NEXT
-1. El propietario puntúa los seis pilotos V8 y elige qué series siguen.
-2. Aprobar o corregir la identidad (`research/identity_v8.md`).
-3. Si se aprueba material de archivo: el propietario contrata y pide expresamente licenciar los clips de `research/sources_v8.md`; se re-renderiza sin marca de agua.
-4. Confirmar la licencia del modelo de voz antes de publicar, o grabar una voz humana.
-5. Pixabay: añadir `PIXABAY_API_KEY` al entorno ORVANE y abrir sesión nueva.
-6. Música: canción del propietario dentro de cada aplicación.
-7. Fusionar `claude/peaceful-thompson-27p311` en `main` cuando el propietario lo diga.
+1. El propietario valora los cinco pilotos V9.
+2. ChatGPT genera las imágenes 01–08 (prioridad 1); Claude las integra en A, B, C y E.
+3. El propietario elige canción por piloto; se reajusta la rejilla con `edit9.py --bpm --offset`.
+4. Si se aprueba material de archivo: el propietario contrata y pide expresamente licenciar los clips de `research/sources_v9.md`.
+5. Pixabay: añadir `PIXABAY_API_KEY` al entorno.
+6. Fusionar la rama en `main` solo cuando el propietario lo diga.

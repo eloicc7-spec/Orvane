@@ -21,3 +21,6 @@
 | P02-019 | 2026-12-30 | OWNER: V8 brief replaces V7 direction. Six series (THE DREAM, NO RISK NO RICH, FREEDOM, DISCIPLINE, MENTALITY, QUIET LUXURY), pilots without music, no clip reused, no automation yet. | owner |
 | P02-020 | 2026-12-30 | V8 D is an original metaphor (a path that rises under each step) instead of the reference's staircase; V7 D render stopped to free CPU. | claude |
 | P02-021 | 2026-12-30 | V8 E narration: local synthetic voice (Supertonic 3, voice index 6), must be disclosed; confirm model licence before publishing. Natural ambience only from CC0 recordings. | claude |
+| P02-022 | 2026-12-30 | OWNER: V9 brief. Far higher luxury, people inside extraordinary experiences, five different pilots, silent, no clip recycled; ChatGPT generates missing images; V8 DISCIPLINE and MENTALITY kept as experiments; identity stays open; V9 not merged into production. | owner |
+| P02-023 | 2026-12-30 | V9 D is a new metaphor (one golden drop a day on a stone, day 100 cracks, day 365 opens), readable without voice. | claude |
+| P02-024 | 2026-12-30 | V9 cuts are written in beats with adjustable bpm/offset; no voice in any pilot; missing shots go to the ChatGPT list instead of being filled. | claude |

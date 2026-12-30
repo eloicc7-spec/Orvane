@@ -39,3 +39,7 @@
 - RESULT (V8): place text on a contact frame of the FINAL shot; three of five phrases first landed on the sun, a face or a lit deck.
 - RESULT (V8): 3D render + montage in parallel saturate 4 cores (load 20+); run montages first, 3D at low priority.
 - PENDING HYPOTHESIS (V8): shots with two depth layers feel less like stock than isolated objects.
+- RESULT (V9): titles and keyframe strips hide weak moments; a dense time-labelled sheet per clip is needed to choose the in-point.
+- RESULT (V9): one mid-shot frame per cut from the finished render exposes weak shots fast (8 replaced after the first draft).
+- RESULT (V9): stock libraries lack modern mansions, private garages, night convoys and après-ski parties at this level; request them instead of filling.
+- PENDING HYPOTHESIS (V9): one motionless phrase over fast photographs is rewatched more than changing texts.
