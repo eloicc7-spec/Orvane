@@ -17,9 +17,9 @@ Hashes correctos; las cuatro parejas coinciden casi al píxel. `tools/same_man.p
 | | Duración | Gancho | Estructura | Texto |
 |---|---|---|---|---|
 | **A · Última luz** | 11,0 s, 12 planos | Un deportivo se echa sobre la cámara | Un solo coche: tarde → noche que acelera → vuelve el sol | Ninguno |
-| **B · ¿Suerte?** | 6,8 s, 16 planos | Reloj de arena dorado | Cinco lujos a 0,2 s, uno a 0,4 s → esfuerzo en blanco y negro → arena | «¿Suerte?» «No.» «Horas.» |
+| **B · ¿Suerte?** | 6,8 s, 16 planos | Reloj de arena dorado | Ocho lujos a 0,2 s → esfuerzo en blanco y negro → arena | «¿Suerte?» «No.» «Horas.» |
 | **C · Salta** | 16,1 s, 9 planos | Salto al agua desde el primer fotograma | Cuatro saltos → silencio bajo el agua → velero → ocaso | Ninguno |
-| **D · Dominó** | 12,1 s | Ficha de oro de 7 cm que cae | 13 fichas crecientes; la última, de 6 m, abre la salida al sol | «Empieza pequeño.» «No te detengas.» |
+| **D · Dominó** | 11,2 s | Ficha de oro de 7 cm que cae | 13 fichas crecientes; la última, de 6 m, abre la salida al sol | «Empieza pequeño.» «No te detengas.» |
 | **E · Él no** | 20,7 s, 20 planos | Se apaga el taller y él sigue | Trabajo → cansancio → estudio → alba → carrera → traje → ciudad → mar | «Todos se fueron.» «Él no.» |
 
 Ningún clip repetido ni usado antes; los de banco permiten uso comercial (`tools/sb_rights.py`). Se descartaron los editoriales.

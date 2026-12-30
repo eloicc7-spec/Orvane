@@ -5,7 +5,7 @@ from pathlib import Path
 import cv2, numpy as np
 from PIL import Image, ImageDraw, ImageFont
 D, OUT = Path(sys.argv[1]), sys.argv[2]; ST = [int(k) for k in sys.argv[3].split(",")] if len(sys.argv) > 3 else None
-W, H, N, FPS = 1080, 1920, 290, 24; rng = np.random.default_rng(12); IV = np.float32((.88, .925, .945)); YY, XX = np.mgrid[0:H, 0:W].astype(np.float32)
+W, H, N, FPS = 1080, 1920, 268, 24; rng = np.random.default_rng(12); IV = np.float32((.88, .925, .945)); YY, XX = np.mgrid[0:H, 0:W].astype(np.float32)
 ramp = lambda k, a, b: float(np.clip((k - a) / max(b - a, 1), 0, 1)); G = cv2.GaussianBlur
 
 
@@ -15,7 +15,7 @@ def txt(lines, sz, lead=1.24):
     return np.asarray(im, np.float32)[..., None] / 255
 
 
-T1, T2 = txt(["EMPIEZA", "PEQUEÑO."], 170), txt(["NO TE", "DETENGAS."], 170)
+T1, T2 = txt(["EMPIEZA", "PEQUEÑO."], 170), txt(["NO TE", "DETENGAS."], 138)
 
 
 def put(f, a, y, o):
@@ -34,7 +34,7 @@ def frame(k):
             f = 1 - (1 - f) * (1 - np.clip(cv2.resize(G(r, (0, 0), 1.5), (W, H)) * np.float32((.50, .82, 1.0)) * .6 * on, 0, 1))
     s = cv2.resize(np.clip(f - .60, 0, 1), (270, 480), interpolation=cv2.INTER_AREA); b = G(s, (0, 0), 5) + .8 * G(s, (0, 0), 20); f = 1 - (1 - f) * (1 - np.clip(cv2.resize(b, (W, H)) * .55, 0, 1))
     if 34 <= k < 96: f = np.clip(f * 1.35, 0, 1) ** .92
-    put(f, T1, 1300, ramp(k, 1, 4) * (1 - ramp(k, 30, 33))); put(f, T2, 330, ramp(k, 236, 239) * (1 - ramp(k, 286, 289)))
+    put(f, T1, 1300, ramp(k, -2, 1) * (1 - ramp(k, 30, 33))); put(f, T2, 370, ramp(k, 222, 225) * (1 - ramp(k, 264, 267)))
     f += rng.normal(0, .010, (H // 2, W // 2, 1)).astype(np.float32).repeat(2, 0).repeat(2, 1); return (np.clip(f, 0, 1) * 255 + .5).astype(np.uint8)
 
 
