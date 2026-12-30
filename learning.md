@@ -35,3 +35,7 @@
 - RESULT: grain at CRF 17 gives ~50 Mbps files; cap at 20 Mbps with no visible loss.
 - PENDING HYPOTHESIS: an own 3D piece (D) builds more brand recall than stock montages — measure once accounts exist.
 - RESULT: check on-screen text against the app UI safe area (nothing essential below ~82 % of the height) on a cheap still BEFORE a long 3D render.
+- RESULT (V8): check clip IDs against ALL earlier EDLs before rendering (`tools/check_v8.py`); reading titles missed two repeats.
+- RESULT (V8): place text on a contact frame of the FINAL shot; three of five phrases first landed on the sun, a face or a lit deck.
+- RESULT (V8): 3D render + montage in parallel saturate 4 cores (load 20+); run montages first, 3D at low priority.
+- PENDING HYPOTHESIS (V8): shots with two depth layers feel less like stock than isolated objects.

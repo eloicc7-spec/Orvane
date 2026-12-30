@@ -15,8 +15,9 @@
    "beats": 4.6,
    "x": 0.62,
    "in": 17,
-   "sat": 1.2,
-   "look": "dusk"
+   "sat": 0.72,
+   "look": "dusk",
+   "gain": 0.9
   },
   {
    "clip": "Q437",
@@ -45,13 +46,13 @@
  "texts": [
   {
    "t": "El lujo no siempre hace ruido.",
-   "t0": 12.6,
-   "t1": 16.0,
+   "t0": 8.9,
+   "t1": 11.45,
    "style": "ital",
-   "size": 66,
-   "y": 1330,
-   "fi": 0.9,
-   "fo": 0.5
+   "size": 80,
+   "y": 1390,
+   "fi": 0.6,
+   "fo": 0.35
   }
  ],
  "audio": "/home/user/p02data/v8/audio/F.wav"

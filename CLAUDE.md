@@ -27,6 +27,7 @@ ORVANE = aspirational luxury short-form brand (cars, money, watches, yachts, man
 ## Production method (learned P02-001…015)
 - **Frame 1 = "the moment"** (action / reveal / POV), never an empty landscape or a logo.
 - **Shot types rotate:** wide → aerial → detail → driving → human → POV (≤20 %); ≤2 hand shots per video; no clip repeated within a batch.
+- **V8 = six series** (`research/identity_v8.md`); editor `tools/edit8.py`, checks `tools/check_v8.py`, register `tools/register_v8.py`, voice `tools/voice_master.py`, 3D `tools/path3d.py`.
 - **Three registers tested:**
   - A "After Dark" (night, 1 shot per beat);
   - B "Riviera" (day, aerials, people);
