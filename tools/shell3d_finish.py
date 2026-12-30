@@ -4,6 +4,7 @@ import subprocess, sys
 from pathlib import Path
 import cv2, numpy as np
 from PIL import Image, ImageDraw, ImageFont
+ES = "--es" in sys.argv; ES and sys.argv.remove("--es")      # --es: Spanish texts
 D, OUT = Path(sys.argv[1]), sys.argv[2]; ST = [int(k) for k in sys.argv[3].split(",")] if len(sys.argv) > 3 else None
 W, H, N, FPS = 1080, 1920, 456, 24; FT = Path("/home/user/p02data/fonts"); rng = np.random.default_rng(9); MEMO = {}
 IV, GO = np.float32((.88, .925, .945)), np.float32((.40, .70, .92))
@@ -23,7 +24,7 @@ def put(f, a, y, c, o):
 
 
 ramp = lambda k, a, b: float(np.clip((k - a) / max(b - a, 1), 0, 1)); env = lambda k, a, b, i=5, o=5: ramp(k, a, a + i) * (1 - ramp(k, b - o, b))
-day = lambda n: txt(f"DAY {n}", "Montserrat.ttf", 58, .30); big = lambda t: txt(t, "BodoniModa.ttf", 92, .01)
+day = lambda n: txt(f"{'DÍA' if ES else 'DAY'} {n}", "Montserrat.ttf", 58, .30); big = lambda t: txt(t, "BodoniModa.ttf", 92, .01)
 
 
 def frame(k):
@@ -32,11 +33,11 @@ def frame(k):
     s = cv2.resize(np.clip(f - .60, 0, 1), (270, 480), interpolation=cv2.INTER_AREA); b = cv2.GaussianBlur(s, (0, 0), 5) + .8 * cv2.GaussianBlur(s, (0, 0), 20); f = 1 - (1 - f) * (1 - np.clip(cv2.resize(b, (W, H)) * .8, 0, 1))
     Y = 1435
     if k < 54: put(f, day(1), Y, IV, env(k, -5, 53))
-    elif k < 116: put(f, day(2), Y, IV, env(k, 55, 115)); put(f, txt("NOTHING HAPPENS.", "Montserrat.ttf", 34, .30), Y + 95, IV * .8, env(k, 98, 115))
+    elif k < 116: put(f, day(2), Y, IV, env(k, 55, 115)); put(f, txt("NO PASA NADA." if ES else "NOTHING HAPPENS.", "Montserrat.ttf", 34, .30), Y + 95, IV * .8, env(k, 98, 115))
     elif k < 204: put(f, day(int(3 + 96 * ((k - 116) / 87) ** 1.8)), Y, IV, 1)
     elif k < 258: put(f, day(100), Y, GO, env(k, 204, 257, 1, 4))
     elif k < 350: put(f, day(int(101 + 263 * ((k - 258) / 91) ** 1.5)), Y, GO, 1)
-    else: put(f, day(365), Y, GO, env(k, 352, 396, 3, 6)); put(f, big("No one saw the work."), 1350, IV, env(k, 400, 455, 9, 5)); put(f, txt("DISCIPLINE", "Montserrat.ttf", 40, .42), 1490, GO, env(k, 412, 455, 9, 5))
+    else: put(f, day(365), Y, GO, env(k, 352, 396, 3, 6)); put(f, big("Nadie vio el trabajo." if ES else "No one saw the work."), 1350, IV, env(k, 400, 455, 9, 5)); put(f, txt("DISCIPLINA" if ES else "DISCIPLINE", "Montserrat.ttf", 40, .42), 1490, GO, env(k, 412, 455, 9, 5))
     f += rng.normal(0, .010, (H // 2, W // 2, 1)).astype(np.float32).repeat(2, 0).repeat(2, 1); return (np.clip(f, 0, 1) * 255 + .5).astype(np.uint8)
 
 
