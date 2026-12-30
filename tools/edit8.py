@@ -176,7 +176,7 @@ def build(sp, draft=False):
     inp = ["-f", "concat", "-safe", "0", "-i", str(tmp / "l.txt")]; fc = [f"[0:v]noise=alls=5:allf=t,vignette={'PI/6.5' if spec["look"] in ("noir", "forge", "mono", "vault") else 'PI/10'}[v0]"]; last = "v0"
     for k, x in enumerate(spec.get("texts", [])):
         p = tmp / f"t{k}.png"; text_png(x, p); inp += ["-loop", "1", "-t", f"{total}", "-i", str(p)]; fi, fo = x.get("fi", .25), x.get("fo", .2)
-        fc.append(f"[{k+1}:v]format=rgba,fade=in:st={x['t0']}:d={fi}:alpha=1,fade=out:st={x['t1']-fo}:d={fo}:alpha=1[t{k}];[{last}][t{k}]overlay=0:0:enable='between(t,{x['t0']},{x['t1']})'[v{k+1}]"); last = f"v{k+1}"
+        fc.append(f"[{k+1}:v]format=rgba,{'' if x['t0'] < 0 else f'''fade=in:st={x['t0']}:d={fi}:alpha=1,'''}fade=out:st={x['t1']-fo}:d={fo}:alpha=1[t{k}];[{last}][t{k}]overlay=0:0:enable='between(t,{x['t0']},{x['t1']})'[v{k+1}]"); last = f"v{k+1}"
     na = len(spec.get("texts", [])) + 1; out = OUT / f"{spec['id']}.mp4"
     r = subprocess.run(["ffmpeg", "-y", "-v", "error", *inp, *(["-i", spec["audio"]] if spec.get("audio") else ["-f", "lavfi", "-i", "anullsrc=r=48000:cl=stereo"]), "-filter_complex", ";".join(fc) + f";[{last}]setsar=1,format=yuv420p[o]", "-map", "[o]", "-map", f"{na}:a", *(["-af", "apad", "-ar", "48000", "-ac", "2"] if spec.get("audio") else []), "-t", f"{total}", "-r", str(FPS), "-c:v", "libx264", "-crf", "21" if draft else "19", "-maxrate", "20M", "-bufsize", "30M", "-preset", "veryfast" if draft else "medium", "-profile:v", "high", "-c:a", "aac", "-b:a", "192k", "-movflags", "+faststart", str(out)], capture_output=True, text=True)
     if r.returncode: raise SystemExit(r.stderr[-1500:])

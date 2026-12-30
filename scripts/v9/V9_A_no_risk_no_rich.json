@@ -171,7 +171,7 @@
  "texts": [
   {
    "t": "NO RISK\nNO RICH",
-   "b0": 0,
+   "b0": -1,
    "b1": 26,
    "style": "big",
    "size": 212,
