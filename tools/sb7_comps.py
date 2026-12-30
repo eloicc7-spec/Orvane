@@ -27,7 +27,7 @@ def one(a):
         s = ST / f"{cat}_{i:03d}.jpg"
         dur = float(subprocess.run(["ffprobe", "-v", "error", "-show_entries", "format=duration", "-of", "csv=p=0", str(out)], capture_output=True, text=True).stdout)
         if not s.exists():
-            subprocess.run(["ffmpeg", "-y", "-v", "error", "-i", str(out), "-vf", f"fps={7/dur:.5f},scale=-2:150,tile=7x1", "-frames:v", "1", str(s)])
+            subprocess.run(["ffmpeg", "-y", "-v", "error", "-threads", "1", "-skip_frame", "nokey", "-i", str(out), "-vf", f"fps={7/dur:.5f},scale=-2:150,tile=7x1", "-frames:v", "1", str(s)])
         return f"{cat}{i} {x['id']} {q} {dur:.1f}s"
     except Exception as e: return f"{cat}{i} {x['id']} FAIL {e}"
 
@@ -35,5 +35,5 @@ def one(a):
 jobs = []
 for cat, ids in json.load(open(sys.argv[1])).items():
     L = json.loads((D / "sheets" / f"{cat}.json").read_text()); jobs += [(cat, i, db[L[i]]) for i in ids]
-with ThreadPoolExecutor(6) as ex:
+with ThreadPoolExecutor(5) as ex:
     for r in ex.map(one, jobs): print(r, flush=True)

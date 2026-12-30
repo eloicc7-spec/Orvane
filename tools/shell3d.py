@@ -152,7 +152,7 @@ def put(f):
     MAN.hide_render = PED.hide_render = f < 350; em.inputs[1].default_value = 5.5 * (1 - S(0, 2.2, br)) + 1.5
     # drop + splash + pool
     slow = 1 if s in (0, 3) else .9; z, age = drop(f, slow); macro = s in (0, 3); rad = .036 if macro else .040; D0.hide_render = z is None or z > 3.2 or (s == 5 and f < 332); wob = math.sin(T * 26) * .10
-    if z is not None: D0.location = IMP + Vector((0, 0, (.42 * (1 - (1 - z / 3.01) ** 2.2) if s == 0 else z * (.55 if macro else 1.55)) + rad)); D0.scale = (rad * (1 - wob * .5), rad * (1 - wob * .5), rad * (1.12 + wob))
+    if z is not None: D0.location = IMP + Vector((0, 0, (.42 * (1 - max(0, 1 - z / 3.01) ** 2.2) if s == 0 else z * (.55 if macro else 1.55)) + rad)); D0.scale = (rad * (1 - wob * .5), rad * (1 - wob * .5), rad * (1.12 + wob))
     dl = 0
     for o, (a, vr, vz, rs) in zip(SPL, SPV):
         ok = age is not None and age < .75 and f < 350; ts = (age or 0) * .62; o.hide_render = not ok

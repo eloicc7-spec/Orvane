@@ -1,0 +1,198 @@
+{
+ "id": "V9_E_remember_why_you_started",
+ "bpm": 110,
+ "look": "forge",
+ "shots": [
+  {
+   "clip": "VE68",
+   "in": 0.6,
+   "beats": 3,
+   "x": 0.52
+  },
+  {
+   "clip": "VE80",
+   "in": 9.4,
+   "beats": 2,
+   "x": 0.5
+  },
+  {
+   "clip": "VE457",
+   "in": 14,
+   "beats": 2,
+   "x": 0.55
+  },
+  {
+   "clip": "VE292",
+   "in": 3.2,
+   "beats": 2,
+   "x": 0.57
+  },
+  {
+   "clip": "VE95",
+   "in": 7.6,
+   "beats": 3,
+   "x": 0.42
+  },
+  {
+   "clip": "VE117",
+   "in": 8.6,
+   "beats": 3,
+   "x": 0.49
+  },
+  {
+   "clip": "#e1",
+   "in": 0,
+   "beats": 2.5,
+   "x": 0.5
+  },
+  {
+   "clip": "=VC370",
+   "in": 3,
+   "beats": 0.5,
+   "x": 0.5,
+   "look": "dusk"
+  },
+  {
+   "clip": "=VY326",
+   "in": 3,
+   "beats": 0.5,
+   "x": 0.5,
+   "look": "dusk"
+  },
+  {
+   "clip": "=VX434",
+   "in": 3,
+   "beats": 0.5,
+   "x": 0.35,
+   "look": "dusk"
+  },
+  {
+   "clip": "=355056792",
+   "in": 2,
+   "beats": 0.5,
+   "x": 0.5,
+   "look": "dusk"
+  },
+  {
+   "clip": "=LX17",
+   "in": 3,
+   "beats": 0.5,
+   "x": 0.5,
+   "look": "dusk"
+  },
+  {
+   "clip": "=VM405",
+   "in": 4,
+   "beats": 0.5,
+   "x": 0.6,
+   "look": "dusk"
+  },
+  {
+   "clip": "=VC514",
+   "in": 4,
+   "beats": 0.5,
+   "x": 0.5,
+   "look": "dusk"
+  },
+  {
+   "clip": "=354432373",
+   "in": 4,
+   "beats": 0.5,
+   "x": 0.5,
+   "look": "dusk"
+  },
+  {
+   "clip": "VC318",
+   "in": 9.4,
+   "beats": 2,
+   "x": 0.4,
+   "look": "dusk"
+  },
+  {
+   "clip": "VX719",
+   "in": 2,
+   "beats": 2,
+   "x": [
+    [
+     0,
+     0.45
+    ],
+    [
+     1,
+     0.4
+    ]
+   ],
+   "look": "dusk"
+  },
+  {
+   "clip": "LX50",
+   "in": 4,
+   "beats": 2,
+   "x": 0.35,
+   "look": "dusk"
+  },
+  {
+   "clip": "VX347",
+   "in": 2,
+   "beats": 2,
+   "x": 0.5,
+   "look": "dusk"
+  },
+  {
+   "clip": "LX470",
+   "in": 9,
+   "beats": 1.5,
+   "x": 0.5,
+   "look": "dusk"
+  },
+  {
+   "clip": "VE14",
+   "in": 7.6,
+   "beats": 5,
+   "x": 0.49,
+   "look": "dusk"
+  }
+ ],
+ "texts": [
+  {
+   "t": "NO ONE IS WATCHING.",
+   "b0": 0.4,
+   "b1": 5,
+   "style": "caps",
+   "size": 46,
+   "y": 1330,
+   "fi": 0.25,
+   "fo": 0.15
+  },
+  {
+   "t": "WORK ANYWAY.",
+   "b0": 7,
+   "b1": 12,
+   "style": "caps",
+   "size": 46,
+   "y": 1330,
+   "fi": 0.2,
+   "fo": 0.15
+  },
+  {
+   "t": "REMEMBER WHY\nYOU STARTED.",
+   "b0": 15.1,
+   "b1": 21.5,
+   "style": "serif",
+   "size": 108,
+   "y": 820,
+   "fi": 0.12,
+   "fo": 0.1
+  },
+  {
+   "t": "The one who started\nis still watching.",
+   "b0": 31.3,
+   "b1": 36,
+   "style": "serif",
+   "size": 82,
+   "y": 330,
+   "fi": 0.3,
+   "fo": 0.05
+  }
+ ]
+}
