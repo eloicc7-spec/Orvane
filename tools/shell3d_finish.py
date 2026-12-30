@@ -5,6 +5,7 @@ from pathlib import Path
 import cv2, numpy as np
 from PIL import Image, ImageDraw, ImageFont
 ES = "--es" in sys.argv; ES and sys.argv.remove("--es")      # --es: Spanish texts
+V11 = "--v11" in sys.argv; V11 and sys.argv.remove("--v11")   # --v11: tighter opening (starts at frame 12, day 2 runs 1.6× until its line appears); texts stay tied to the source frame
 D, OUT = Path(sys.argv[1]), sys.argv[2]; ST = [int(k) for k in sys.argv[3].split(",")] if len(sys.argv) > 3 else None
 W, H, N, FPS = 1080, 1920, 456, 24; FT = Path("/home/user/p02data/fonts"); rng = np.random.default_rng(9); MEMO = {}
 IV, GO = np.float32((.88, .925, .945)), np.float32((.40, .70, .92))
@@ -44,6 +45,7 @@ def frame(k):
 if ST:
     for k in ST: cv2.imwrite(f"{OUT}_{k:04d}.jpg", frame(k))
     sys.exit()
-p = subprocess.Popen(["ffmpeg", "-y", "-v", "error", "-f", "rawvideo", "-pix_fmt", "bgr24", "-s", f"{W}x{H}", "-r", str(FPS), "-i", "-", "-f", "lavfi", "-i", "anullsrc=r=48000:cl=stereo", "-t", str(N / FPS), "-vf", "setsar=1,format=yuv420p", "-c:v", "libx264", "-crf", "17", "-preset", "medium", "-maxrate", "20M", "-bufsize", "30M", "-c:a", "aac", "-b:a", "192k", "-movflags", "+faststart", OUT], stdin=subprocess.PIPE)
-for k in range(N): p.stdin.write(frame(k).tobytes())
+SEQ = [*range(12, 54), *(int(54 + 1.6 * i) for i in range(28)), *range(98, N)] if V11 else range(N)
+p = subprocess.Popen(["ffmpeg", "-y", "-v", "error", "-f", "rawvideo", "-pix_fmt", "bgr24", "-s", f"{W}x{H}", "-r", str(FPS), "-i", "-", "-f", "lavfi", "-i", "anullsrc=r=48000:cl=stereo", "-t", str(len(SEQ) / FPS), "-vf", "setsar=1,format=yuv420p", "-c:v", "libx264", "-crf", "17", "-preset", "medium", "-maxrate", "20M", "-bufsize", "30M", "-c:a", "aac", "-b:a", "192k", "-movflags", "+faststart", OUT], stdin=subprocess.PIPE)
+for k in SEQ: p.stdin.write(frame(k).tobytes())
 p.stdin.close(); sys.exit(p.wait())

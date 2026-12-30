@@ -97,12 +97,15 @@ def rough(v):
 def shards(n=300):
     pts = np.array([0, 0, ZC]) + (rng.random((n * 3, 3)) * 2 - 1) * BX; q = np.abs((pts - [0, 0, ZC]) / BX).max(1); keep = [p for p, a in zip(pts, q) if a > .55][:n]; pts = np.array(keep); tr = cKDTree(pts); L = []
     core = np.array([0, 0, ZC]) + (rng.random((60, 3)) * 2 - 1) * BX * .5; allp = np.r_[pts, core]; tr = cKDTree(allp)
-    for i, p in enumerate(pts):
+    for i, p in enumerate(allp):                                                          # interior cells too: one that reaches the surface left a hole over the core (V11 fix)
+        if i == len(pts): st = rng.bit_generator.state
         _, nb = tr.query(p, 42); hs = []
         for j in nb[1:]: d = allp[j] - p; hs.append([*d, -(d @ (allp[j] + p) / 2)])
         for a in range(3):
             for s in (-1, 1): e = np.zeros(4); e[a] = s; e[3] = -s * ([0, 0, ZC][a] + s * BX[a]); hs.append(e)
-        v = HalfspaceIntersection(np.array(hs), p).intersections; v = np.unique(v.round(6), axis=0); h = ConvexHull(v); ct = v.mean(0); bm = bmesh.new(); bv = [bm.verts.new(q - ct) for q in v]
+        v = HalfspaceIntersection(np.array(hs), p).intersections; v = np.unique(v.round(6), axis=0)
+        if i >= len(pts) and np.abs((v - [0, 0, ZC]) / BX).max() < .97: continue
+        h = ConvexHull(v); ct = v.mean(0); bm = bmesh.new(); bv = [bm.verts.new(q - ct) for q in v]
         for s in h.simplices:
             try: bm.faces.new([bv[k] for k in s])
             except ValueError: pass
@@ -115,8 +118,8 @@ def shards(n=300):
         for q in bm.verts: wv = np.array(q.co) + ct; r2 = rough(wv); q.co = Vector(r2) - Vector(ct); rest += r2
         me = bpy.data.meshes.new(f"s{i}"); bm.to_mesh(me); bm.free(); at = me.attributes.new("rest", "FLOAT_VECTOR", "POINT"); at.data.foreach_set("vector", np.array(rest, np.float32)); me.materials.append(ROCK); me.update(); o = obj(f"s{i}", me); o.location = ct
         out_ = ct - np.array([0, 0, 1.15]); out_[2] *= .45; out_ /= np.linalg.norm(out_) + 1e-6; sp = 1.1 + 1.5 * rng.random() + .5 * (ct[2] / 2.4)
-        L.append(dict(o=o, c=ct, v=out_ * sp + np.array([0, 0, .55 + .9 * rng.random()]) + rng.normal(0, .18, 3), ax=Vector(rng.normal(0, 1, 3)).normalized(), w=rng.uniform(1.2, 5), r=np.linalg.norm(v - ct, axis=1).max() * .45, d=np.linalg.norm(ct - np.array([0, -.2, 2.42])) + rng.uniform(-.12, .12), j=rng.random()))
-    return L
+        L.append(dict(o=o, c=ct, v=out_ * sp + np.array([0, 0, .55 + .9 * rng.random()]) + rng.normal(0, .18, 3), ax=Vector(rng.normal(0, 1, 3)).normalized(), w=rng.uniform(1.2, 5), r=np.linalg.norm(v - ct, axis=1).max() * .45, d=np.linalg.norm(ct - np.array([0, -.2, 2.42])) + rng.uniform(-.12, .12), j=rng.random(), x=i >= len(pts)))
+    rng.bit_generator.state = st; return L
 SH = shards(); print("shards", len(SH), sum(len(q["o"].data.polygons) for q in SH))
 bpy.ops.mesh.primitive_cube_add(size=1); COREO = bpy.context.object; COREO.scale = (BX[0] * 1.60, BX[1] * 1.60, 2.32); COREO.location = (0, 0, 1.18); COREO.data.materials.append(CORE)
 bpy.ops.mesh.primitive_cylinder_add(radius=.52, depth=.16, location=(0, 0, .08), vertices=64); PED = bpy.context.object; PED.data.materials.append(ROCK); at = PED.data.attributes.new("rest", "FLOAT_VECTOR", "POINT"); at.data.foreach_set("vector", np.array([v.co for v in PED.data.vertices], np.float32).ravel())
@@ -132,6 +135,8 @@ def aim(o, tgt): o.rotation_euler = (Vector(tgt) - Vector(o.location)).to_track_
 KEY = light("key", "AREA", (-3.2, 1.8, 4.2), (0, 0, 1.4), 170, (.62, .76, 1), .8, 3.2); RIM = light("rim", "AREA", (2.8, 2.6, 2.6), (0, 0, 1.3), 210, (.70, .82, 1), .5, 3.4); FILL = light("fill", "AREA", (.6, -5, 3.4), (0, 0, 1.2), 14, (.7, .8, 1), 3)
 DL = light("drop", "POINT", (0, 0, 3), (0, 0, 0), 0, (1, .50, .14), .04); IN = light("in", "POINT", (0, -.75, 1.6), (0, 0, 1), 0, (1, .48, .12), .3)
 cam = bpy.data.cameras.new("c"); CAM = obj("cam", cam); sc.camera = CAM; cam.sensor_fit = "VERTICAL"; cam.sensor_height = 36; cam.dof.use_dof = True
+LL = bpy.data.collections.new("no_floor"); [LL.objects.link(o) for o in bpy.data.objects if o.type == "MESH" and not any(m and m.name == "floor" for m in o.data.materials)]
+for o in (KEY, RIM): o.light_linking.receiver_collection = LL                          # V11 fix: the soft boxes no longer mirror in the floor
 # drop schedule per frame: list of impact frames (drop released 'fall' frames before)
 IMPS = [38, 96] + [int(q) for q in (124, 134, 143, 151, 158, 164, 169, 174, 178, 182, 186, 190, 194, 198, 202)] + [222] + [264, 272, 280, 287, 294, 300, 306, 311, 316, 321, 326] + [350] + [470]
 def drop(f, slow):                                                                     # (z above the impact point, age since last impact in s)
@@ -148,6 +153,7 @@ def put(f):
         if br > 0:
             z = k["c"][2] + k["v"][2] * tw - 4.9 * tw * tw; land = (k["v"][2] + math.sqrt(k["v"][2] ** 2 + 19.6 * max(k["c"][2] - k["r"], .001))) / 9.8; tl = min(tw, land); p = k["c"] + np.array([k["v"][0] * tl, k["v"][1] * tl, 0]); p[2] = max(z, k["r"]) if tw < land else k["r"] * .8; o.rotation_mode = "AXIS_ANGLE"; o.rotation_axis_angle = (k["w"] * tl, *k["ax"])
         o.location = p
+    for k in SH: k["o"].hide_render = k["x"] and f >= 350
     COREO.hide_render = f < 222 or f >= 350; mu.inputs[1].default_value = glow; mr.inputs[1].default_value = max(fr - .25, 0); mr.inputs[2].default_value = fr + .15
     MAN.hide_render = PED.hide_render = f < 350; em.inputs[1].default_value = 5.5 * (1 - S(0, 2.2, br)) + 1.5
     # drop + splash + pool
@@ -162,7 +168,7 @@ def put(f):
     DL.data.energy = (3.2 if macro else 6) * (0 if D0.hide_render else 1) + dl * (.35 if macro else 1.5); DL.location = IMP + Vector((0, -.16, .12)) if dl > 2 else D0.location + Vector((0, -.09, .02)); IN.data.energy = 0
     # light: the days pass (shot 3) as a sweeping sun
     K, R_, FI = 170, 210, 14; KEY.location = (-3.2, 1.8, 4.2); RIM.location = (2.8, 2.6, 2.6)
-    if s == 2: a = -2.6 + 2 * math.pi * 5 * u ** 1.7; KEY.location = (3.6 * math.cos(a), 3.2 * math.sin(a), 2.2 + 2.4 * abs(math.sin(a * .5))); K, R_, FI = 520, 70, 5
+    if s == 2: a = -2.6 + 2 * math.pi * 5 * u ** 1.7; KEY.location = (3.6 * math.cos(a), 3.2 * math.sin(a), 2.2 + 2.4 * abs(math.sin(a * .5))); K, R_, FI = 520, 190, 60
     if s == 1: KEY.location = (-4.6, -2.6, 3.6); K, R_, FI = 760, 150, 8; RIM.location = (4.4, .6, 3.0)
     if s in (0, 3): KEY.location = (-2.6, -1.6, 4.0); K, R_, FI = 110, 150, 6
     if s == 4: KEY.location = (-3.0, -2.6, 3.4); K, R_, FI = 150, 130, 5
