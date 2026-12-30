@@ -31,3 +31,6 @@
 | P02-029 | 2026-12-30 | OWNER: V11 brief. Integrate the 8 ChatGPT images, keep the five directions, fix D, exact animation budget first; the APIMart balance is also for MILO. 0 USD. | owner |
 | P02-030 | 2026-12-30 | Image pairs that differ only in light are animated without generative AI (tools/still_move.py); paid AI is proposed only for real shape changes (07). | claude |
 | P02-031 | 2026-12-30 | Any APIMart use needs a separate ORVANE key with its own cap; proposed 2 USD, not approved yet. | claude |
+| P02-032 | 2026-12-30 | OWNER: V12 brief. Integrate images 19-22; E with the same man for the whole journey; no long statics or artificial transitions; 0 USD, review before publishing. | owner |
+| P02-033 | 2026-12-30 | E is driven by light: in every scene a light goes off or on; hard cuts only; no stock people in E. | claude |
+| P02-034 | 2026-12-30 | One subject per luxury video where possible: A uses a single car on a single evening. | claude |

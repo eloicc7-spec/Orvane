@@ -50,3 +50,6 @@
 - RESULT (V11): ChatGPT A/B pairs asked for "same camera, change only the light" align to within a few pixels and can be animated for 0 USD with the car unchanged.
 - RESULT (V11): text placed on the dark back of the subject stays readable and leaves the frame clean.
 - PENDING HYPOTHESIS (V11): same pose, two lives (hard cut after black) will retain better than a montage of luxury clips.
+- RESULT (V12): matched A/B images of ONE character carry a complete story for 0 USD when each shot has one light event and lasts under ~2.5 s.
+- RESULT (V12): a frozen running pose only holds in 0.3-0.6 s cuts with moving background; real strides need generated video.
+- PENDING HYPOTHESIS (V12): "everyone left / he did not" retains better than V11 "same man, other habits".

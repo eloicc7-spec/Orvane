@@ -30,6 +30,7 @@ ORVANE = aspirational luxury short-form brand (cars, money, watches, yachts, man
 - **Shot types rotate:** wide → aerial → detail → driving → human → POV (≤20 %); ≤2 hand shots per video; no clip repeated within a batch.
 - **V8 = six series** (`research/identity_v8.md`); editor `tools/edit8.py`, checks `tools/check_v8.py`, register `tools/register_v8.py`, voice `tools/voice_master.py`, 3D `tools/path3d.py`.
 - **V11 images:** `tools/still_move.py` animates A/B image pairs that differ only in light (0 USD, geometry locked); paid AI only for real shape changes.
+- **V12 one man:** `tools/same_man.py` tells a whole story from A/B pairs of one character (light switches, short cuts); `tools/domino3d.py` + `domino3d_finish.py` = 3D domino; a run cannot be faked for more than ~0.6 s per shot.
 - **Three registers tested:**
   - A "After Dark" (night, 1 shot per beat);
   - B "Riviera" (day, aerials, people);
