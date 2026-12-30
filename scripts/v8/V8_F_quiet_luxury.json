@@ -1,0 +1,58 @@
+{
+ "id": "V8_F_quiet_luxury",
+ "bpm": 60,
+ "look": "editorial",
+ "shots": [
+  {
+   "clip": "P96",
+   "beats": 3.9,
+   "x": 0.5,
+   "in": 1.5,
+   "sat": 1.35
+  },
+  {
+   "clip": "M349",
+   "beats": 4.6,
+   "x": 0.62,
+   "in": 17,
+   "sat": 1.2,
+   "look": "dusk"
+  },
+  {
+   "clip": "Q437",
+   "beats": 3.0,
+   "x": [
+    [
+     0,
+     0.5
+    ],
+    [
+     1,
+     0.56
+    ]
+   ],
+   "in": 1,
+   "sat": 1.1
+  },
+  {
+   "clip": "Q190",
+   "beats": 5.0,
+   "x": 0.5,
+   "in": 1.0,
+   "sat": 1.45
+  }
+ ],
+ "texts": [
+  {
+   "t": "El lujo no siempre hace ruido.",
+   "t0": 12.6,
+   "t1": 16.0,
+   "style": "ital",
+   "size": 66,
+   "y": 1330,
+   "fi": 0.9,
+   "fo": 0.5
+  }
+ ],
+ "audio": "/home/user/p02data/v8/audio/F.wav"
+}

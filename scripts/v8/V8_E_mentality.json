@@ -1,0 +1,320 @@
+{
+ "id": "V8_E_mentality",
+ "bpm": 60,
+ "look": "mono",
+ "threads": 2,
+ "audio": "/home/user/p02data/v8/audio/E.wav",
+ "shots": [
+  {
+   "clip": "U496",
+   "in": 3,
+   "beats": 2.3,
+   "x": 0.5,
+   "panel": 608,
+   "py": 760
+  },
+  {
+   "clip": "U522",
+   "in": 0.2,
+   "beats": 2.7,
+   "x": 0.5,
+   "panel": 608,
+   "py": 760,
+   "gain": 1.25
+  },
+  {
+   "clip": "U118",
+   "in": 0.8,
+   "beats": 1.4,
+   "x": 0.5,
+   "panel": 608,
+   "py": 760
+  },
+  {
+   "clip": "U464",
+   "in": 1.6,
+   "beats": 1.7,
+   "x": 0.5,
+   "panel": 608,
+   "py": 760
+  },
+  {
+   "clip": "N291",
+   "in": 2,
+   "beats": 1.9,
+   "x": 0.5,
+   "panel": 608,
+   "py": 760,
+   "y": 0.36
+  },
+  {
+   "clip": "P86",
+   "in": 3,
+   "beats": 2.2,
+   "x": 0.5,
+   "panel": 608,
+   "py": 760
+  },
+  {
+   "clip": "U70",
+   "in": 5,
+   "beats": 1.8,
+   "x": 0.5,
+   "panel": 608,
+   "py": 760
+  },
+  {
+   "clip": "U831",
+   "in": 1,
+   "beats": 2.4,
+   "x": 0.5,
+   "panel": 608,
+   "py": 760
+  },
+  {
+   "clip": "U61",
+   "in": 17.5,
+   "beats": 2.3,
+   "x": 0.5,
+   "panel": 608,
+   "py": 760,
+   "gain": 1.4
+  },
+  {
+   "clip": "U93",
+   "in": 3,
+   "beats": 1.6,
+   "x": 0.8,
+   "panel": [
+    608,
+    1920,
+    0.1,
+    0.75
+   ],
+   "py": 760
+  },
+  {
+   "clip": "U294",
+   "in": 7.2,
+   "beats": 2.65,
+   "x": 0.5,
+   "panel": 608,
+   "py": 760,
+   "y": 0.4
+  },
+  {
+   "clip": "U528",
+   "in": 0.6,
+   "beats": 1.5,
+   "x": 0.5,
+   "panel": 608,
+   "py": 760
+  },
+  {
+   "clip": "U551",
+   "in": 0.3,
+   "beats": 0.95,
+   "x": 0.45,
+   "panel": 608,
+   "py": 760
+  },
+  {
+   "clip": "U771",
+   "in": 14,
+   "beats": 2.5,
+   "x": 0.42,
+   "panel": [
+    608,
+    1920,
+    0.1,
+    0.7
+   ],
+   "py": 760,
+   "look": "gold"
+  },
+  {
+   "clip": "U434",
+   "in": 3.5,
+   "beats": 5.1,
+   "x": 0.5,
+   "look": "dusk"
+  }
+ ],
+ "kinetic": [
+  {
+   "t": "Nadie aplaude\ncuando empiezas.",
+   "a": 0.35,
+   "b": 2.092,
+   "out": 2.582,
+   "y": 1200,
+   "size": 82,
+   "key": [
+    "Nadie"
+   ]
+  },
+  {
+   "t": "Nadie ve la hora\na la que apagas la luz.",
+   "a": 2.642,
+   "b": 4.78,
+   "out": 5.22,
+   "y": 1200,
+   "size": 82,
+   "key": [
+    "luz"
+   ]
+  },
+  {
+   "t": "Ni las veces que tuviste\nque empezar de nuevo.",
+   "a": 5.28,
+   "b": 7.583,
+   "out": 8.323,
+   "y": 1200,
+   "size": 82,
+   "key": [
+    "nuevo"
+   ]
+  },
+  {
+   "t": "Un día dirán\nque fue suerte.",
+   "a": 8.383,
+   "b": 9.731,
+   "out": 10.121,
+   "y": 1200,
+   "size": 82,
+   "key": [
+    "suerte"
+   ]
+  },
+  {
+   "t": "Que estabas\nen el sitio adecuado.",
+   "a": 10.181,
+   "b": 11.796,
+   "out": 12.486,
+   "y": 1200,
+   "size": 82,
+   "key": []
+  },
+  {
+   "t": "Pero la suerte\nno madruga.",
+   "a": 12.546,
+   "b": 13.776,
+   "out": 14.116,
+   "y": 1200,
+   "size": 82,
+   "key": [
+    "madruga"
+   ]
+  },
+  {
+   "t": "La suerte no vuelve\nal día siguiente.",
+   "a": 14.176,
+   "b": 16.217,
+   "out": 16.557,
+   "y": 1200,
+   "size": 82,
+   "key": [
+    "vuelve"
+   ]
+  },
+  {
+   "t": "La suerte\nno se levanta del suelo.",
+   "a": 16.617,
+   "b": 18.313,
+   "out": 19.153,
+   "y": 1200,
+   "size": 82,
+   "key": [
+    "levanta"
+   ]
+  },
+  {
+   "t": "Tú sí.",
+   "a": 19.213,
+   "b": 19.6,
+   "out": 20.54,
+   "y": 1290,
+   "size": 230,
+   "key": [
+    "sí"
+   ]
+  },
+  {
+   "t": "Mientras otros\nesperaban una señal,",
+   "a": 20.6,
+   "b": 22.806,
+   "out": 23.046,
+   "y": 1200,
+   "size": 82,
+   "key": [
+    "señal"
+   ]
+  },
+  {
+   "t": "tú pusiste otra piedra.",
+   "a": 23.106,
+   "b": 24.269,
+   "out": 24.559,
+   "y": 1200,
+   "size": 82,
+   "key": [
+    "piedra"
+   ]
+  },
+  {
+   "t": "Y otra.",
+   "a": 24.619,
+   "b": 25.136,
+   "out": 25.526,
+   "y": 1200,
+   "size": 130,
+   "key": [
+    "otra"
+   ]
+  },
+  {
+   "t": "Y otra.",
+   "a": 25.586,
+   "b": 26.071,
+   "out": 26.861,
+   "y": 1200,
+   "size": 130,
+   "key": [
+    "otra"
+   ]
+  },
+  {
+   "t": "No fue suerte.",
+   "a": 26.921,
+   "b": 27.604,
+   "out": 28.044,
+   "y": 420,
+   "size": 128,
+   "key": [
+    "No"
+   ]
+  },
+  {
+   "t": "Fue todo lo que hiciste\ncuando nadie miraba.",
+   "a": 28.104,
+   "b": 30.571,
+   "out": 32.6,
+   "y": 1240,
+   "size": 84,
+   "key": [
+    "nadie"
+   ]
+  }
+ ],
+ "texts": [
+  {
+   "t": "ORVANE",
+   "t0": 31.0,
+   "t1": 32.8,
+   "style": "mark",
+   "y": 1560,
+   "size": 30,
+   "fi": 0.5,
+   "fo": 0.3
+  }
+ ]
+}
